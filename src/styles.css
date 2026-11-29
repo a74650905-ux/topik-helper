@@ -745,7 +745,7 @@ main:focus {
   padding: var(--s-3) var(--s-4);
   text-align: left;
   color: var(--ink);
-  background: var(--accent-soft, var(--surface));
+  background: var(--surface);
   border: 0;
   border-radius: var(--r-inner);
   box-shadow: var(--ring-lift);
@@ -978,7 +978,8 @@ main:focus {
 /* vocabulary card */
 .flip {
   display: block;
-  margin-top: var(--s-4);
+  max-width: 460px;
+  margin: var(--s-4) auto 0;
   perspective: 1400px;
   border-radius: var(--r-surface);
   cursor: pointer;
@@ -1002,7 +1003,7 @@ main:focus {
   align-items: center;
   justify-content: center;
   gap: var(--s-2);
-  min-height: 320px;
+  min-height: clamp(300px, 40svh, 400px);
   padding: var(--s-5) var(--s-4);
   text-align: center;
   background: var(--surface);
@@ -1048,7 +1049,7 @@ main:focus {
 }
 
 .word {
-  font-size: 44px;
+  font-size: clamp(40px, 12vw, 56px);
   font-weight: 700;
   line-height: 1.12;
   letter-spacing: -0.02em;
@@ -1117,7 +1118,8 @@ main:focus {
   display: flex;
   flex-direction: column;
   gap: var(--s-2);
-  margin-top: var(--s-4);
+  max-width: 460px;
+  margin: var(--s-4) auto 0;
 }
 
 .finish-card {
@@ -1717,6 +1719,9 @@ main:focus {
   }
 
   .page {
+    display: flex;
+    flex-direction: column;
+    justify-content: safe center;
     padding-top: var(--s-6);
   }
 

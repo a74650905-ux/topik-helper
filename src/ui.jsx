@@ -134,7 +134,7 @@ export function Ring({ value, max, size = 96, stroke = 8, label, tone = 'light' 
         r={r}
         fill="none"
         strokeWidth={stroke}
-        strokeLinecap="round"
+        strokeLinecap={ratio > 0 ? 'round' : 'butt'}
         strokeDasharray={`${c * ratio} ${c}`}
         transform={`rotate(-90 ${size / 2} ${size / 2})`}
       />

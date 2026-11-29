@@ -169,7 +169,8 @@ function Player({ q, session }) {
   );
 
   const unavailable = !speech.supported || speech.hasKo === false;
-  const canPlay = state !== 'playing' && (free || left > 0) && !unavailable;
+  // While it is playing the button becomes a stop button, so it must stay enabled (0 plays left is fine then).
+  const canPlay = state === 'playing' || ((free || left > 0) && !unavailable);
 
   const fail = () => {
     clearInterval(timer.current);
