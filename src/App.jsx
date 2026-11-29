@@ -176,8 +176,8 @@ export default function App() {
   }, [route.name, route.course, route.step]);
 
   const ctx = useMemo(
-    () => ({ ...i18n, lang, db, commit, go, replace, back, goHome, speech, session, setSession, route }),
-    [i18n, lang, db, commit, go, replace, back, goHome, speech, session, route]
+    () => ({ ...i18n, lang, db, commit, go, back, goHome, speech, session, setSession, route }),
+    [i18n, lang, db, commit, go, back, goHome, speech, session, route]
   );
 
   if (!ready) {
