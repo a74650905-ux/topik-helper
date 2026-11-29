@@ -21,13 +21,13 @@
 접수하다|jeopsuhada|v|진료를 신청하다|to register|受付する|挂号|tiếp nhận, đăng ký|먼저 접수해 주세요.
 진료|jillyo|n|의사가 환자를 살피는 일|medical care|診療|诊疗|khám chữa bệnh|진료는 아홉 시에 시작해요.
 처방전|cheobangjeon|n|약 이름을 적은 종이|prescription|処方箋|处方单|đơn thuốc|처방전을 약국에 내요.
-예약하다|yeyakada|v|미리 시간을 정해 두다|to book|予約する|预约|đặt lịch|병원을 목요일로 예약했어요.
+보험|boheom|n|보험|insurance|保険|保险|bảo hiểm|보험 카드를 접수처에 냈어요.
 진찰하다|jinchalhada|v|의사가 몸 상태를 살피다|to examine|診察する|诊察|khám bệnh|의사가 환자를 천천히 진찰해요.
 복용하다|bogyonghada|v|약을 먹다|to take medicine|服用する|服用|uống thuốc|약은 설명서대로 복용하세요.
 대기실|daegisil|n|차례를 기다리는 방|waiting room|待合室|候诊室|phòng chờ|대기실에서 이름을 기다려요.
 증상|jeungsang|n|아프거나 불편한 상태|symptom|症状|症状|triệu chứng|증상을 의사에게 말해요.
-친절하다|chinjeolhada|a|상냥하고 잘 도와주다|kind|親切だ|亲切|tử tế, thân thiện|간호사가 아주 친절해요.
-미리|miri|d|일이 있기 전에|in advance|前もって|提前|trước|미리 와서 기다렸어요.
+차분하다|chabunhada|a|차분하다|calm|落ち着いている|沉稳|điềm tĩnh|의사 선생님이 차분하게 설명해 주셨어요.
+안내|annae|n|안내|guidance, information|案内|指引|hướng dẫn|접수처에서 안내를 받았어요.
 체력|cheryeok|n|몸이 가진 힘|physical strength|体力|体力|thể lực|요즘 체력이 많이 좋아졌어요.
 준비운동|junbiundong|n|운동 전의 가벼운 동작|warm-up|準備運動|准备运动|khởi động|달리기 전에 준비운동을 해요.
 스트레칭|seuteureching|n|몸을 늘려 푸는 동작|stretching|ストレッチ|拉伸|giãn cơ|자기 전에 스트레칭을 해요.
@@ -37,20 +37,20 @@
 단련하다|dallyeonhada|v|몸을 튼튼하게 만들다|to train|鍛える|锻炼|rèn luyện|매일 운동으로 몸을 단련해요.
 가볍다|gabyeopda|a|무겁지 않다|light|軽い|轻|nhẹ|가벼운 운동부터 시작해요.
 힘들다|himdeulda|a|하기 어렵고 지치다|hard, tiring|きつい|吃力|vất vả, mệt|처음에는 달리기가 힘들어요.
-꾸준히|kkujunhi|d|쉬지 않고 계속해서|steadily|こつこつ|坚持地|đều đặn|꾸준히 운동하면 건강해져요.
+자세|jase|n|자세|posture|姿勢|姿势|tư thế|운동할 때 자세가 중요해요.
 영양|yeongyang|n|몸에 필요한 성분|nutrition|栄養|营养|dinh dưỡng|영양이 풍부한 음식을 먹어요.
 식습관|sikseupgwan|n|음식을 먹는 버릇|eating habits|食習慣|饮食习惯|thói quen ăn uống|식습관을 조금씩 바꾸고 있어요.
 채소|chaeso|n|잎이나 뿌리를 먹는 식물|vegetable|野菜|蔬菜|rau củ|채소를 매일 먹으려고 해요.
 열량|yeollyang|n|음식이 가진 에너지|calories|カロリー|热量|calo|열량이 낮은 음식을 골라요.
 짜다|jjada|a|소금 맛이 강하다|salty|塩辛い|咸|mặn|국이 너무 짜요.
-싱겁다|singgeopda|a|맛이 약하다|bland|薄味だ|淡|nhạt|저는 싱거운 음식이 좋아요.
+단백질|danbaekjil|n|단백질|protein|たんぱく質|蛋白质|chất đạm|고기에는 단백질이 많아요.
 거르다|georeuda|v|차례를 빼고 건너뛰다|to skip|抜く|漏掉|bỏ (bữa)|아침을 거르면 힘이 없어요.
 과식하다|gwasikada|v|너무 많이 먹다|to overeat|食べ過ぎる|暴食|ăn quá nhiều|저녁에 과식하면 힘들어요.
 섭취하다|seopchwihada|v|영양을 몸에 받아들이다|to consume|摂取する|摄取|nạp, hấp thụ|단백질을 충분히 섭취해요.
 골고루|golgoru|d|한쪽으로 치우치지 않게|evenly|まんべんなく|均匀地|đều, đủ loại|음식을 골고루 먹어요.
 스트레스|seuteureseu|n|마음이 괴롭고 긴장된 상태|stress|ストレス|压力|căng thẳng, áp lực|스트레스를 받으면 잠이 안 와요.
 숙면|sungmyeon|n|깊이 잘 자는 잠|sound sleep|熟睡|熟睡|giấc ngủ sâu|숙면을 위해 일찍 누워요.
-기분|gibun|n|마음에 느끼는 상태|mood|気分|心情|tâm trạng|산책하면 기분이 좋아져요.
+명상|myeongsang|n|명상|meditation|瞑想|冥想|thiền|잠들기 전에 명상을 해요.
 졸리다|jollida|a|잠이 오는 느낌이다|sleepy|眠い|困|buồn ngủ|점심을 먹으면 졸려요.
 우울하다|uulhada|a|마음이 가라앉고 답답하다|gloomy|憂うつだ|忧郁|u sầu|비 오는 날에는 기분이 우울해요.
 불안하다|buranhada|a|마음이 편하지 않다|anxious|不安だ|不安|lo lắng|시험 전날에는 마음이 불안해요.
@@ -66,15 +66,15 @@
 넘어지다|neomeojida|v|서 있다가 쓰러지다|to fall down|転ぶ|摔倒|ngã|눈길에서 넘어졌어요.
 조심하다|josimhada|v|다치지 않게 주의하다|to be careful|気をつける|小心|cẩn thận|계단에서는 조심하세요.
 위험하다|wiheomhada|a|다칠 가능성이 있다|dangerous|危険だ|危险|nguy hiểm|젖은 바닥은 위험해요.
-안전하다|anjeonhada|a|위험이 없다|safe|安全だ|安全|an toàn|안전하게 길을 건너요.
+붕대|bungdae|n|붕대|bandage|包帯|绷带|băng gạc|상처에 붕대를 감았어요.
 재빨리|jaeppalli|d|아주 빠르게|quickly|素早く|迅速地|nhanh chóng|재빨리 도움을 요청했어요.
 건강검진|geongangeomjin|n|몸 상태를 정기적으로 살핌|health checkup|健康診断|健康检查|khám sức khỏe|일 년에 한 번 건강검진을 받아요.
 면역력|myeonyeongnyeok|n|병을 이기는 몸의 힘|immunity|免疫力|免疫力|khả năng miễn dịch|잠을 잘 자면 면역력이 높아져요.
-습관|seupgwan|n|오래 반복해 몸에 밴 행동|habit|習慣|习惯|thói quen|좋은 습관이 건강을 지켜요.
+예방접종|yebangjeopjong|n|예방접종|vaccination|予防接種|预防接种|tiêm phòng|독감 예방접종을 맞았어요.
 위생|wisaeng|n|깨끗하게 건강을 지키는 일|hygiene|衛生|卫生|vệ sinh|음식을 만들 때는 위생이 중요해요.
 지키다|jikida|v|잃지 않게 잘 보살피다|to protect|守る|保护|giữ gìn|규칙적인 생활로 건강을 지켜요.
-씻다|ssitda|v|물로 더러움을 없애다|to wash|洗う|洗|rửa|밥 먹기 전에 손을 씻어요.
+양치하다|yangchihada|v|양치하다|to brush one's teeth|歯磨きをする|刷牙|đánh răng|식사 후에 양치해요.
 피하다|pihada|v|가까이 가지 않다|to avoid|避ける|避开|tránh|사람이 많은 곳은 피해요.
 규칙적이다|gyuchikjeogida|a|일정하게 반복되다|regular|規則的だ|有规律|đều đặn|생활이 규칙적이에요.
-깨끗하다|kkaekkeutada|a|더럽지 않고 맑다|clean|きれいだ|干净|sạch sẽ|방을 깨끗하게 치워요.
+소독하다|sodokhada|v|소독하다|to disinfect|消毒する|消毒|khử trùng|상처를 소독했어요.
 철저히|cheoljeohi|d|빈틈없이 꼼꼼하게|thoroughly|徹底的に|彻底地|triệt để|위생 관리를 철저히 해요.

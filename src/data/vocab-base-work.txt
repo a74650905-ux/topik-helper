@@ -2,17 +2,17 @@
 회의|hoeui|n|여럿이 모여 의논하는 일|meeting|会議|会议|cuộc họp|오후에 회의가 있어요.
 일|il|n|직업, 해야 하는 것|work, job|仕事|工作|công việc|오늘은 일이 많아요.
 월급|wolgeup|n|한 달마다 받는 돈|monthly salary|月給|月薪|lương tháng|월급날이 기다려져요.
-동료|dongnyo|n|같이 일하는 사람|coworker|同僚|同事|đồng nghiệp|동료가 저를 도와줬어요.
-출근하다|chulgeunhada|v|일하러 회사에 가다|to go to work|出勤する|上班|đi làm|아홉 시에 출근해요.
+야근|yageun|n|야근|overtime work|残業|加班|tăng ca|오늘은 야근을 했어요.
+지각하다|jigakhada|v|지각하다|to be late|遅刻する|迟到|đi muộn|버스가 늦어서 지각했어요.
 퇴근하다|toegeunhada|v|일을 마치고 돌아가다|to leave work|退勤する|下班|tan làm|여섯 시에 퇴근해요.
-약속|yaksok|n|서로 하기로 정한 일|appointment, promise|約束|约定|cuộc hẹn, lời hứa|내일 약속이 있어요.
+거래처|georaecheo|n|거래처|client company|取引先|客户公司|đối tác|거래처에서 전화가 왔어요.
 계획|gyehoek|n|앞으로 할 일을 정한 것|plan|計画|计划|kế hoạch|여행 계획을 세웠어요.
 보고서|bogoseo|n|조사한 내용을 적은 글|report|報告書|报告书|báo cáo|보고서를 오늘까지 내야 해요.
 면접|myeonjeop|n|사람을 직접 만나 평가하는 일|job interview|面接|面试|phỏng vấn|다음 주에 면접을 봐요.
 이력서|iryeokseo|n|학력과 경력을 적은 서류|résumé|履歴書|简历|sơ yếu lý lịch|이력서를 보냈어요.
-부탁하다|butakada|v|도움을 요청하다|to ask a favor|頼む|拜托|nhờ vả|친구에게 부탁했어요.
-바쁘다|bappeuda|a|할 일이 많아 여유가 없다|busy|忙しい|忙|bận|이번 주는 아주 바빠요.
-피곤하다|pigonhada|a|몸이나 마음이 힘들다|tired|疲れている|累|mệt|오늘은 많이 피곤해요.
+지원서|jiwonseo|n|지원서|application form|応募書類|申请书|đơn ứng tuyển|지원서를 이메일로 보냈어요.
+마감일|magamil|n|마감일|deadline|締め切り日|截止日期|hạn chót|마감일이 다음 주 금요일이에요.
+기다리다|gidarida|v|기다리다|to wait|待つ|等待|chờ đợi|면접실에서 이십 분을 기다렸어요.
 준비하다|junbihada|v|미리 갖추다|to prepare|準備する|准备|chuẩn bị|발표를 준비해요.
 연락하다|yeollakada|v|소식을 전하다|to contact|連絡する|联系|liên lạc|도착하면 연락할게요.
 휴가|hyuga|n|일을 쉬는 기간|vacation (leave)|休暇|休假|kỳ nghỉ phép|다음 달에 휴가를 가요.

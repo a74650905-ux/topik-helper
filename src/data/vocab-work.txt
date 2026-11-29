@@ -1,20 +1,20 @@
 서류|seoryu|n|일에 쓰는 글이 적힌 종이|documents|書類|文件|giấy tờ, hồ sơ|서류를 책상 위에 놓았어요.
 자료|jaryo|n|참고하거나 쓰는 재료|data, materials|資料|资料|tài liệu|회의 자료를 미리 준비했어요.
 일정|iljeong|n|날짜별로 정한 계획|schedule|日程|日程|lịch trình|이번 주 일정을 확인해요.
-제출하다|jechulhada|v|서류를 내다|to submit|提出する|提交|nộp|보고서를 금요일까지 제출해요.
-정리하다|jeongnihada|v|흩어진 것을 가지런히 하다|to organize|整理する|整理|sắp xếp|책상 위 서류를 정리해요.
+결재하다|gyeoljaehada|v|결재하다|to approve a document|決裁する|审批|phê duyệt|팀장님이 서류를 결재했어요.
+보관하다|bogwanhada|v|보관하다|to keep, store|保管する|保管|lưu giữ|중요한 서류는 금고에 보관하세요.
 복잡하다|bokjaphada|a|여러 가지가 얽혀 있다|complicated|複雑だ|复杂|phức tạp|이 서류는 양식이 복잡해요.
 꼼꼼하다|kkomkkomhada|a|빈틈없이 자세하다|meticulous|丁寧だ|细致|tỉ mỉ, cẩn thận|지은 씨는 일을 꼼꼼하게 해요.
 미리|miri|d|어떤 일이 있기 전에|in advance|前もって|提前|trước|자료를 미리 보내 주세요.
 마감|magam|n|정한 기한의 끝|deadline|締め切り|截止|hạn chót|마감이 내일이에요.
 처리하다|cheorihada|v|일을 해결해 끝내다|to handle|処理する|处理|xử lý|급한 일부터 처리해요.
-의견|uigyeon|n|어떤 일에 대한 생각|opinion|意見|意见|ý kiến|제 의견을 말씀드릴게요.
+회의실|hoeuisil|n|회의실|meeting room|会議室|会议室|phòng họp|회의실을 예약해 주세요.
 안건|angeon|n|회의에서 다룰 문제|agenda item|議題|议题|nội dung nghị sự|오늘 안건은 세 가지예요.
 결론|gyeollon|n|의논 끝에 내린 판단|conclusion|結論|结论|kết luận|회의 결론을 메모해요.
 발표하다|balpyohada|v|여러 사람 앞에서 알리다|to present|発表する|发表|phát biểu, trình bày|민수가 새 계획을 발표해요.
 의논하다|uinonhada|v|서로 생각을 나누다|to discuss|相談する|商量|bàn bạc|동료와 일정을 의논했어요.
 동의하다|donguihada|v|같은 생각을 가지다|to agree|同意する|同意|đồng ý|저도 그 의견에 동의해요.
-설명하다|seolmyeonghada|v|알기 쉽게 말해 주다|to explain|説明する|说明|giải thích|하나가 계획을 설명해요.
+반대하다|bandaehada|v|반대하다|to oppose|反対する|反对|phản đối|그 계획에 반대하는 사람도 있어요.
 확실하다|hwaksilhada|a|틀림없이 분명하다|certain|確かだ|确定|chắc chắn|결과는 아직 확실하지 않아요.
 적절하다|jeokjeolhada|a|알맞고 마땅하다|appropriate|適切だ|恰当|thích hợp|이 방법이 가장 적절해요.
 반드시|bandeusi|d|틀림없이 꼭|definitely|必ず|一定|nhất định|내일까지 반드시 끝내 주세요.
@@ -27,7 +27,7 @@
 자격|jagyeok|n|일을 할 수 있는 조건|qualification|資格|资格|tư cách|지원 자격을 확인해 보세요.
 성실하다|seongsilhada|a|정성스럽고 부지런하다|diligent|誠実だ|踏实|chăm chỉ|하나는 성실하게 일해요.
 유능하다|yuneunghada|a|일을 잘하는 능력이 있다|capable|有能だ|有能力|có năng lực|유능한 직원이 많아요.
-먼저|meonjeo|d|다른 것보다 앞서|first|まず|先|trước tiên|먼저 이력서를 내세요.
+면접관|myeonjeopgwan|n|면접관|interviewer|面接官|面试官|người phỏng vấn|면접관이 세 분이었어요.
 급여|geubyeo|n|일의 대가로 받는 돈|pay, salary|給与|薪酬|tiền lương|이번 달 급여가 올랐어요.
 보너스|boneoseu|n|월급 외에 더 받는 돈|bonus|ボーナス|奖金|tiền thưởng|연말에 보너스를 받아요.
 복지|bokji|n|삶을 편하게 하는 제도|benefits, welfare|福利厚生|福利|phúc lợi|이 회사는 복지가 좋아요.
@@ -35,7 +35,7 @@
 신청하다|sincheonghada|v|해 달라고 요청하다|to apply for|申請する|申请|đăng ký|휴가를 미리 신청하세요.
 받다|batda|v|주는 것을 가지다|to receive|もらう|收到|nhận|급여를 받아서 기뻐요.
 올리다|ollida|v|수준이나 값을 높이다|to raise|上げる|提高|tăng|회사가 급여를 올려 주었어요.
-부족하다|bujokada|a|충분하지 않다|insufficient|足りない|不足|thiếu|휴가 일수가 부족해요.
+수당|sudang|n|수당|allowance, extra pay|手当|津贴|phụ cấp|야근 수당을 받았어요.
 넉넉하다|neongneokada|a|모자라지 않고 많다|ample|十分だ|充裕|dư dả|이번 달 예산은 넉넉해요.
 매달|maedal|d|한 달 한 달마다|every month|毎月|每月|hằng tháng|매달 말에 급여가 들어와요.
 부서|buseo|n|회사 조직을 나눈 단위|department|部署|部门|bộ phận|저는 영업 부서에서 일해요.
@@ -47,12 +47,12 @@
 승진하다|seungjinhada|v|직급이 올라가다|to be promoted|昇進する|晋升|thăng chức|지은 씨가 부장으로 승진했어요.
 엄격하다|eomgyeokada|a|규칙을 철저히 지키게 하다|strict|厳しい|严格|nghiêm khắc|우리 부장님은 일에 엄격해요.
 든든하다|deundeunhada|a|믿음직해서 마음이 놓이다|reassuring|頼もしい|可靠|vững tâm|선배가 있어서 든든해요.
-서로|seoro|d|둘 이상이 함께 맞대어|each other|お互い|互相|lẫn nhau|팀원들이 서로 도와요.
+책임지다|chaegimjida|v|책임지다|to take responsibility|責任を負う|负责|chịu trách nhiệm|이 일은 제가 책임질게요.
 계약|gyeyak|n|조건을 문서로 정한 약속|contract|契約|合同|hợp đồng|다음 주에 계약을 해요.
 고객|gogaek|n|물건을 사는 손님|customer|顧客|客户|khách hàng|고객이 전화로 문의했어요.
 거래|georae|n|물건을 사고파는 일|transaction|取引|交易|giao dịch|그 회사와 거래를 시작했어요.
 배송|baesong|n|물건을 가져다주는 일|delivery|配送|配送|giao hàng|배송은 이틀 걸려요.
-주문하다|jumunhada|v|물건을 보내 달라고 청하다|to order|注文する|订购|đặt hàng|사무용품을 주문했어요.
+납품하다|napdumhada|v|납품하다|to deliver goods|納品する|交货|giao hàng|다음 주에 물건을 납품할 거예요.
 협상하다|hyeopsanghada|v|조건을 두고 의논하다|to negotiate|交渉する|谈判|đàm phán|가격을 두고 협상해요.
 제안하다|jeanhada|v|계획이나 생각을 내놓다|to propose|提案する|提议|đề xuất|민수가 새 방법을 제안했어요.
 저렴하다|jeoryeomhada|a|값이 싸다|inexpensive|安い|便宜|rẻ|가격이 저렴해서 인기가 많아요.
@@ -67,7 +67,7 @@
 접속하다|jeopsokada|v|인터넷이나 서버에 연결하다|to log in, to connect|接続する|连接|kết nối|사내 사이트에 접속했어요.
 느리다|neurida|a|속도가 빠르지 않다|slow|遅い|慢|chậm|인터넷이 너무 느려요.
 편리하다|pyeollihada|a|쓰기에 편하고 쉽다|convenient|便利だ|方便|tiện lợi|화상 회의는 아주 편리해요.
-다시|dasi|d|한 번 더|again|もう一度|再|lại|파일을 다시 보내 주세요.
+백업|baegeop|n|백업|backup|バックアップ|备份|sao lưu|중요한 파일은 백업해 두세요.
 평가|pyeongga|n|가치나 수준을 판단함|evaluation|評価|评价|đánh giá|올해 평가 결과가 나왔어요.
 성과|seonggwa|n|일해서 얻은 좋은 결과|results, achievement|成果|成果|thành quả|이번 분기에 큰 성과를 냈어요.
 목표|mokpyo|n|이루려고 하는 대상|goal|目標|目标|mục tiêu|올해 목표를 세웠어요.
@@ -76,5 +76,5 @@
 퇴사하다|toesahada|v|회사를 그만두다|to leave a company|退社する|离职|nghỉ việc|다음 달에 퇴사해요.
 개선하다|gaeseonhada|v|나쁜 점을 고쳐 좋게 하다|to improve|改善する|改善|cải thiện|업무 방식을 개선해요.
 뛰어나다|ttwieonada|a|남보다 훨씬 낫다|outstanding|優れている|出色|xuất sắc|서윤 씨는 실력이 뛰어나요.
-아쉽다|aswipda|a|만족스럽지 못해 서운하다|disappointing|惜しい|遗憾|tiếc|이번 결과는 조금 아쉬워요.
+성장하다|seongjanghada|v|성장하다|to grow|成長する|成长|trưởng thành|이번 해에 많이 성장했어요.
 꾸준히|kkujunhi|d|한결같이 계속해서|steadily|着実に|坚持|kiên trì|꾸준히 노력해서 좋은 평가를 받았어요.

@@ -6,12 +6,12 @@
 닮다|damda|v|모습이 비슷하다|to resemble|似る|像|giống|저는 어머니를 닮았어요.
 키우다|kiuda|v|자라도록 돌보다|to raise|育てる|养育|nuôi dưỡng|부모님이 저를 잘 키웠어요.
 화목하다|hwamokada|a|가족이 사이좋다|harmonious|仲睦まじい|和睦|hòa thuận|우리 가족은 화목해요.
-가깝다|gakkapda|a|거리나 사이가 멀지 않다|close|近い|近|gần|형과 저는 아주 가까워요.
+사촌|sachon|n|사촌|cousin|いとこ|表亲|anh chị em họ|사촌 동생이 서울에 살아요.
 함께|hamkke|d|한곳에서 같이|together|一緒に|一起|cùng nhau|가족과 함께 저녁을 먹어요.
 이웃|iut|n|가까이 사는 사람|neighbor|隣人|邻居|hàng xóm|이웃과 자주 인사해요.
 선배|seonbae|n|나이나 경력이 많은 사람|senior|先輩|前辈|tiền bối|선배가 저를 도와줘요.
 동료|dongnyo|n|같은 곳에서 일하는 사람|coworker|同僚|同事|đồng nghiệp|동료와 점심을 먹어요.
-친구|chingu|n|가깝게 지내는 사람|friend|友達|朋友|bạn|친구와 영화를 봐요.
+후배|hubae|n|후배|junior (school or work)|後輩|后辈|hậu bối|대학교 후배와 점심을 먹었어요.
 소개하다|sogaehada|v|서로 알게 해 주다|to introduce|紹介する|介绍|giới thiệu|제 친구를 소개할게요.
 사귀다|sagwida|v|가까이 지내다|to make friends|付き合う|交往|kết bạn|새 친구를 사귀었어요.
 만나다|mannada|v|사람을 서로 보다|to meet|会う|见面|gặp|주말에 친구를 만나요.
@@ -26,7 +26,7 @@
 가르치다|gareuchida|v|지식을 알려 주다|to teach|教える|教|dạy|하나 씨가 저에게 노래를 가르쳐요.
 취직하다|chwijikada|v|직장을 얻다|to get a job|就職する|就业|xin được việc|오빠가 올해 취직했어요.
 유명하다|yumyeonghada|a|이름이 널리 알려지다|famous|有名だ|有名|nổi tiếng|그 가수는 아주 유명해요.
-바쁘다|bappeuda|a|할 일이 많아 여유가 없다|busy|忙しい|忙|bận|요즘 정말 바빠요.
+아르바이트|areubaiteu|n|아르바이트|part-time job|アルバイト|兼职|việc làm thêm|방학 동안 카페에서 아르바이트를 해요.
 열심히|yeolsimhi|d|온 힘을 다해서|hard|一生懸命|努力地|chăm chỉ|서윤 씨는 열심히 일해요.
 기분|gibun|n|마음에 느끼는 상태|mood|気分|心情|tâm trạng|오늘은 기분이 좋아요.
 마음|maeum|n|느끼고 생각하는 속|heart, mind|心|心|tấm lòng|친구의 마음을 알아요.
@@ -37,24 +37,24 @@
 기쁘다|gippeuda|a|마음이 매우 좋다|glad|嬉しい|高兴|vui|선물을 받아서 기뻐요.
 슬프다|seulpeuda|a|마음이 아파 울고 싶다|sad|悲しい|悲伤|buồn|슬픈 영화를 봤어요.
 외롭다|oeropda|a|혼자라서 쓸쓸하다|lonely|寂しい|孤单|cô đơn|혼자 있으면 외로워요.
-너무|neomu|d|정도가 지나치게|too|あまりに|太|quá|오늘은 너무 피곤해요.
+부끄럽다|bukkeureopda|a|부끄럽다|to be shy, embarrassed|恥ずかしい|害羞|ngại ngùng|칭찬을 받아서 부끄러웠어요.
 성격|seonggyeok|n|사람의 마음 바탕|personality|性格|性格|tính cách|동생은 성격이 밝아요.
 습관|seupgwan|n|오랫동안 반복한 행동|habit|習慣|习惯|thói quen|일찍 일어나는 습관이 있어요.
 노력하다|noryeokada|v|애써서 힘쓰다|to try hard|努力する|努力|nỗ lực|매일 운동하려고 노력해요.
 양보하다|yangbohada|v|자리나 물건을 내주다|to yield|譲る|让给|nhường|버스에서 자리를 양보했어요.
 친절하다|chinjeolhada|a|태도가 상냥하고 부드럽다|kind|親切だ|亲切|tốt bụng|이웃이 아주 친절해요.
 착하다|chakada|a|마음씨가 바르고 부드럽다|good-natured|優しい|善良|hiền lành|지은 씨는 마음이 착해요.
-조용하다|joyonghada|a|소리가 없거나 말이 적다|quiet|静かだ|安静|yên tĩnh|형은 말이 없고 조용해요.
+부지런하다|bujireonhada|a|부지런하다|diligent|勤勉だ|勤劳|siêng năng|그는 아침 일찍 일어나는 부지런한 사람이에요.
 게으르다|geeureuda|a|움직이기 싫어하다|lazy|怠け者だ|懒惰|lười biếng|동생은 게으른 사람이 아니에요.
 활발하다|hwalbalhada|a|생기 있고 적극적이다|lively|活発だ|活泼|hoạt bát|준호는 활발한 학생이에요.
-항상|hangsang|d|언제나 늘|always|いつも|总是|luôn luôn|항상 웃는 얼굴이에요.
+솔직하다|soljikhada|a|솔직하다|honest, frank|正直だ|坦率|thẳng thắn|솔직하게 이야기해 주세요.
 얼굴|eolgul|n|눈·코·입이 있는 곳|face|顔|脸|khuôn mặt|그 아이는 얼굴이 작아요.
 키|ki|n|서 있을 때 몸의 높이|height|身長|身高|chiều cao|동생은 키가 커요.
 나이|nai|n|태어나서 살아온 햇수|age|年齢|年龄|tuổi|할아버지의 나이는 일흔 살이에요.
 자라다|jarada|v|몸이나 키가 커지다|to grow|育つ|成长|lớn lên|아이가 빨리 자라요.
 늙다|neukda|v|나이가 많아지다|to grow old|老いる|变老|già đi|할머니는 조금 늙으셨어요.
 잘생기다|jalsaenggida|v|얼굴이 보기 좋게 생기다|to be handsome|ハンサムだ|帅气|đẹp trai|준호 씨는 잘생겼어요.
-예쁘다|yeppeuda|a|보기에 좋고 곱다|pretty|きれいだ|漂亮|đẹp|하나는 웃는 얼굴이 예뻐요.
+날씬하다|nalssinhada|a|날씬하다|slim|細い|苗条|thon gọn|요즘 운동해서 날씬해졌어요.
 젊다|jeomda|a|나이가 많지 않다|young|若い|年轻|trẻ|선생님은 아주 젊어요.
 귀엽다|gwiyeopda|a|작고 사랑스럽다|cute|かわいい|可爱|dễ thương|아기가 정말 귀여워요.
 아직|ajik|d|어떤 상태가 계속되어|still|まだ|还|vẫn|동생은 아직 어려요.
@@ -97,4 +97,4 @@
 사용하다|sayonghada|v|물건이나 말을 쓰다|to use|使用する|使用|sử dụng|한국어를 매일 사용해요.
 다양하다|dayanghada|a|종류가 여러 가지이다|diverse|多様だ|多样|đa dạng|이 도시에는 다양한 음식이 있어요.
 낯설다|natseolda|a|익숙하지 않다|unfamiliar|見慣れない|陌生|xa lạ|새 동네가 아직 낯설어요.
-모두|modu|d|빠짐없이 다|all|みんな|都|tất cả|반 친구들이 모두 와요.
+적응하다|jeogeunghada|v|적응하다|to adapt|適応する|适应|thích nghi|한국 생활에 빨리 적응했어요.

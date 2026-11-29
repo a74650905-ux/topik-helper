@@ -2,13 +2,13 @@
 병원|byeongwon|n|아픈 사람을 치료하는 곳|hospital|病院|医院|bệnh viện|병원에 가서 검사를 받았어요.
 약|yak|n|병을 고치는 물질|medicine|薬|药|thuốc|하루에 세 번 약을 먹어요.
 약국|yakguk|n|약을 파는 곳|pharmacy|薬局|药店|hiệu thuốc|약국에서 약을 샀어요.
-의사|uisa|n|병을 고치는 사람|doctor|医者|医生|bác sĩ|의사가 천천히 설명해 줬어요.
+간호사|ganhosa|n|간호사|nurse|看護師|护士|y tá|간호사가 체온을 재 주었어요.
 감기|gamgi|n|기침과 열이 나는 병|cold|風邪|感冒|cảm lạnh|감기에 걸렸어요.
 열|yeol|n|몸의 온도가 높은 상태|fever|熱|发烧|sốt|밤새 열이 났어요.
 기침|gichim|n|숨을 세게 내뱉는 소리|cough|咳|咳嗽|ho|기침이 계속 나요.
 두통|dutong|n|머리가 아픈 증상|headache|頭痛|头痛|đau đầu|두통 때문에 쉬었어요.
 아프다|apeuda|a|몸이 괴롭다|to be sick, to hurt|痛い|疼|đau, ốm|배가 아파요.
-쉬다|swida|v|몸을 편하게 두다|to rest|休む|休息|nghỉ ngơi|오늘은 집에서 쉬어요.
+다이어트|daieoteu|n|다이어트|diet|ダイエット|减肥|ăn kiêng|요즘 다이어트를 하고 있어요.
 운동|undong|n|몸을 움직이는 활동|exercise|運動|运动|tập thể dục|매일 저녁에 운동해요.
 수면|sumyeon|n|잠을 자는 일|sleep|睡眠|睡眠|giấc ngủ|수면이 부족하면 피곤해요.
 식사|siksa|n|끼니로 음식을 먹는 일|meal|食事|用餐|bữa ăn|식사는 천천히 하세요.
