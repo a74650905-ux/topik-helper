@@ -78,9 +78,16 @@ export function Review({ q, picked }) {
 }
 
 /* ---------------- mode selection ---------------- */
+// Remember the track while the tab is open, so backing out of a test returns to the same level.
+let lastTier = 'b';
+
 export function ExamSelect() {
   const { t, tp, db, go, speech, setSession } = useApp();
-  const [tier, setTier] = useState('b');
+  const [tier, setTierState] = useState(lastTier);
+  const setTier = (id) => {
+    lastTier = id;
+    setTierState(id);
+  };
   const listenBlocked = !speech.supported || speech.hasKo === false;
   const counts = tierCounts(tier);
   const tierMeta = TIERS.find((x) => x.id === tier) || TIERS[0];
@@ -137,7 +144,7 @@ export function ExamSelect() {
                   </span>
                   {m.id === 'quick' ? null : m.id === 'all' ? (
                     <span className="mode-real">
-                      {t('realAll', { l: counts.listen, lm: tierMeta.listenMin, r: counts.read, rm: tierMeta.readMin })}
+                      {t('realAll', { n: counts.total, lm: tierMeta.listenMin, rm: tierMeta.readMin })}
                     </span>
                   ) : (
                     <span className="mode-real">{t('realExamLine', { n, min })}</span>
