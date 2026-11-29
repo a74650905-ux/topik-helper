@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useApp, Ring, Bar, IconArrow, IconCheck, IconSpeaker } from '../ui.jsx';
+import { useApp, Ring, Bar, IconArrow, IconCheck, IconSpeaker, PlayingBars } from '../ui.jsx';
 import { COURSES, STEPS_PER_COURSE, stepWords } from '../data.js';
 import { LANG_NAMES } from '../langs.js';
 import { PASS_SCORE, buildStepQuiz, courseDoneCount, meaningOf, nextStep, stepKey, stepState } from '../logic.js';
 import { speakOnce } from '../speech.js';
 import { recordAnswer } from '../storage.js';
 import { newSeed } from '../util.js';
+
+const MARKS = ['①', '②', '③', '④'];
 
 /* ---------------- course list ---------------- */
 export function CourseList() {
@@ -54,7 +56,7 @@ function StepCell({ course, step }) {
     sub = <span>{t('cellReady')}</span>;
     aria = `${t('stepLabel', { n: step })}, ${t('cellReadyAria')}`;
   } else if (st.kind === 'learning') {
-    sub = <span>{`${st.seen}/10`}</span>;
+    sub = <span className="tabular">{`${st.seen}/10`}</span>;
     aria = `${t('stepLabel', { n: step })}, ${t('cellLearningAria', { n: st.seen })}`;
   }
   return (
@@ -74,6 +76,7 @@ function StepCell({ course, step }) {
 
 export function CourseDetail({ course }) {
   const { t, db, go } = useApp();
+  const c = COURSES.find((x) => x.id === course) || { level: 1 };
   const n = courseDoneCount(db, course);
   const next = nextStep(db);
   const nextHere = next && next.course === course ? next.step : null;
@@ -87,10 +90,19 @@ export function CourseDetail({ course }) {
   const target = nextHere || firstOpen;
   return (
     <main className="page narrow">
-      <p className="lead">
-        {t('courseSummary', { name: t(`course_${course}`), n })}
-        {target ? ` · ${t('nextStepIs', { n: target })}` : ''}
-      </p>
+      <section className="course-head">
+        <div className="course-head-copy">
+          <p className="course-figure tabular">
+            {n}
+            <span className="course-figure-max">/10</span>
+          </p>
+          <p className="sm muted">
+            {t(c.level === 1 ? 'levelI' : 'levelII')}
+            {target ? ` · ${t('nextStepIs', { n: target })}` : ` · ${t('courseAllDone')}`}
+          </p>
+        </div>
+        <Ring value={n} max={STEPS_PER_COURSE} size={64} stroke={8} label={t('courseCount', { n })} />
+      </section>
       <div className="cells" role="list">
         {Array.from({ length: STEPS_PER_COURSE }, (_, i) => (
           <div role="listitem" key={i} className="cell-item">
@@ -119,7 +131,7 @@ export function CourseDetail({ course }) {
 
 /* ---------------- vocabulary cards ---------------- */
 export function Learn({ course, step, onlyIds }) {
-  const { t, lang, db, commit, go, speech } = useApp();
+  const { t, tp, lang, db, commit, go, speech } = useApp();
   const words = useMemo(() => {
     const all = stepWords(course, step);
     return onlyIds ? all.filter((w) => onlyIds.includes(w.id)) : all;
@@ -128,10 +140,37 @@ export function Learn({ course, step, onlyIds }) {
   const [flipped, setFlipped] = useState(false);
   const [marks, setMarks] = useState({}); // wordId -> true (known) / false (again)
   const [finished, setFinished] = useState(false);
+  const [speaking, setSpeaking] = useState(false);
+  const speakRef = useRef(null);
   const w = words[idx];
+  const rate = db.settings.rate;
+
+  useEffect(() => () => {
+    if (speakRef.current) speakRef.current.cancel();
+  }, []);
+
+  const speak = (e) => {
+    if (e) {
+      e.stopPropagation();
+      e.preventDefault();
+    }
+    if (!w) return;
+    if (speaking) {
+      if (speakRef.current) speakRef.current.cancel();
+      setSpeaking(false);
+      return;
+    }
+    speakRef.current = speakOnce(w.ko, rate, {
+      onStart: () => setSpeaking(true),
+      onEnd: () => setSpeaking(false),
+      onError: () => setSpeaking(false),
+    });
+  };
 
   const judge = (known) => {
     if (!w) return;
+    if (speakRef.current) speakRef.current.cancel();
+    setSpeaking(false);
     const prev = db.vocab[w.id] || { seen: 0, known: false, last: 0 };
     const vocab = { ...db.vocab, [w.id]: { seen: prev.seen + 1, known, last: Date.now() } };
     const seenNow = stepWords(course, step).filter((x) => vocab[x.id] && vocab[x.id].seen > 0).length;
@@ -159,8 +198,13 @@ export function Learn({ course, step, onlyIds }) {
     const st = stepState(db, course, step);
     return (
       <main className="page narrow">
-        <p className="hero">{t('learnDone', { known: knownN, total: words.length })}</p>
-        <p className="muted">{againIds.length > 0 ? tp2(t, 'againCount', againIds.length) : t('learnAllKnown')}</p>
+        <div className="finish-card">
+          <p className="hero tabular">{`${knownN}/${words.length}`}</p>
+          <p className="title">{t('learnDone', { known: knownN, total: words.length })}</p>
+          <p className="muted">
+            {againIds.length > 0 ? tp('againCount', againIds.length) : t('learnAllKnown')}
+          </p>
+        </div>
         <div className="stack">
           {st.kind !== 'new' && st.kind !== 'learning' ? (
             <button type="button" className="btn primary block" onClick={() => go('stepquiz', { course, step })}>
@@ -182,14 +226,15 @@ export function Learn({ course, step, onlyIds }) {
   }
 
   const flip = () => setFlipped((f) => !f);
-  const rate = db.settings.rate;
   const others = ['ko', 'en', 'ja', 'zh', 'vi'].filter((c) => c !== lang);
+  const voiceOff = !speech.supported;
   return (
     <>
       <main className="page narrow with-bar">
         <div className="session-top">
-          <span className="count">{`${idx + 1}/${words.length}`}</span>
+          <span className="count tabular">{`${idx + 1}/${words.length}`}</span>
           <span className="chip">{t(`course_${course}`)}</span>
+          <span className="chip">{t('stepLabel', { n: step })}</span>
         </div>
         <Bar value={idx} max={words.length} label={t('progress')} />
         <div
@@ -208,6 +253,14 @@ export function Learn({ course, step, onlyIds }) {
         >
           <div className="flip-inner">
             <div className="flip-face front" aria-hidden={flipped}>
+              <button
+                type="button"
+                className={`card-speak${speaking ? ' is-on' : ''}`}
+                onClick={speak}
+                aria-label={speaking ? t('speakStop') : t('speakWord', { word: w.ko })}
+              >
+                {speaking ? <PlayingBars /> : <IconSpeaker size={18} />}
+              </button>
               <span className="word">{w.ko}</span>
               <span className="sm muted">
                 {t(`pos_${w.pos}`)} · {w.rom}
@@ -239,9 +292,9 @@ export function Learn({ course, step, onlyIds }) {
           </div>
         </div>
         <div className="tools">
-          <button type="button" className="btn" disabled={!speech.supported} onClick={() => speakOnce(w.ko, rate)}>
-            <IconSpeaker />
-            {t('speak')}
+          <button type="button" className={`btn${speaking ? ' is-on' : ''}`} disabled={voiceOff} onClick={speak}>
+            {speaking ? <PlayingBars /> : <IconSpeaker />}
+            {speaking ? t('speakPlaying') : t('speak')}
           </button>
           {!speech.supported ? <p className="sm muted">{t('speakOff')}</p> : null}
           {speech.supported && speech.hasKo === false ? <p className="sm muted">{t('speakNoVoice')}</p> : null}
@@ -261,26 +314,38 @@ export function Learn({ course, step, onlyIds }) {
   );
 }
 
-function tp2(t, key, n) {
-  return t(key, { n });
-}
-
 /* ---------------- Step check quiz (choose the meaning) ---------------- */
 export function StepQuiz({ course, step }) {
   const { t, lang, db, commit, go, speech } = useApp();
-  const [seed] = useState(() => newSeed());
+  const [seed, setSeed] = useState(() => newSeed());
   const quiz = useMemo(() => buildStepQuiz(course, step, lang, seed), [course, step, lang, seed]);
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState(null);
   const [submitted, setSubmitted] = useState(false);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [speaking, setSpeaking] = useState(false);
+  const speakRef = useRef(null);
   const wasDone = useRef(stepState(db, course, step).kind === 'done');
   const words = stepWords(course, step);
+
+  // The option list is built from the selected language, so a language switch starts this check over.
+  useEffect(() => {
+    setSeed(newSeed());
+    setIdx(0);
+    setPicked(null);
+    setSubmitted(false);
+    setScore(0);
+    setFinished(false);
+  }, [lang]);
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
   }, [idx, finished]);
+
+  useEffect(() => () => {
+    if (speakRef.current) speakRef.current.cancel();
+  }, []);
 
   if (words.length === 0 || quiz.length === 0) {
     return (
@@ -293,6 +358,20 @@ export function StepQuiz({ course, step }) {
   const q = quiz[idx];
   const word = words.find((x) => x.id === q.wordId);
   const ok = submitted && picked === q.ans;
+
+  const speak = () => {
+    if (!word) return;
+    if (speaking) {
+      if (speakRef.current) speakRef.current.cancel();
+      setSpeaking(false);
+      return;
+    }
+    speakRef.current = speakOnce(word.ko, db.settings.rate, {
+      onStart: () => setSpeaking(true),
+      onEnd: () => setSpeaking(false),
+      onError: () => setSpeaking(false),
+    });
+  };
 
   const submit = () => {
     if (picked === null || submitted) return;
@@ -322,9 +401,9 @@ export function StepQuiz({ course, step }) {
       <main className="page narrow">
         <div className={`stamp-card${passed ? ' is-pass' : ''}`} style={passed ? { background: `var(--step-${step})` } : undefined}>
           <span className="stamp-check" aria-hidden="true">
-            {passed ? <IconCheck size={32} /> : null}
+            {passed ? <IconCheck size={34} /> : null}
           </span>
-          <p className="hero">{`${score}/${quiz.length}`}</p>
+          <p className="hero tabular">{`${score}/${quiz.length}`}</p>
           <p className="title">
             {passed ? t('stepCompleted', { n: step }) : t('stepNotYet', { need: PASS_SCORE })}
           </p>
@@ -354,16 +433,21 @@ export function StepQuiz({ course, step }) {
     <>
       <main className="page narrow with-bar">
         <div className="session-top">
-          <span className="count">{`${idx + 1}/${quiz.length}`}</span>
+          <span className="count tabular">{`${idx + 1}/${quiz.length}`}</span>
           <span className="chip">{t('stepQuizTag')}</span>
         </div>
         <Bar value={idx + (submitted ? 1 : 0)} max={quiz.length} label={t('progress')} />
         <p className="sm muted ask">{t('pickMeaning')}</p>
-        <p className="word quiz-word">{word.ko}</p>
-        <div className="tools">
-          <button type="button" className="btn" disabled={!speech.supported} onClick={() => speakOnce(word.ko, db.settings.rate)}>
-            <IconSpeaker />
-            {t('speak')}
+        <div className="quiz-word-row">
+          <p className="word quiz-word">{word.ko}</p>
+          <button
+            type="button"
+            className={`card-speak${speaking ? ' is-on' : ''}`}
+            onClick={speak}
+            disabled={!speech.supported}
+            aria-label={speaking ? t('speakStop') : t('speakWord', { word: word.ko })}
+          >
+            {speaking ? <PlayingBars /> : <IconSpeaker size={18} />}
           </button>
         </div>
         <ul className="opts" role="radiogroup" aria-label={t('pickMeaning')}>
@@ -376,7 +460,7 @@ export function StepQuiz({ course, step }) {
             return (
               <li key={i} role="presentation">
                 <button type="button" role="radio" aria-checked={chosen} className={cls} disabled={submitted} onClick={() => setPicked(i)}>
-                  <span className="mark">{['①', '②', '③', '④'][i]}</span>
+                  <span className="mark">{MARKS[i]}</span>
                   <span className="opt-text">{o}</span>
                   {submitted && i === q.ans ? (
                     <span className="opt-tag good">
@@ -392,7 +476,7 @@ export function StepQuiz({ course, step }) {
         </ul>
         {submitted ? (
           <section className="feedback" aria-live="polite">
-            <p className={`verdict ${ok ? 'good' : 'bad'}`}>{ok ? t('correct') : t('wrongWithAnswer', { n: ['①', '②', '③', '④'][q.ans] })}</p>
+            <p className={`verdict ${ok ? 'good' : 'bad'}`}>{ok ? t('correct') : t('wrongWithAnswer', { n: MARKS[q.ans] })}</p>
             <p className="lg">{`${word.ko} = ${meaningOf(word, lang)}`}</p>
           </section>
         ) : null}

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useApp, Bar, IconArrow, IconCheck, IconPlay, Marked } from '../ui.jsx';
+import { useApp, Bar, IconArrow, IconCheck, IconPlay, Marked, PlayingBars } from '../ui.jsx';
 import { QUESTIONS, QUESTION_BY_ID, READ_INSTR, READ_TYPES, LISTEN_TYPES } from '../data.js';
 import { MODES, buildSession, displayAnswer, displayOptions, typeStats } from '../logic.js';
 import { estimateSeconds, speakLines, stopSpeech } from '../speech.js';
@@ -92,16 +92,18 @@ export function ExamSelect() {
   return (
     <main className="page narrow">
       <p className="lead">{t('examLead')}</p>
-      <ul className="rows">
+      <ul className="mode-list">
         {MODES.map((m) => {
           const blocked = m.area === 'listen' && listenBlocked;
           const area = t(`area_${m.area}`);
           return (
             <li key={m.id}>
-              <button type="button" className="row tall" disabled={blocked} onClick={() => start({ kind: 'exam', mode: m.id })}>
-                <span className="row-main">
-                  <span className="row-title">{`TOPIK ${m.level === 1 ? 'I' : 'II'} ${area} · ${t('modeMeta', { n: m.n, min: m.minutes })}`}</span>
-                  <span className="row-sub">{t('modeReal', { area, q: m.realQ, min: m.realMin })}</span>
+              <button type="button" className="mode-row" disabled={blocked} onClick={() => start({ kind: 'exam', mode: m.id })}>
+                <span className="mode-level" aria-hidden="true">{m.level === 1 ? 'I' : 'II'}</span>
+                <span className="mode-main">
+                  <span className="mode-title">{`TOPIK ${m.level === 1 ? 'I' : 'II'} · ${area}`}</span>
+                  <span className="mode-sub tabular">{t('modeMeta', { n: m.n, min: m.minutes })}</span>
+                  <span className="mode-real">{t('modeReal', { area, q: m.realQ, min: m.realMin })}</span>
                 </span>
                 <IconArrow size={18} />
               </button>
@@ -160,7 +162,7 @@ function Player({ q, session }) {
   useEffect(
     () => () => {
       clearInterval(timer.current);
-      if (cancel.current) cancel.current();
+      if (cancel.current) cancel.current.cancel();
       stopSpeech();
     },
     []
@@ -176,6 +178,12 @@ function Player({ q, session }) {
   };
 
   const play = () => {
+    if (state === 'playing') {
+      if (cancel.current) cancel.current.cancel();
+      clearInterval(timer.current);
+      setState('done');
+      return;
+    }
     if (!canPlay) return;
     setElapsed(0);
     setState('playing');
@@ -203,22 +211,28 @@ function Player({ q, session }) {
   const shownTotal = Math.max(total, elapsed);
   return (
     <div className="player">
-      <button type="button" className="btn primary" disabled={!canPlay} onClick={play} aria-label={t('playAria', { n: free ? max : left })}>
-        <IconPlay />
-        {state === 'playing' ? t('playing') : t('play')}
+      <button
+        type="button"
+        className={`play-btn${state === 'playing' ? ' is-on' : ''}`}
+        disabled={!canPlay}
+        onClick={play}
+        aria-label={state === 'playing' ? t('playStop') : t('playAria', { n: free ? max : left })}
+      >
+        {state === 'playing' ? <PlayingBars /> : <IconPlay size={26} />}
       </button>
       <div className="player-info">
-        <p className="sm">{free ? t('playsFree') : t('playsLeft', { n: left, max })}</p>
+        <p className="player-label">{state === 'playing' ? t('playing') : state === 'done' ? t('playDone') : t('play')}</p>
+        <p className="sm muted">{free ? t('playsFree') : t('playsLeft', { n: left, max })}</p>
         <Bar value={elapsed} max={shownTotal} label={t('playProgress')} />
-        <p className="sm tabular">
+        <p className="sm tabular muted">
           {mmss(elapsed)} / {mmss(shownTotal)}
         </p>
       </div>
       <div className="sr-only" aria-live="polite">
         {state === 'playing' ? t('srPlaying') : state === 'done' ? t('srDone') : ''}
       </div>
-      {state === 'error' ? <p className="sm bad-text">{t('playFailed')}</p> : null}
-      {unavailable ? <p className="sm muted">{t('listenBlocked')}</p> : null}
+      {state === 'error' ? <p className="sm bad-text player-msg">{t('playFailed')}</p> : null}
+      {unavailable ? <p className="sm muted player-msg">{t('listenBlocked')}</p> : null}
     </div>
   );
 }
@@ -253,7 +267,6 @@ export function QuestionScreen() {
   const submitted = session.done;
   const ok = submitted && session.picked === ansD;
   const isLast = session.idx + 1 >= total;
-  const tag = `TOPIK ${session.level === 1 ? 'I' : 'II'}`;
 
   const pick = (i) => {
     if (!submitted) setSession({ ...session, picked: i });
@@ -285,8 +298,8 @@ export function QuestionScreen() {
     <>
       <main className="page narrow with-bar">
         <div className="session-top">
-          <span className="count">{`${session.idx + 1}/${total}`}</span>
-          <span className="chip">{tag}</span>
+          <span className="count tabular">{`${session.idx + 1}/${total}`}</span>
+          <span className="chip">{`TOPIK ${session.level === 1 ? 'I' : 'II'}`}</span>
           <span className="chip">{t(`area_${q.area}`)}</span>
           <span className="chip">{t(`type_${q.type}`)}</span>
         </div>
@@ -374,9 +387,15 @@ export function ResultScreen() {
 
   return (
     <main className="page narrow">
-      <p className="sm muted">{t('resultFor', { name: session.mode ? `TOPIK ${session.level === 1 ? 'I' : 'II'} ${t(`area_${session.area}`)}` : t('typePractice') })}</p>
-      <p className="hero tabular">{t('scoreLine', { c: correct, n: total })}</p>
-      <p className="lg">{t('rateLine', { r: rate })}</p>
+      <div className="result-head">
+        <p className="sm muted">
+          {t('resultFor', {
+            name: session.mode ? `TOPIK ${session.level === 1 ? 'I' : 'II'} ${t(`area_${session.area}`)}` : t('typePractice'),
+          })}
+        </p>
+        <p className="hero tabular result-score">{t('scoreLine', { c: correct, n: total })}</p>
+        <p className="lg">{t('rateLine', { r: rate })}</p>
+      </div>
 
       {Object.keys(byType).length > 0 ? (
         <section className="surface">

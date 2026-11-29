@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { useApp } from '../ui.jsx';
+import { useApp, IconSpeaker } from '../ui.jsx';
 import { LANGS } from '../langs.js';
 import { GOALS, RATES, defaultSettings, defaultStats } from '../storage.js';
+import { speakOnce } from '../speech.js';
 
 function Segment({ label, value, options, onChange }) {
   return (
@@ -19,7 +20,7 @@ function Segment({ label, value, options, onChange }) {
 }
 
 export default function Settings() {
-  const { t, lang, db, commit } = useApp();
+  const { t, lang, db, commit, speech } = useApp();
   const [step, setStep] = useState(0); // 0 = idle, 1 = asked, 2 = done
   const s = db.settings;
 
@@ -37,6 +38,10 @@ export default function Settings() {
     setStep(2);
   };
 
+  const testVoice = () => {
+    speakOnce(t('voiceSample'), s.rate, {});
+  };
+
   return (
     <main className="page narrow">
       <Segment label={t('language')} value={lang} options={LANGS.map((l) => [l.code, l.label])} onChange={(code) => commit({ lang: code })} />
@@ -47,6 +52,16 @@ export default function Settings() {
         onChange={(g) => commit({ settings: { ...s, goal: g }, stats: { ...db.stats, goal: g } })}
       />
       <Segment label={t('setRate')} value={s.rate} options={RATES.map((r) => [r, `${r.toFixed(1)}x`])} onChange={(r) => setSetting({ rate: r })} />
+      <div className="setting">
+        <p className="setting-label">{t('setVoice')}</p>
+        <p className="sm muted">
+          {!speech.supported ? t('speakOff') : speech.hasKo === false ? t('speakNoVoice') : t('speakReady')}
+        </p>
+        <button type="button" className="btn" disabled={!speech.supported} onClick={testVoice}>
+          <IconSpeaker />
+          {t('voiceTest')}
+        </button>
+      </div>
       <Segment
         label={t('setScript')}
         value={s.showScript}

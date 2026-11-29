@@ -1,5 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { AppContext, Header } from './ui.jsx';
+import {
+  AppContext,
+  BottomNav,
+  Header,
+  IconDoc,
+  IconGrid,
+  IconHome,
+  IconNote,
+} from './ui.jsx';
 import { LANGS, detectLang } from './langs.js';
 import { makeI18n } from './i18n.js';
 import * as store from './storage.js';
@@ -10,6 +18,23 @@ import { CourseList, CourseDetail, Learn, StepQuiz } from './screens/Learn.jsx';
 import { ExamSelect, QuestionScreen, ResultScreen } from './screens/Exam.jsx';
 import WrongNotes from './screens/Wrong.jsx';
 import Settings from './screens/Settings.jsx';
+
+// Which bottom tab is lit for each route (settings has no tab).
+const TAB_OF = {
+  home: 'home',
+  courses: 'courses',
+  course: 'courses',
+  learn: 'courses',
+  stepquiz: 'courses',
+  exam: 'exam',
+  q: 'exam',
+  result: 'exam',
+  wrong: 'wrong',
+  settings: null,
+};
+
+// Screens with their own sticky action bar hide the tab bar.
+const NO_TABS = new Set(['learn', 'stepquiz', 'q']);
 
 export default function App() {
   const known = useMemo(
@@ -73,6 +98,17 @@ export default function App() {
     setRoute(r);
   }, []);
 
+  const onTab = useCallback(
+    (key) => {
+      if (key === 'home') {
+        goHome();
+        return;
+      }
+      replace(key);
+    },
+    [goHome, replace]
+  );
+
   useEffect(() => {
     const meta = LANGS.find((l) => l.code === lang);
     document.documentElement.lang = meta ? meta.html : 'ko';
@@ -110,6 +146,15 @@ export default function App() {
   }
 
   const status = store.storageStatus();
+  const tabItems = [
+    { key: 'home', label: t('tabHome'), icon: <IconHome /> },
+    { key: 'courses', label: t('tabCourses'), icon: <IconGrid /> },
+    { key: 'exam', label: t('tabExam'), icon: <IconDoc /> },
+    { key: 'wrong', label: t('tabWrong'), icon: <IconNote /> },
+  ];
+  const activeTab = TAB_OF[route.name] || null;
+  const showTabs = !NO_TABS.has(route.name);
+
   let title = t('appName');
   let body = null;
   let onBack = null;
@@ -165,8 +210,19 @@ export default function App() {
 
   return (
     <AppContext.Provider value={ctx}>
-      <div className={`app${route.name === 'home' ? ' wide' : ''}`}>
-        <Header title={title} onBack={onBack} backLabel={t('back')} lang={lang} setLang={setLang} langLabel={t('language')} />
+      <div className={`app${route.name === 'home' ? ' wide' : ''}${showTabs ? ' has-tabs' : ''}`}>
+        <Header
+          title={title}
+          onBack={onBack}
+          backLabel={t('back')}
+          lang={lang}
+          setLang={setLang}
+          langLabel={t('language')}
+          nav={tabItems}
+          activeTab={activeTab}
+          onNav={onTab}
+          navLabel={t('navLabel')}
+        />
         {!status.storageOk ? (
           <p className="banner" role="status">
             {t('bannerNoStorage')}
@@ -174,6 +230,7 @@ export default function App() {
         ) : null}
         {body}
         <footer className="footer">{t('footer')}</footer>
+        {showTabs ? <BottomNav items={tabItems} active={activeTab} onNav={onTab} label={t('navLabel')} /> : null}
       </div>
     </AppContext.Provider>
   );

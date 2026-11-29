@@ -16,7 +16,7 @@ const V1 = { lang: 'topik.v1.lang', stats: 'topik.v1.stats', wrong: 'topik.v1.wr
 
 export const LANG_CODES = ['ko', 'en', 'ja', 'zh', 'vi'];
 export const GOALS = [5, 10, 20];
-export const RATES = [0.9, 1.0];
+export const RATES = [0.8, 0.9, 1.0];
 
 const status = { storageOk: true, corrupt: [] };
 export function storageStatus() {
