@@ -2,6 +2,7 @@
 // Session building sanity checks (no browser needed): node tools/self-test.mjs
 import { QUESTIONS, QUESTION_BY_ID, tierCounts, TIER_IDS, READ_TYPES, LISTEN_TYPES, typePool } from '../src/data.js';
 import { buildSession, displayAnswer, displayOptions, modeCount, makeQueue, queueJudge, REVIEW_MAX_CYCLE } from '../src/logic.js';
+import { DICT } from '../src/i18n.js';
 
 let failed = 0;
 function check(name, cond, extra = '') {
@@ -15,6 +16,10 @@ function check(name, cond, extra = '') {
 
 check('270 questions', QUESTIONS.length === 270, `got ${QUESTIONS.length}`);
 check('unique ids', new Set(QUESTIONS.map((q) => q.id)).size === QUESTIONS.length);
+const badType = QUESTIONS.filter((q) => !Object.prototype.hasOwnProperty.call(DICT.ko, 'type_' + q.type));
+check('every type has a UI label', badType.length === 0, badType.slice(0, 3).map((q) => q.id + ':' + q.type).join(', '));
+check('listening types are prefixed', QUESTIONS.filter((q) => q.area === 'listen').every((q) => q.type.startsWith('l_')));
+check('reading types are not prefixed', QUESTIONS.filter((q) => q.area === 'read').every((q) => !q.type.startsWith('l_')));
 
 const expect = { b: [30, 40, 70], i: [50, 50, 100], a: [50, 50, 100] };
 for (const tier of TIER_IDS) {

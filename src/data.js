@@ -133,6 +133,9 @@ const LEGACY = [
 
 export const QUESTIONS = [...LEGACY, ...NEW_BANK].map((q) => ({
   ...q,
+  // Listening items are stored with the short type in the JSON (place_infer) and carry the
+  // l_ prefix everywhere in the app, so both the old bank and the new files behave the same.
+  type: q.area === 'listen' && !String(q.type).startsWith('l_') ? `l_${q.type}` : q.type,
   setId: q.setId || '',
   body: q.body || '',
   prompt: q.prompt || '',
