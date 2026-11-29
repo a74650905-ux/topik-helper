@@ -41,6 +41,12 @@ for (const tier of TIER_IDS) {
 
   const quick = buildSession({ kind: 'exam', tier, mode: 'quick', wrong: {}, seed: 999 });
   check(`${tier}/quick 10`, quick.items.length === 10);
+  let sizeBad = 0;
+  for (let seed = 1; seed <= 120; seed += 1) {
+    const q = buildSession({ kind: 'exam', tier, mode: 'quick', wrong: {}, seed });
+    if (q.items.length !== 10) sizeBad += 1;
+  }
+  check(`${tier}/quick stays 10 for 120 seeds`, sizeBad === 0, `${sizeBad} seeds off`);
   check(`${tier}/quick unique`, new Set(quick.items.map((i) => i.qid)).size === 10);
   check(`${tier}/quick same track`, quick.items.every((i) => QUESTION_BY_ID[i.qid].tier === tier));
 }

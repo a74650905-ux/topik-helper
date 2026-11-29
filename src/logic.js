@@ -218,7 +218,12 @@ export function buildSession({ kind, tier, mode, type, list, wrong, seed, skipLi
     const flagged = units.map((u, i) => ({ u, i, w: u.some((q) => wrong[q.id]) ? 0 : 1 }));
     flagged.sort((a, b) => a.w - b.w || a.i - b.i);
     chosen = [];
-    for (let i = 0; i < flagged.length && chosen.length < n; i += 1) chosen.push(...flagged[i].u);
+    for (let i = 0; i < flagged.length && chosen.length < n; i += 1) {
+      const unit = flagged[i].u;
+      // A shared-passage set (2 questions) must not push a 10-question quick run to 11.
+      if (chosen.length > 0 && chosen.length + unit.length > n) continue;
+      chosen.push(...unit);
+    }
   }
   return {
     kind,
