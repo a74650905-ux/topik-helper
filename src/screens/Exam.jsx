@@ -1,0 +1,424 @@
+import { useEffect, useRef, useState } from 'react';
+import { useApp, Bar, IconArrow, IconCheck, IconPlay, Marked } from '../ui.jsx';
+import { QUESTIONS, QUESTION_BY_ID, READ_INSTR, READ_TYPES, LISTEN_TYPES } from '../data.js';
+import { MODES, buildSession, displayAnswer, displayOptions, typeStats } from '../logic.js';
+import { estimateSeconds, speakLines, stopSpeech } from '../speech.js';
+import { recordAnswer } from '../storage.js';
+import { mmss, newSeed } from '../util.js';
+
+const MARKS = ['①', '②', '③', '④'];
+
+/* ---------------- passage / review pieces ---------------- */
+export function Passage({ q }) {
+  const instr = q.setId ? '' : READ_INSTR[q.type];
+  let body = q.body || '';
+  let given = null;
+  if (q.type === 'insert') {
+    const nl = body.indexOf('\n');
+    if (nl > 0) {
+      given = body.slice(0, nl);
+      body = body.slice(nl + 1);
+    }
+  }
+  return (
+    <div className="passage">
+      {instr ? <p className="instr">{instr}</p> : null}
+      {given ? <p className="given">{given}</p> : null}
+      <div className="body" tabIndex={0} role="region" aria-label={instr || q.prompt || 'text'}>
+        <Marked text={body} />
+      </div>
+    </div>
+  );
+}
+
+function Script({ q }) {
+  const { t } = useApp();
+  const [open, setOpen] = useState(false);
+  if (!q.lines) return null;
+  return (
+    <div className="script">
+      <button type="button" className="btn" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+        {open ? t('hideScript') : t('showScript')}
+      </button>
+      {open ? (
+        <ul className="script-lines">
+          {q.lines.map((l, i) => (
+            <li key={i}>
+              <span className="who">{l.who}</span> {l.text}
+            </li>
+          ))}
+        </ul>
+      ) : null}
+    </div>
+  );
+}
+
+// Compact review of one answered question (used by results and the wrong-answer notebook).
+export function Review({ q, picked }) {
+  const { t, lang, db } = useApp();
+  const showScript = q.area === 'listen' && db.settings.showScript === 'after';
+  return (
+    <div className="review">
+      <p className="chips">
+        <span className="chip">{t(`type_${q.type}`)}</span>
+        <span className="chip">{t(q.area === 'listen' ? 'area_listen' : 'area_read')}</span>
+      </p>
+      {q.area === 'read' ? <Passage q={q} /> : <p className="lg">{q.stem}</p>}
+      {q.prompt ? <p className="prompt">{q.prompt}</p> : null}
+      <p className="sm">
+        <span className="tag-bad">{t('tagMine')}</span> {typeof picked === 'number' && q.opts[picked] !== undefined ? q.opts[picked] : '-'}
+      </p>
+      <p className="sm">
+        <span className="tag-good">{t('tagCorrect')}</span> {q.opts[q.ans]}
+      </p>
+      <p className="sm explain">{q.ex[lang] || q.ex.ko}</p>
+      {showScript ? <Script q={q} /> : null}
+    </div>
+  );
+}
+
+/* ---------------- mode selection ---------------- */
+export function ExamSelect() {
+  const { t, tp, db, go, speech, setSession } = useApp();
+  const listenBlocked = !speech.supported || speech.hasKo === false;
+
+  const start = (cfg) => {
+    const s = buildSession({ ...cfg, wrong: db.wrong, seed: newSeed() });
+    if (s.items.length === 0) return;
+    setSession(s);
+    go('q');
+  };
+
+  return (
+    <main className="page narrow">
+      <p className="lead">{t('examLead')}</p>
+      <ul className="rows">
+        {MODES.map((m) => {
+          const blocked = m.area === 'listen' && listenBlocked;
+          const area = t(`area_${m.area}`);
+          return (
+            <li key={m.id}>
+              <button type="button" className="row tall" disabled={blocked} onClick={() => start({ kind: 'exam', mode: m.id })}>
+                <span className="row-main">
+                  <span className="row-title">{`TOPIK ${m.level === 1 ? 'I' : 'II'} ${area} · ${t('modeMeta', { n: m.n, min: m.minutes })}`}</span>
+                  <span className="row-sub">{t('modeReal', { area, q: m.realQ, min: m.realMin })}</span>
+                </span>
+                <IconArrow size={18} />
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {listenBlocked ? (
+        <p className="notice" role="status">
+          {t('listenBlocked')}
+        </p>
+      ) : null}
+
+      <details className="types">
+        <summary>{t('typePractice')}</summary>
+        <ul className="rows">
+          {[...READ_TYPES.map((x) => x.code), ...LISTEN_TYPES].map((code) => {
+            const count = QUESTIONS.filter((q) => q.type === code).length;
+            const isListen = code.startsWith('l_');
+            const blocked = isListen && listenBlocked;
+            return (
+              <li key={code}>
+                <button type="button" className="row" disabled={blocked || count === 0} onClick={() => start({ kind: 'type', type: code })}>
+                  <span className="row-main">
+                    <span className="row-title">{t(`type_${code}`)}</span>
+                    <span className="row-sub">
+                      {t(isListen ? 'area_listen' : 'area_read')} · {tp('questionCount', count)}
+                    </span>
+                  </span>
+                  <IconArrow size={18} />
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </details>
+    </main>
+  );
+}
+
+/* ---------------- listening player (Web Speech API, 2 plays) ---------------- */
+function Player({ q, session }) {
+  const { t, db, speech, setSession } = useApp();
+  const max = 2;
+  const used = session.plays[q.id] || 0;
+  const left = Math.max(0, max - used);
+  const free = session.done; // after grading you can replay without limit (study mode)
+  const rate = db.settings.rate;
+  const [state, setState] = useState('idle'); // idle | playing | done | error
+  const [elapsed, setElapsed] = useState(0);
+  const [total, setTotal] = useState(() => estimateSeconds(q.lines, rate));
+  const t0 = useRef(0);
+  const timer = useRef(null);
+  const cancel = useRef(null);
+
+  useEffect(
+    () => () => {
+      clearInterval(timer.current);
+      if (cancel.current) cancel.current();
+      stopSpeech();
+    },
+    []
+  );
+
+  const unavailable = !speech.supported || speech.hasKo === false;
+  const canPlay = state !== 'playing' && (free || left > 0) && !unavailable;
+
+  const play = () => {
+    if (!canPlay) return;
+    setElapsed(0);
+    setState('playing');
+    t0.current = Date.now();
+    clearInterval(timer.current);
+    timer.current = setInterval(() => setElapsed((Date.now() - t0.current) / 1000), 250);
+    if (!free) setSession((s) => ({ ...s, plays: { ...s.plays, [q.id]: (s.plays[q.id] || 0) + 1 } }));
+    cancel.current = speakLines(q.lines, rate, {
+      onEnd: () => {
+        clearInterval(timer.current);
+        const real = (Date.now() - t0.current) / 1000;
+        setTotal(real);
+        setElapsed(real);
+        setState('done');
+      },
+      onError: () => {
+        clearInterval(timer.current);
+        setState('error');
+        if (!free) setSession((s) => ({ ...s, plays: { ...s.plays, [q.id]: Math.max(0, (s.plays[q.id] || 1) - 1) } }));
+      },
+    });
+  };
+
+  const shownTotal = Math.max(total, elapsed);
+  return (
+    <div className="player">
+      <button type="button" className="btn primary" disabled={!canPlay} onClick={play} aria-label={t('playAria', { n: free ? max : left })}>
+        <IconPlay />
+        {state === 'playing' ? t('playing') : t('play')}
+      </button>
+      <div className="player-info">
+        <p className="sm">{free ? t('playsFree') : t('playsLeft', { n: left, max })}</p>
+        <Bar value={elapsed} max={shownTotal} label={t('playProgress')} />
+        <p className="sm tabular">
+          {mmss(elapsed)} / {mmss(shownTotal)}
+        </p>
+      </div>
+      <div className="sr-only" aria-live="polite">
+        {state === 'playing' ? t('srPlaying') : state === 'done' ? t('srDone') : ''}
+      </div>
+      {state === 'error' ? <p className="sm bad-text">{t('playFailed')}</p> : null}
+      {unavailable ? <p className="sm muted">{t('listenBlocked')}</p> : null}
+    </div>
+  );
+}
+
+/* ---------------- question screen (reading + listening) ---------------- */
+export function QuestionScreen() {
+  const { t, lang, db, commit, session, setSession, go } = useApp();
+  const feedbackRef = useRef(null);
+  const item = session.items[session.idx];
+  const q = item ? QUESTION_BY_ID[item.qid] : null;
+
+  useEffect(() => {
+    if (session.done && feedbackRef.current && feedbackRef.current.scrollIntoView) {
+      feedbackRef.current.scrollIntoView({ block: 'nearest', behavior: 'auto' });
+    }
+  }, [session.done, session.idx]);
+
+  if (!q) {
+    return (
+      <main className="page narrow">
+        <p className="title">{t('noQuestions')}</p>
+        <button type="button" className="btn block" onClick={() => go('exam')}>
+          {t('title_exam')}
+        </button>
+      </main>
+    );
+  }
+
+  const opts = displayOptions(q, item);
+  const ansD = displayAnswer(q, item);
+  const total = session.items.length;
+  const submitted = session.done;
+  const ok = submitted && session.picked === ansD;
+  const isLast = session.idx + 1 >= total;
+  const tag = `TOPIK ${session.level === 1 ? 'I' : 'II'}`;
+
+  const pick = (i) => {
+    if (!submitted) setSession({ ...session, picked: i });
+  };
+
+  const submit = () => {
+    if (submitted || session.picked === null) return;
+    const good = session.picked === ansD;
+    const orig = item.perm[session.picked];
+    const wrong = { ...db.wrong };
+    if (!good) {
+      wrong[q.id] = { qid: q.id, level: session.level, area: q.area, type: q.type, picked: orig, at: Date.now(), reviewAt: null };
+    } else if (wrong[q.id]) {
+      delete wrong[q.id]; // answered correctly this time
+    }
+    commit({ stats: recordAnswer(db.stats, good), wrong });
+    setSession({ ...session, done: true, answers: [...session.answers, { qid: q.id, picked: orig, ok: good }] });
+  };
+
+  const next = () => {
+    if (!isLast) {
+      setSession({ ...session, idx: session.idx + 1, picked: null, done: false });
+    } else {
+      go('result');
+    }
+  };
+
+  return (
+    <>
+      <main className="page narrow with-bar">
+        <div className="session-top">
+          <span className="count">{`${session.idx + 1}/${total}`}</span>
+          <span className="chip">{tag}</span>
+          <span className="chip">{t(`area_${q.area}`)}</span>
+          <span className="chip">{t(`type_${q.type}`)}</span>
+        </div>
+        <Bar value={session.idx + (submitted ? 1 : 0)} max={total} label={t('progress')} />
+
+        {q.area === 'read' ? (
+          <>
+            <Passage q={q} />
+            {q.prompt ? <p className="prompt">{q.prompt}</p> : null}
+          </>
+        ) : (
+          <>
+            <p className="instr-line">{q.stem}</p>
+            <Player key={q.id} q={q} session={session} />
+          </>
+        )}
+
+        <ul className="opts" role="radiogroup" aria-label={t(`type_${q.type}`)}>
+          {opts.map((o, i) => {
+            const chosen = session.picked === i;
+            let cls = 'opt';
+            if (!submitted && chosen) cls += ' selected';
+            if (submitted && i === ansD) cls += ' is-answer';
+            if (submitted && chosen && i !== ansD) cls += ' is-mine';
+            return (
+              <li key={i} role="presentation">
+                <button type="button" role="radio" aria-checked={chosen} className={cls} disabled={submitted} onClick={() => pick(i)}>
+                  <span className="mark">{MARKS[i]}</span>
+                  <span className="opt-text">{o}</span>
+                  {submitted && i === ansD ? (
+                    <span className="opt-tag good">
+                      <IconCheck size={16} />
+                      {t('tagCorrect')}
+                    </span>
+                  ) : null}
+                  {submitted && chosen && i !== ansD ? <span className="opt-tag bad">{t('tagMine')}</span> : null}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+
+        {submitted ? (
+          <section className="feedback" aria-live="polite" ref={feedbackRef}>
+            <p className={`verdict ${ok ? 'good' : 'bad'}`}>{ok ? t('correct') : t('wrongWithAnswer', { n: MARKS[ansD] })}</p>
+            <p className="cap muted">{t('explanation')}</p>
+            <p>{q.ex[lang] || q.ex.ko}</p>
+            {q.area === 'listen' && db.settings.showScript === 'after' ? <Script q={q} /> : null}
+          </section>
+        ) : null}
+      </main>
+      <div className="bottom-bar">
+        {!submitted && session.picked === null ? <p className="cap muted bar-hint">{t('pickOne')}</p> : null}
+        <div className="bar-row">
+          {submitted ? (
+            <button type="button" className="btn primary" onClick={next}>
+              {isLast ? t('seeResult') : t('next')}
+            </button>
+          ) : (
+            <button type="button" className="btn primary" disabled={session.picked === null} onClick={submit}>
+              {t('submit')}
+            </button>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}
+
+/* ---------------- result ---------------- */
+export function ResultScreen() {
+  const { t, db, go, goHome, session, setSession } = useApp();
+  const total = session.answers.length;
+  const correct = session.answers.filter((a) => a.ok).length;
+  const rate = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const byType = typeStats(session.answers);
+  const misses = session.answers.filter((a) => !a.ok);
+
+  const retry = () => {
+    const s = buildSession({ kind: session.kind, mode: session.mode, type: session.type, wrong: db.wrong, seed: newSeed() });
+    if (s.items.length === 0) return;
+    setSession(s);
+    go('q');
+  };
+
+  return (
+    <main className="page narrow">
+      <p className="sm muted">{t('resultFor', { name: session.mode ? `TOPIK ${session.level === 1 ? 'I' : 'II'} ${t(`area_${session.area}`)}` : t('typePractice') })}</p>
+      <p className="hero tabular">{t('scoreLine', { c: correct, n: total })}</p>
+      <p className="lg">{t('rateLine', { r: rate })}</p>
+
+      {Object.keys(byType).length > 0 ? (
+        <section className="surface">
+          <h2 className="title">{t('byType')}</h2>
+          <ul className="type-rows">
+            {Object.keys(byType).map((code) => (
+              <li key={code}>
+                <div className="type-row-head">
+                  <span>{t(`type_${code}`)}</span>
+                  <span className="tabular">{`${byType[code].ok}/${byType[code].total}`}</span>
+                </div>
+                <Bar value={byType[code].ok} max={byType[code].total} label={t(`type_${code}`)} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      <h2 className="title section-gap">{t('wrongItems')}</h2>
+      {misses.length === 0 ? (
+        <p className="muted">{t('noWrongItems')}</p>
+      ) : (
+        <div className="review-list">
+          {misses.map((m) => {
+            const q = QUESTION_BY_ID[m.qid];
+            return q ? (
+              <div className="surface" key={m.qid}>
+                <Review q={q} picked={m.picked} />
+              </div>
+            ) : null;
+          })}
+        </div>
+      )}
+
+      <div className="stack">
+        {misses.length > 0 ? (
+          <button type="button" className="btn primary block" onClick={() => go('wrong')}>
+            {t('toWrongNote')}
+          </button>
+        ) : null}
+        {session.kind !== 'wrong' ? (
+          <button type="button" className="btn block" onClick={retry}>
+            {t('retryMode')}
+          </button>
+        ) : null}
+        <button type="button" className="btn block" onClick={goHome}>
+          {t('toHome')}
+        </button>
+      </div>
+    </main>
+  );
+}

@@ -1,0 +1,80 @@
+수학|suhak|n|숫자와 계산을 배우는 과목|mathematics|数学|数学|toán học|수학 시간에 문제를 풀어요.
+과학|gwahak|n|자연을 연구하는 과목|science|科学|科学|khoa học|과학 수업이 재미있어요.
+역사|yeoksa|n|지나간 일을 배우는 과목|history|歴史|历史|lịch sử|역사 책을 읽어요.
+음악|eumak|n|노래와 연주를 배우는 과목|music|音楽|音乐|âm nhạc|음악 시간에 노래를 불러요.
+미술|misul|n|그림을 그리는 과목|art|美術|美术|mỹ thuật|미술 시간에 그림을 그려요.
+전공하다|jeongonghada|v|한 분야를 깊이 공부하다|to major in|専攻する|主修|học chuyên ngành|저는 경제학을 전공해요.
+좋아하다|joahada|v|어떤 것이 마음에 들다|to like|好きだ|喜欢|thích|민수는 수학을 좋아해요.
+어렵다|eoryeopda|a|하기가 힘들다|difficult|難しい|难|khó|수학 문제는 어렵습니다.
+쉽다|swipda|a|하기가 힘들지 않다|easy|易しい|容易|dễ|이 문제는 쉽습니다.
+특히|teukhi|d|그중에서 더욱|especially|特に|特别|đặc biệt|저는 특히 음악을 좋아해요.
+연필|yeonpil|n|글씨를 쓰는 나무 도구|pencil|鉛筆|铅笔|bút chì|연필로 이름을 써요.
+공책|gongchaek|n|글을 적는 얇은 책|notebook|ノート|笔记本|vở|공책에 단어를 적어요.
+가방|gabang|n|물건을 넣어 메는 것|bag|かばん|书包|cặp sách|가방에 책을 넣어요.
+칠판|chilpan|n|선생님이 글씨를 쓰는 판|blackboard|黒板|黑板|bảng đen|칠판에 글씨를 써요.
+책상|chaeksang|n|공부할 때 쓰는 상|desk|机|书桌|bàn học|책상이 아주 커요.
+빌리다|billida|v|돌려주기로 하고 쓰다|to borrow|借りる|借|mượn|친구에게 펜을 빌렸어요.
+앉다|anda|v|의자에 엉덩이를 대다|to sit|座る|坐|ngồi|의자에 앉으세요.
+필요하다|piryohada|a|꼭 있어야 하다|to be necessary|必要だ|需要|cần thiết|공책이 필요해요.
+깨끗하다|kkaekkeutada|a|더럽지 않고 맑다|clean|きれいだ|干净|sạch sẽ|칠판이 깨끗해요.
+같이|gachi|d|다른 사람과 함께|together|一緒に|一起|cùng nhau|친구와 같이 공부해요.
+성적|seongjeok|n|시험이나 공부의 결과|grade, result|成績|成绩|thành tích|이번 성적이 좋아요.
+점수|jeomsu|n|결과를 나타내는 숫자|score|点数|分数|điểm số|시험 점수가 올랐어요.
+문제|munje|n|답을 구해야 하는 물음|problem, question|問題|题目|đề bài|문제가 열 개 있어요.
+합격|hapgyeok|n|시험에 붙는 일|passing an exam|合格|合格|đỗ|시험에 합격했어요.
+틀리다|teullida|v|답이 맞지 않다|to be wrong|間違える|错|sai|세 문제를 틀렸어요.
+맞다|matda|v|답이 옳다|to be correct|合っている|对|đúng|답이 맞아요.
+걱정하다|geokjeonghada|v|마음을 놓지 못하다|to worry|心配する|担心|lo lắng|시험 때문에 걱정해요.
+높다|nopda|a|수준이 위에 있다|high|高い|高|cao|점수가 높아요.
+낮다|natda|a|수준이 아래에 있다|low|低い|低|thấp|이번 점수는 낮아요.
+열심히|yeolsimhi|d|힘을 다해서|diligently|一生懸命|努力地|chăm chỉ|열심히 공부했어요.
+이해하다|ihaehada|v|뜻을 알아듣다|to understand|理解する|理解|hiểu|설명을 잘 이해했어요.
+설명하다|seolmyeonghada|v|내용을 알기 쉽게 말하다|to explain|説明する|说明|giải thích|선생님이 문법을 설명해요.
+복습하다|bokseupada|v|배운 것을 다시 익히다|to review|復習する|复习|ôn tập|집에서 수업을 복습해요.
+끝나다|kkeunnada|v|일이 마무리되다|to end|終わる|结束|kết thúc|수업이 세 시에 끝나요.
+필기|pilgi|n|강의 내용을 적는 일|note-taking|筆記|笔记|ghi chép|수업 시간에 필기를 해요.
+교과서|gyogwaseo|n|수업에 쓰는 책|textbook|教科書|教科书|sách giáo khoa|교과서를 펴세요.
+조용하다|joyonghada|a|소리가 나지 않다|quiet|静かだ|安静|yên tĩnh|교실이 조용해요.
+중요하다|jungyohada|a|아주 귀하고 필요하다|important|重要だ|重要|quan trọng|이 부분이 중요해요.
+천천히|cheoncheonhi|d|느리게|slowly|ゆっくり|慢慢地|từ từ|천천히 말해 주세요.
+다시|dasi|d|한 번 더|again|もう一度|再|lại|다시 한번 읽어요.
+대학교|daehakgyo|n|고등학교 다음에 가는 학교|university|大学|大学|trường đại học|저는 대학교에 다녀요.
+동아리|dongari|n|취미가 같은 학생 모임|club|サークル|社团|câu lạc bộ|동아리에서 기타를 쳐요.
+기숙사|gisuksa|n|학생이 함께 사는 집|dormitory|寮|宿舍|ký túc xá|기숙사에서 친구와 살아요.
+장학금|janghakgeum|n|학생에게 주는 돈|scholarship|奨学金|奖学金|học bổng|서윤은 장학금을 받았어요.
+가입하다|gaipada|v|모임의 회원이 되다|to join|加入する|加入|gia nhập|동아리에 가입했어요.
+참가하다|chamgahada|v|모임이나 행사에 나가다|to take part|参加する|参加|tham gia|지은이 행사에 참가해요.
+즐겁다|jeulgeopda|a|마음이 기쁘고 좋다|enjoyable|楽しい|愉快|vui vẻ|대학 생활이 즐겁습니다.
+새롭다|saeropda|a|이전에 없던 느낌이 있다|new, fresh|新しい|新鲜|mới mẻ|모든 것이 새롭습니다.
+모두|modu|d|빠짐없이 다|all, everyone|みんな|都|tất cả|모두 동아리 회원이에요.
+아직|ajik|d|지금까지도|still, yet|まだ|还|vẫn, chưa|아직 기숙사에 살아요.
+문법|munbeop|n|말의 규칙|grammar|文法|语法|ngữ pháp|문법이 조금 어려워요.
+발음|bareum|n|소리를 내는 방법|pronunciation|発音|发音|phát âm|발음을 연습해요.
+단어|daneo|n|뜻을 가진 가장 작은 말|word|単語|单词|từ vựng|단어를 많이 외워요.
+한글|hangeul|n|한국의 글자|Hangeul|ハングル|韩文|chữ Hangeul|한글은 배우기 쉬워요.
+번역하다|beonyeokada|v|다른 말로 옮기다|to translate|翻訳する|翻译|dịch|영어를 한국어로 번역해요.
+말하다|malhada|v|입으로 생각을 전하다|to speak|話す|说|nói|한국어로 말해요.
+정확하다|jeonghwakada|a|틀리지 않고 바르다|accurate|正確だ|准确|chính xác|발음이 정확해요.
+비슷하다|biseutada|a|거의 같다|similar|似ている|相似|giống nhau|두 단어가 비슷해요.
+자주|jaju|d|여러 번 계속|often|よく|经常|thường xuyên|한국어를 자주 말해요.
+더|deo|d|그보다 많이|more|もっと|更|hơn|더 천천히 말해 주세요.
+발표|balpyo|n|여럿 앞에서 알리는 일|presentation|発表|发表|bài thuyết trình|내일 발표가 있어요.
+의견|uigyeon|n|어떤 일에 대한 생각|opinion|意見|意见|ý kiến|제 의견을 말했어요.
+주제|juje|n|이야기의 중심 내용|topic|テーマ|主题|chủ đề|발표 주제를 정했어요.
+제출하다|jechulhada|v|내야 할 것을 내다|to submit|提出する|提交|nộp|숙제를 제출했어요.
+토론하다|toronhada|v|서로 의견을 말하며 따지다|to debate|討論する|讨论|thảo luận|친구들과 주제를 토론해요.
+정리하다|jeongnihada|v|흐트러진 것을 바로 하다|to organize|整理する|整理|sắp xếp|생각을 정리해요.
+생각하다|saenggakada|v|머릿속으로 따져 보다|to think|考える|想|suy nghĩ|잠깐 생각해 볼게요.
+충분하다|chungbunhada|a|모자라지 않고 넉넉하다|enough|十分だ|充足|đầy đủ|준비 시간이 충분해요.
+부족하다|bujokada|a|모자라다|insufficient|足りない|不足|thiếu|시간이 부족해요.
+먼저|meonjeo|d|다른 것보다 앞서|first|先に|先|trước|먼저 발표하세요.
+축제|chukje|n|학교에서 하는 큰 잔치|festival|祭り|庆典|lễ hội|학교 축제에 갔어요.
+입학|iphak|n|학교에 처음 들어가는 일|admission|入学|入学|nhập học|하나는 다음 달에 입학해요.
+유학|yuhak|n|외국에 가서 공부하는 일|studying abroad|留学|留学|du học|준호는 유학을 가고 싶어요.
+취직하다|chwijikada|v|일자리를 얻다|to get a job|就職する|就业|xin được việc|졸업 후에 취직해요.
+축하하다|chukahada|v|좋은 일을 기뻐해 주다|to congratulate|祝う|祝贺|chúc mừng|합격을 축하해요.
+떠나다|tteonada|v|있던 곳에서 가다|to leave|離れる|离开|rời đi|내일 고향을 떠나요.
+아쉽다|aswipda|a|끝나서 섭섭하다|regrettable|名残惜しい|遗憾|tiếc nuối|방학이 끝나서 아쉽습니다.
+자랑스럽다|jarangseureopda|a|뿌듯하고 떳떳하다|proud|誇らしい|自豪|tự hào|졸업해서 자랑스럽습니다.
+드디어|deudieo|d|기다리던 끝에|at last|ついに|终于|cuối cùng|드디어 졸업이에요.
+벌써|beolsseo|d|생각보다 이미|already|もう|已经|đã|벌써 방학이에요.

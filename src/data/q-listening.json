@@ -1,0 +1,990 @@
+[
+ {
+  "type": "place_infer",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "어서 오세요. 주문하시겠어요?"
+   },
+   {
+    "who": "남",
+    "text": "따뜻한 커피 두 잔 주세요. 여기에서 마시고 갈 거예요."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "은행",
+   "카페",
+   "약국",
+   "서점"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "\"주문하시겠어요?\", \"따뜻한 커피 두 잔 주세요\"라는 말에서 커피를 파는 곳임을 알 수 있습니다. 은행, 약국, 서점에서는 \"여기에서 마시고 갈 거예요\"라고 말하지 않습니다.",
+   "en": "The phrases \"주문하시겠어요?\" (Would you like to order?) and \"따뜻한 커피 두 잔 주세요\" (Two hot coffees, please) show this is a place that serves coffee. Nobody says \"여기에서 마시고 갈 거예요\" (I'll drink it here) at a bank, pharmacy or bookstore.",
+   "ja": "「주문하시겠어요?」と「따뜻한 커피 두 잔 주세요」という言葉から、コーヒーを売る店だとわかります。銀行・薬局・書店で「여기에서 마시고 갈 거예요」(ここで飲んでいきます)とは言いません。",
+   "zh": "从\"주문하시겠어요?\"(您要点餐吗?)和\"따뜻한 커피 두 잔 주세요\"(请给我两杯热咖啡)可以知道这是卖咖啡的地方。在银行、药店、书店不会说\"여기에서 마시고 갈 거예요\"(我在这儿喝完再走)。",
+   "vi": "Câu \"주문하시겠어요?\" (Bạn muốn gọi món không?) và \"따뜻한 커피 두 잔 주세요\" (Cho tôi hai ly cà phê nóng) cho thấy đây là nơi bán cà phê. Ở ngân hàng, hiệu thuốc hay hiệu sách không ai nói \"여기에서 마시고 갈 거예요\" (tôi sẽ uống ở đây)."
+  }
+ },
+ {
+  "type": "place_infer",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "여기에 누우세요. 배를 좀 눌러 볼게요. 아프면 말씀하세요."
+   },
+   {
+    "who": "여",
+    "text": "네, 여기가 많이 아파요."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "시장",
+   "미용실",
+   "은행",
+   "병원"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "\"누우세요\", \"배를 좀 눌러 볼게요\", \"여기가 많이 아파요\"는 의사가 환자를 진찰하는 말입니다. 미용실, 은행, 시장에서는 누워서 배를 눌러 보는 일이 없습니다.",
+   "en": "\"누우세요\" (Please lie down), \"배를 좀 눌러 볼게요\" (I'll press your stomach) and \"여기가 많이 아파요\" (It hurts a lot here) are what a doctor and patient say during an examination. You would not lie down and have your stomach pressed at a hair salon, bank or market.",
+   "ja": "「누우세요」「배를 좀 눌러 볼게요」「여기가 많이 아파요」は医者が患者を診察するときの言葉です。美容室・銀行・市場で横になってお腹を押されることはありません。",
+   "zh": "\"누우세요\"(请躺下)、\"배를 좀 눌러 볼게요\"(我按一下肚子)、\"여기가 많이 아파요\"(这里很疼)是医生给病人检查时的话。在美发店、银行、市场不会躺下按肚子。",
+   "vi": "\"누우세요\" (Hãy nằm xuống), \"배를 좀 눌러 볼게요\" (Tôi ấn bụng bạn một chút) và \"여기가 많이 아파요\" (Chỗ này đau lắm) là lời bác sĩ và bệnh nhân khi khám bệnh. Ở tiệm làm tóc, ngân hàng hay chợ không có chuyện nằm xuống cho người ta ấn bụng."
+  }
+ },
+ {
+  "type": "place_infer",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "손님, 여권과 비행기 표를 보여 주세요."
+   },
+   {
+    "who": "남",
+    "text": "여기 있어요. 그리고 이 큰 가방은 부치고 싶어요. 무게는 괜찮아요?"
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "호텔",
+   "여행사",
+   "공항",
+   "기차역"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "\"여권과 비행기 표를 보여 주세요\", \"가방은 부치고 싶어요\"는 비행기를 타기 전에 하는 말입니다. 호텔, 여행사, 기차역에서는 비행기 표를 확인하고 가방을 부치지 않습니다.",
+   "en": "\"여권과 비행기 표를 보여 주세요\" (Please show your passport and plane ticket) and \"가방은 부치고 싶어요\" (I want to check this bag) are said before boarding a plane. Plane tickets are not checked and bags are not checked in at a hotel, travel agency or train station.",
+   "ja": "「여권과 비행기 표를 보여 주세요」「가방은 부치고 싶어요」は飛行機に乗る前に言う言葉です。ホテル・旅行会社・駅では飛行機の切符を確認したり荷物を預けたりしません。",
+   "zh": "\"여권과 비행기 표를 보여 주세요\"(请出示护照和机票)、\"가방은 부치고 싶어요\"(我想托运这个包)是登机前说的话。在酒店、旅行社、火车站不会查看机票和托运行李。",
+   "vi": "\"여권과 비행기 표를 보여 주세요\" (Xin cho xem hộ chiếu và vé máy bay) và \"가방은 부치고 싶어요\" (Tôi muốn ký gửi túi này) là lời nói trước khi lên máy bay. Ở khách sạn, công ty du lịch hay ga tàu không kiểm tra vé máy bay và ký gửi hành lý."
+  }
+ },
+ {
+  "type": "place_infer",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "어서 오세요. 무엇을 도와드릴까요?"
+   },
+   {
+    "who": "남",
+    "text": "통장을 새로 만들고 싶어요."
+   },
+   {
+    "who": "여",
+    "text": "신분증을 주시고 이 종이에 이름을 써 주세요."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "약국",
+   "도서관",
+   "옷 가게",
+   "은행"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "\"통장을 새로 만들고 싶어요\", \"신분증을 주시고 이 종이에 이름을 써 주세요\"는 돈을 맡기고 찾는 곳에서 하는 말입니다. 약국, 도서관, 옷 가게에서는 통장을 만들지 않습니다.",
+   "en": "\"통장을 새로 만들고 싶어요\" (I want to open a new passbook) and \"신분증을 주시고 이 종이에 이름을 써 주세요\" (Give me your ID and write your name on this paper) are said where people deposit and withdraw money. You cannot open an account at a pharmacy, library or clothing store.",
+   "ja": "「통장을 새로 만들고 싶어요」「신분증을 주시고 이 종이에 이름을 써 주세요」はお金を預けたり下ろしたりする所で言う言葉です。薬局・図書館・服屋では通帳を作りません。",
+   "zh": "\"통장을 새로 만들고 싶어요\"(我想新办一个存折)、\"신분증을 주시고 이 종이에 이름을 써 주세요\"(请出示身份证并在这张纸上写名字)是在存取钱的地方说的话。在药店、图书馆、服装店不能办存折。",
+   "vi": "\"통장을 새로 만들고 싶어요\" (Tôi muốn làm sổ tài khoản mới) và \"신분증을 주시고 이 종이에 이름을 써 주세요\" (Xin đưa chứng minh thư và viết tên vào tờ giấy này) là lời nói ở nơi gửi và rút tiền. Ở hiệu thuốc, thư viện hay cửa hàng quần áo không làm sổ tài khoản."
+  }
+ },
+ {
+  "type": "place_infer",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "여러분, 숙제는 다 했어요? 오늘은 책 삼십 쪽을 펴세요."
+   },
+   {
+    "who": "여",
+    "text": "선생님, 질문이 있어요."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "극장",
+   "교실",
+   "공원",
+   "식당"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "\"숙제는 다 했어요?\", \"책 삼십 쪽을 펴세요\", \"선생님, 질문이 있어요\"는 수업 중에 하는 말입니다. 극장, 공원, 식당에서는 숙제를 확인하고 책을 펴지 않습니다.",
+   "en": "\"숙제는 다 했어요?\" (Did you finish your homework?), \"책 삼십 쪽을 펴세요\" (Open your book to page thirty) and \"선생님, 질문이 있어요\" (Teacher, I have a question) are things said during a lesson. Homework is not checked and books are not opened at a theater, park or restaurant.",
+   "ja": "「숙제는 다 했어요?」「책 삼십 쪽을 펴세요」「선생님, 질문이 있어요」は授業中の言葉です。映画館・公園・食堂で宿題を確認したり本を開いたりしません。",
+   "zh": "\"숙제는 다 했어요?\"(作业都做完了吗?)、\"책 삼십 쪽을 펴세요\"(请翻开书第三十页)、\"선생님, 질문이 있어요\"(老师,我有问题)是上课时说的话。在电影院、公园、餐厅不会检查作业和翻书。",
+   "vi": "\"숙제는 다 했어요?\" (Em làm xong bài tập chưa?), \"책 삼십 쪽을 펴세요\" (Hãy mở sách trang ba mươi) và \"선생님, 질문이 있어요\" (Thưa thầy, em có câu hỏi) là lời nói trong giờ học. Ở rạp chiếu phim, công viên hay nhà hàng không kiểm tra bài tập và mở sách."
+  }
+ },
+ {
+  "type": "next_line",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "내일 같이 점심 먹기로 했지요? 저는 오전에 회의가 있어요."
+   },
+   {
+    "who": "남",
+    "text": "네. 그럼 우리 몇 시에 만날까요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "저는 한국 사람이에요.",
+   "학교 앞 식당이에요.",
+   "어제 먹었어요.",
+   "열두 시 반이 좋겠어요."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자가 \"몇 시에 만날까요?\"라고 물었으므로 시간을 말하는 \"열두 시 반이 좋겠어요\"가 알맞은 대답입니다. 다른 보기는 장소, 지난 일, 국적을 말해서 질문과 맞지 않습니다.",
+   "en": "The man asked \"몇 시에 만날까요?\" (What time shall we meet?), so \"열두 시 반이 좋겠어요\" (Twelve thirty would be good), which gives a time, is the fitting reply. The others talk about a place, a past event or nationality, so they do not answer the question.",
+   "ja": "男性が「몇 시에 만날까요?」と聞いたので、時間を答える「열두 시 반이 좋겠어요」が適切です。他の選択肢は場所・過去のこと・国籍を言っていて質問に合いません。",
+   "zh": "男的问了\"몇 시에 만날까요?\"(几点见面?),所以回答时间的\"열두 시 반이 좋겠어요\"(十二点半比较好)才合适。其他选项说的是地点、过去的事、国籍,与问题不符。",
+   "vi": "Người đàn ông hỏi \"몇 시에 만날까요?\" (Mấy giờ chúng ta gặp?) nên câu trả lời về thời gian \"열두 시 반이 좋겠어요\" (Mười hai giờ rưỡi thì tốt) là phù hợp. Các đáp án còn lại nói về địa điểm, việc đã qua hoặc quốc tịch nên không khớp với câu hỏi."
+  }
+ },
+ {
+  "type": "next_line",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "실례합니다. 길을 좀 묻고 싶은데요."
+   },
+   {
+    "who": "남",
+    "text": "네, 어디에 가세요?"
+   },
+   {
+    "who": "여",
+    "text": "우체국에 가고 싶은데 어떻게 가야 해요?"
+   }
+  ],
+  "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "내일 오후에 갈 거예요.",
+   "우표를 사고 싶어요.",
+   "삼십 분쯤 걸려요.",
+   "저기 사거리에서 오른쪽으로 가세요."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "여자가 \"어떻게 가야 해요?\"라고 길을 물었으므로 \"사거리에서 오른쪽으로 가세요\"처럼 가는 방법을 알려 주어야 합니다. 갈 시간, 사고 싶은 물건, 걸리는 시간은 길을 묻는 질문의 대답이 아닙니다.",
+   "en": "The woman asked the way with \"어떻게 가야 해요?\" (How do I get there?), so the man should give directions like \"사거리에서 오른쪽으로 가세요\" (Turn right at the intersection). When she is asking for directions, a future time, something to buy, or a duration is not a proper answer.",
+   "ja": "女性が「어떻게 가야 해요?」と道を聞いたので、「사거리에서 오른쪽으로 가세요」のように行き方を教えるのが適切です。行く時間・買いたい物・かかる時間は道を尋ねる質問への答えになりません。",
+   "zh": "女的用\"어떻게 가야 해요?\"(怎么走?)问路,所以应该像\"사거리에서 오른쪽으로 가세요\"(在十字路口向右走)这样告诉她走法。去的时间、想买的东西、花费的时间都不是问路的答案。",
+   "vi": "Người phụ nữ hỏi đường bằng câu \"어떻게 가야 해요?\" (Đi như thế nào?) nên cần chỉ cách đi như \"사거리에서 오른쪽으로 가세요\" (Đến ngã tư thì rẽ phải). Thời gian đi, món muốn mua hay thời gian mất bao lâu đều không phải câu trả lời cho câu hỏi đường."
+  }
+ },
+ {
+  "type": "next_line",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "민지 씨, 오늘 많이 피곤해 보여요."
+   },
+   {
+    "who": "여",
+    "text": "네, 요즘 잠을 잘 못 자요."
+   },
+   {
+    "who": "남",
+    "text": "무슨 일이 있어요? 왜 잠을 못 자요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "내일 아침에 일어날 거예요.",
+   "시험 준비 때문에 늦게 자요.",
+   "저는 커피를 좋아해요.",
+   "오늘은 날씨가 좋아요."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 \"왜 잠을 못 자요?\"라고 이유를 물었으므로 \"시험 준비 때문에 늦게 자요\"처럼 이유를 말해야 합니다. 나머지는 계획, 취향, 날씨에 대한 말이라서 이유를 묻는 질문에 맞지 않습니다.",
+   "en": "The man asked for a reason with \"왜 잠을 못 자요?\" (Why can't you sleep?), so she should answer with a reason such as \"시험 준비 때문에 늦게 자요\" (I go to bed late because of exam preparation). The rest talk about a plan, a preference or the weather, which do not answer a why-question.",
+   "ja": "男性が「왜 잠을 못 자요?」と理由を聞いたので、「시험 준비 때문에 늦게 자요」のように理由を言うのが適切です。残りは予定・好み・天気の話で、理由を尋ねる質問に合いません。",
+   "zh": "男的用\"왜 잠을 못 자요?\"(为什么睡不着?)问原因,所以应该像\"시험 준비 때문에 늦게 자요\"(因为准备考试睡得晚)这样回答原因。其余选项说的是计划、喜好、天气,不能回答\"为什么\"的问题。",
+   "vi": "Người đàn ông hỏi lý do bằng câu \"왜 잠을 못 자요?\" (Sao bạn không ngủ được?) nên phải trả lời lý do như \"시험 준비 때문에 늦게 자요\" (Vì chuẩn bị thi nên tôi ngủ muộn). Các đáp án còn lại nói về kế hoạch, sở thích, thời tiết nên không đáp lại câu hỏi vì sao."
+  }
+ },
+ {
+  "type": "next_line",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "어서 오세요. 찾으시는 옷 있으세요?"
+   },
+   {
+    "who": "여",
+    "text": "이 파란색 티셔츠가 마음에 들어요. 입어 봐도 돼요?"
+   }
+  ],
+  "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "아니요, 저는 파란색을 좋아해요.",
+   "네, 어제 샀어요.",
+   "네, 저쪽 탈의실에서 입어 보세요.",
+   "아니요, 지금 입고 있어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "여자가 \"입어 봐도 돼요?\"라고 허락을 구했으므로 \"저쪽 탈의실에서 입어 보세요\"라고 허락하고 안내하는 말이 알맞습니다. 다른 보기는 좋아하는 색, 산 시간, 지금 입은 상태를 말해서 질문과 맞지 않습니다.",
+   "en": "The woman asked permission with \"입어 봐도 돼요?\" (May I try it on?), so \"저쪽 탈의실에서 입어 보세요\" (Please try it on in the fitting room over there) is the natural reply that gives permission and directs her. The others talk about a favorite color, a purchase time or what she is wearing now, so they do not match the question.",
+   "ja": "女性が「입어 봐도 돼요?」と許可を求めたので、「저쪽 탈의실에서 입어 보세요」と許可して案内する言葉が適切です。他は好きな色・買った時期・今着ている状態の話で、質問に合いません。",
+   "zh": "女的用\"입어 봐도 돼요?\"(可以试穿吗?)征求许可,所以\"저쪽 탈의실에서 입어 보세요\"(请到那边的试衣间试穿)这种同意并引导的话才合适。其他选项说的是喜欢的颜色、购买时间、现在穿着的状态,与问题不符。",
+   "vi": "Người phụ nữ xin phép bằng câu \"입어 봐도 돼요?\" (Tôi mặc thử được không?) nên câu \"저쪽 탈의실에서 입어 보세요\" (Hãy thử ở phòng thay đồ đằng kia) vừa đồng ý vừa hướng dẫn là phù hợp. Các đáp án còn lại nói về màu yêu thích, thời gian mua hoặc việc đang mặc nên không khớp với câu hỏi."
+  }
+ },
+ {
+  "type": "next_line",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "다음 주 토요일이 제 생일이에요. 친구들과 저녁을 먹을 거예요."
+   },
+   {
+    "who": "남",
+    "text": "축하해요. 선물로 뭘 받고 싶어요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "저는 열 시에 일어나요.",
+   "지난주에 받았어요.",
+   "우리 집에서 해요.",
+   "따뜻한 장갑이 갖고 싶어요."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자가 \"선물로 뭘 받고 싶어요?\"라고 물었으므로 갖고 싶은 물건을 말하는 \"따뜻한 장갑이 갖고 싶어요\"가 알맞습니다. 다른 보기는 지난 일, 장소, 일어나는 시간을 말해서 질문과 맞지 않습니다.",
+   "en": "The man asked \"선물로 뭘 받고 싶어요?\" (What would you like as a present?), so \"따뜻한 장갑이 갖고 싶어요\" (I'd like warm gloves), which names a wanted item, is the right answer. The others speak about a past event, a place or a wake-up time and do not fit.",
+   "ja": "男性が「선물로 뭘 받고 싶어요?」と聞いたので、欲しい物を答える「따뜻한 장갑이 갖고 싶어요」が適切です。他は過去のこと・場所・起きる時間の話で、質問に合いません。",
+   "zh": "男的问了\"선물로 뭘 받고 싶어요?\"(想收到什么礼物?),所以说出想要之物的\"따뜻한 장갑이 갖고 싶어요\"(我想要暖和的手套)才合适。其他选项说的是过去的事、地点、起床时间,与问题不符。",
+   "vi": "Người đàn ông hỏi \"선물로 뭘 받고 싶어요?\" (Bạn muốn nhận quà gì?) nên câu nói về món đồ muốn có \"따뜻한 장갑이 갖고 싶어요\" (Tôi muốn có đôi găng tay ấm) là phù hợp. Các đáp án còn lại nói về việc đã qua, địa điểm, giờ thức dậy nên không khớp."
+  }
+ },
+ {
+  "type": "next_action",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "회의가 오 분 뒤에 시작돼요. 자료는 준비했어요?"
+   },
+   {
+    "who": "남",
+    "text": "아, 인쇄를 아직 못 했어요. 지금 바로 해 올게요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "회의실에 간다.",
+   "커피를 산다.",
+   "자료를 인쇄한다.",
+   "집에 간다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 \"인쇄를 아직 못 했어요. 지금 바로 해 올게요\"라고 했으므로 먼저 자료를 인쇄할 것입니다. 회의실에 가는 것은 그 다음이고, 커피를 사거나 집에 간다는 말은 없습니다.",
+   "en": "The man said \"인쇄를 아직 못 했어요. 지금 바로 해 올게요\" (I haven't printed yet. I'll go do it right now), so he will print the materials first. Going to the meeting room comes after that, and nothing is said about buying coffee or going home.",
+   "ja": "男性が「인쇄를 아직 못 했어요. 지금 바로 해 올게요」と言ったので、まず資料を印刷します。会議室へ行くのはその後で、コーヒーを買う・家に帰るという話はありません。",
+   "zh": "男的说\"인쇄를 아직 못 했어요. 지금 바로 해 올게요\"(我还没打印,现在马上去打印),所以他要先打印资料。去会议室是之后的事,没有提到买咖啡或回家。",
+   "vi": "Người đàn ông nói \"인쇄를 아직 못 했어요. 지금 바로 해 올게요\" (Tôi chưa in. Tôi sẽ đi in ngay bây giờ) nên anh ấy sẽ in tài liệu trước. Đến phòng họp là việc sau đó, còn mua cà phê hay về nhà thì không được nhắc đến."
+  }
+ },
+ {
+  "type": "next_action",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "밖에 비가 오는데 우산 있어요?"
+   },
+   {
+    "who": "여",
+    "text": "아니요, 그냥 나왔어요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 제 우산을 빌려 드릴게요. 저는 사무실에 하나 더 있어요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "우산을 산다.",
+   "남자의 우산을 쓴다.",
+   "사무실에 간다.",
+   "비를 맞고 간다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 \"제 우산을 빌려 드릴게요\"라고 했으므로 여자는 남자의 우산을 쓸 것입니다. 사무실에는 남자가 가고, 여자는 우산이 생겼으니 사거나 비를 맞고 갈 필요가 없습니다.",
+   "en": "The man said \"제 우산을 빌려 드릴게요\" (I'll lend you my umbrella), so the woman will use his umbrella. The office is where the man has another one, and since she now has an umbrella she does not need to buy one or walk in the rain.",
+   "ja": "男性が「제 우산을 빌려 드릴게요」と言ったので、女性は男性の傘を使います。事務所には男性のもう一本の傘があり、女性は傘を得たので買ったり雨に濡れて行ったりする必要はありません。",
+   "zh": "男的说\"제 우산을 빌려 드릴게요\"(我把伞借给您),所以女的会用男的伞。办公室里有他的另一把伞,她有了伞就不用买伞或淋雨走了。",
+   "vi": "Người đàn ông nói \"제 우산을 빌려 드릴게요\" (Tôi sẽ cho bạn mượn ô của tôi) nên người phụ nữ sẽ dùng ô của anh ấy. Ở văn phòng anh ấy còn một chiếc nữa, và vì cô đã có ô nên không cần mua ô hay đi dưới mưa."
+  }
+ },
+ {
+  "type": "next_action",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "해설",
+    "text": "손님 여러분께 안내해 드립니다. 공연이 곧 시작됩니다. 불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다."
+   }
+  ],
+  "stem": "이 방송을 들은 사람은 이제 무엇을 해야 합니까?",
+  "opts": [
+   "표를 산다.",
+   "공연장 밖으로 나간다.",
+   "사진을 찍는다.",
+   "자기 자리에 앉는다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "방송에서 \"불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다\"라고 했으므로 자기 자리에 앉아야 합니다. 공연이 곧 시작되므로 표를 사거나 밖으로 나가거나 사진을 찍으라는 말은 없습니다.",
+   "en": "The announcement says \"불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다\" (Please find your seat and sit before the lights go out), so people must sit in their own seats. The show is about to start, and nothing is said about buying tickets, going outside or taking photos.",
+   "ja": "放送で「불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다」と言ったので、自分の席に座らなければなりません。公演がもうすぐ始まるので、チケットを買う・外に出る・写真を撮るという話はありません。",
+   "zh": "广播说\"불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다\"(请在灯熄灭前找到座位坐下),所以应该坐到自己的座位上。演出即将开始,没有提到买票、出去或拍照。",
+   "vi": "Thông báo nói \"불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다\" (Xin tìm chỗ và ngồi trước khi đèn tắt) nên mọi người phải ngồi vào chỗ của mình. Buổi diễn sắp bắt đầu và không có lời nào về mua vé, ra ngoài hay chụp ảnh."
+  }
+ },
+ {
+  "type": "next_action",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "영화가 십 분 뒤에 시작해요. 먹을 것 좀 살까요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 팝콘이 먹고 싶은데 제가 줄 설게요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 저는 자리를 찾아 놓을게요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "자리를 찾는다.",
+   "팝콘을 산다.",
+   "표를 산다.",
+   "영화를 본다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 \"저는 자리를 찾아 놓을게요\"라고 했으므로 자리를 찾을 것입니다. 팝콘은 \"제가 줄 설게요\"라고 한 여자가 사고, 영화는 십 분 뒤에 시작하므로 아직 보지 않습니다.",
+   "en": "The man said \"저는 자리를 찾아 놓을게요\" (I'll find our seats), so he will look for seats. The woman who said \"제가 줄 설게요\" (I'll stand in line) will buy the popcorn, and the movie starts in ten minutes so he is not watching it yet.",
+   "ja": "男性が「저는 자리를 찾아 놓을게요」と言ったので、席を探します。ポップコーンは「제가 줄 설게요」と言った女性が買い、映画は十分後に始まるのでまだ見ません。",
+   "zh": "男的说\"저는 자리를 찾아 놓을게요\"(我去找座位),所以他会去找座位。爆米花由说\"제가 줄 설게요\"(我去排队)的女的买,电影十分钟后才开始,所以还不会看。",
+   "vi": "Người đàn ông nói \"저는 자리를 찾아 놓을게요\" (Tôi sẽ đi tìm chỗ ngồi) nên anh ấy sẽ tìm chỗ. Bỏng ngô do người phụ nữ nói \"제가 줄 설게요\" (Tôi sẽ xếp hàng) mua, còn phim mười phút nữa mới chiếu nên anh chưa xem."
+  }
+ },
+ {
+  "type": "next_action",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "택배가 왔는데 지금 집에 아무도 없어요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 경비실에 맡겨 달라고 전화할까요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 부탁해요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "택배를 받는다.",
+   "집에 간다.",
+   "경비실에 전화한다.",
+   "택배를 보낸다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 \"경비실에 맡겨 달라고 전화할까요?\"라고 물었고 여자가 \"네, 부탁해요\"라고 했으므로 경비실에 전화할 것입니다. 집에 아무도 없어서 택배를 직접 받을 수 없고, 보내는 이야기도 아닙니다.",
+   "en": "The man asked \"경비실에 맡겨 달라고 전화할까요?\" (Shall I call the guard office and ask them to keep it?) and the woman answered \"네, 부탁해요\" (Yes, please), so he will call the guard office. No one is home to receive the parcel directly, and nobody is sending one.",
+   "ja": "男性が「경비실에 맡겨 달라고 전화할까요?」と聞き、女性が「네, 부탁해요」と答えたので、警備室に電話します。家に誰もいないので荷物を直接受け取れず、送る話でもありません。",
+   "zh": "男的问\"경비실에 맡겨 달라고 전화할까요?\"(要不要打电话请门卫室代收?),女的回答\"네, 부탁해요\"(好,拜托了),所以他会给门卫室打电话。家里没人,不能亲自收快递,也不是要寄快递。",
+   "vi": "Người đàn ông hỏi \"경비실에 맡겨 달라고 전화할까요?\" (Tôi gọi nhờ phòng bảo vệ giữ hộ nhé?) và người phụ nữ đáp \"네, 부탁해요\" (Vâng, nhờ anh) nên anh sẽ gọi cho phòng bảo vệ. Trong nhà không có ai nên không nhận trực tiếp được, và cũng không phải chuyện gửi hàng."
+  }
+ },
+ {
+  "type": "detail_match",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "민수 씨, 이번 주말에 이사한다면서요?"
+   },
+   {
+    "who": "남",
+    "text": "네, 토요일 아침에 해요. 친구 두 명이 도와주기로 했어요."
+   },
+   {
+    "who": "여",
+    "text": "저도 일요일에는 도와드릴 수 있어요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "남자는 혼자 이사합니다.",
+   "여자는 토요일에 도울 수 있습니다.",
+   "친구가 일요일에 이사합니다.",
+   "남자는 토요일 아침에 이사합니다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자가 \"토요일 아침에 해요\"라고 했으므로 토요일 아침에 이사하는 것이 맞습니다. \"친구 두 명이 도와주기로 했어요\"라서 혼자가 아니고, 여자는 \"일요일에는\" 도울 수 있다고 했습니다.",
+   "en": "The man said \"토요일 아침에 해요\" (I'm doing it Saturday morning), so he moves on Saturday morning. Since \"친구 두 명이 도와주기로 했어요\" (two friends will help), he is not alone, and the woman said she can help \"일요일에는\" (on Sunday).",
+   "ja": "男性が「토요일 아침에 해요」と言ったので、土曜日の朝に引っ越しをするのが正しいです。「친구 두 명이 도와주기로 했어요」なので一人ではなく、女性は「일요일에는」手伝えると言いました。",
+   "zh": "男的说\"토요일 아침에 해요\"(周六早上搬),所以周六早上搬家是对的。因为\"친구 두 명이 도와주기로 했어요\"(两个朋友答应来帮忙),所以不是一个人,女的说的是\"일요일에는\"(周日)可以帮忙。",
+   "vi": "Người đàn ông nói \"토요일 아침에 해요\" (Tôi chuyển vào sáng thứ Bảy) nên chuyển nhà vào sáng thứ Bảy là đúng. Vì \"친구 두 명이 도와주기로 했어요\" (hai người bạn sẽ giúp) nên anh không chuyển một mình, và người phụ nữ nói có thể giúp \"일요일에는\" (vào Chủ nhật)."
+  }
+ },
+ {
+  "type": "detail_match",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "해설",
+    "text": "도서관 이용 안내입니다. 평일에는 아침 아홉 시부터 저녁 여덟 시까지 엽니다. 토요일에는 오후 다섯 시에 문을 닫고 일요일은 쉽니다."
+   }
+  ],
+  "stem": "들은 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "일요일에도 문을 엽니다.",
+   "토요일에는 문을 열지 않습니다.",
+   "토요일에는 다섯 시에 문을 닫습니다.",
+   "평일에는 오후 다섯 시에 문을 닫습니다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "\"토요일에는 오후 다섯 시에 문을 닫고\"라고 했으므로 토요일 다섯 시에 닫는 것이 맞습니다. \"일요일은 쉽니다\"이고 평일에는 \"저녁 여덟 시까지\" 엽니다.",
+   "en": "The announcement says \"토요일에는 오후 다섯 시에 문을 닫고\" (on Saturday it closes at five p.m.), so closing at five on Saturday is correct. It says \"일요일은 쉽니다\" (closed on Sunday) and on weekdays it is open \"저녁 여덟 시까지\" (until eight in the evening).",
+   "ja": "「토요일에는 오후 다섯 시에 문을 닫고」と言ったので、土曜日は五時に閉まるのが正しいです。「일요일은 쉽니다」で、平日は「저녁 여덟 시까지」開いています。",
+   "zh": "广播说\"토요일에는 오후 다섯 시에 문을 닫고\"(周六下午五点关门),所以周六五点关门是对的。\"일요일은 쉽니다\"(周日休息),工作日开到\"저녁 여덟 시까지\"(晚上八点)。",
+   "vi": "Thông báo nói \"토요일에는 오후 다섯 시에 문을 닫고\" (thứ Bảy đóng cửa lúc năm giờ chiều) nên thứ Bảy đóng cửa lúc năm giờ là đúng. Chủ nhật thì \"일요일은 쉽니다\" (nghỉ) và ngày thường mở đến \"저녁 여덟 시까지\" (tám giờ tối)."
+  }
+ },
+ {
+  "type": "detail_match",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "하나 씨, 그 모자 새로 샀어요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 어제 시장에서 샀어요. 만 원이라고 했는데 팔천 원에 샀어요."
+   },
+   {
+    "who": "남",
+    "text": "싸게 샀네요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "여자는 어제 모자를 샀습니다.",
+   "여자는 모자를 만 원에 샀습니다.",
+   "여자는 모자를 선물로 받았습니다.",
+   "여자는 백화점에서 모자를 샀습니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 \"어제 시장에서 샀어요\"라고 했으므로 어제 모자를 산 것이 맞습니다. \"팔천 원에 샀어요\"라서 만 원이 아니고, 선물이 아니라 시장에서 샀습니다.",
+   "en": "The woman said \"어제 시장에서 샀어요\" (I bought it yesterday at the market), so buying the hat yesterday is correct. She paid \"팔천 원\" (eight thousand won), not ten thousand, and she bought it herself at a market, not at a department store or as a gift.",
+   "ja": "女性が「어제 시장에서 샀어요」と言ったので、昨日帽子を買ったのが正しいです。「팔천 원에 샀어요」なので一万ウォンではなく、プレゼントでもなく市場で買いました。",
+   "zh": "女的说\"어제 시장에서 샀어요\"(昨天在市场买的),所以昨天买了帽子是对的。她是\"팔천 원에 샀어요\"(花八千元买的),不是一万元,也不是礼物,而是在市场买的。",
+   "vi": "Người phụ nữ nói \"어제 시장에서 샀어요\" (Hôm qua tôi mua ở chợ) nên việc mua mũ hôm qua là đúng. Cô mua với giá \"팔천 원에 샀어요\" (tám nghìn won) chứ không phải mười nghìn, và không phải quà tặng hay mua ở trung tâm thương mại."
+  }
+ },
+ {
+  "type": "detail_match",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "내일 소풍인데 날씨가 어떨까요?"
+   },
+   {
+    "who": "남",
+    "text": "일기 예보를 보니까 오전에는 맑고 오후에는 비가 온대요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 우산을 가져가야겠네요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "내일은 하루 종일 맑습니다.",
+   "여자는 우산을 가져갈 겁니다.",
+   "소풍이 취소되었습니다.",
+   "오전에 비가 옵니다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 \"우산을 가져가야겠네요\"라고 했으므로 우산을 가져갈 것입니다. \"오후에는 비가 온대요\"라서 하루 종일 맑거나 오전에 비가 오는 것이 아니고, 소풍이 취소되었다는 말도 없습니다.",
+   "en": "The woman said \"우산을 가져가야겠네요\" (Then I'd better take an umbrella), so she will take an umbrella. The forecast says \"오후에는 비가 온대요\" (it will rain in the afternoon), so it is neither sunny all day nor rainy in the morning, and nothing says the picnic was canceled.",
+   "ja": "女性が「우산을 가져가야겠네요」と言ったので、傘を持っていきます。「오후에는 비가 온대요」なので一日中晴れでも午前に雨でもなく、遠足が中止になったという話もありません。",
+   "zh": "女的说\"우산을 가져가야겠네요\"(那得带伞了),所以她会带伞。\"오후에는 비가 온대요\"(听说下午会下雨),所以不是一整天晴天,也不是上午下雨,也没有说郊游取消。",
+   "vi": "Người phụ nữ nói \"우산을 가져가야겠네요\" (Vậy phải mang ô rồi) nên cô sẽ mang ô. Vì \"오후에는 비가 온대요\" (nghe nói buổi chiều có mưa) nên không phải nắng cả ngày hay mưa buổi sáng, và cũng không có chuyện hủy buổi dã ngoại."
+  }
+ },
+ {
+  "type": "detail_match",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "저는 한국어 수업을 화요일과 목요일에 들어요. 저녁 일곱 시에 시작해요."
+   },
+   {
+    "who": "여",
+    "text": "저는 월요일에 듣는데 아침 열 시예요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "여자는 저녁에 수업을 듣습니다.",
+   "남자는 월요일에 수업을 듣습니다.",
+   "두 사람은 같은 시간에 수업을 듣습니다.",
+   "남자는 일주일에 두 번 수업을 듣습니다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자가 \"화요일과 목요일에 들어요\"라고 했으므로 일주일에 두 번 수업을 듣는 것이 맞습니다. 여자는 \"아침 열 시\"에 월요일에 듣고, 남자는 \"저녁 일곱 시\"라서 두 사람의 시간은 다릅니다.",
+   "en": "The man said \"화요일과 목요일에 들어요\" (I take it on Tuesday and Thursday), so he has class twice a week. The woman's class is on Monday at \"아침 열 시\" (ten in the morning) and his is at \"저녁 일곱 시\" (seven in the evening), so their times differ.",
+   "ja": "男性が「화요일과 목요일에 들어요」と言ったので、週に二回授業を受けるのが正しいです。女性は月曜日の「아침 열 시」、男性は「저녁 일곱 시」なので二人の時間は違います。",
+   "zh": "男的说\"화요일과 목요일에 들어요\"(周二和周四上课),所以一周上两次课是对的。女的在周一\"아침 열 시\"(早上十点)上课,男的是\"저녁 일곱 시\"(晚上七点),所以两人时间不同。",
+   "vi": "Người đàn ông nói \"화요일과 목요일에 들어요\" (Tôi học vào thứ Ba và thứ Năm) nên một tuần học hai buổi là đúng. Người phụ nữ học thứ Hai lúc \"아침 열 시\" (mười giờ sáng) còn anh học lúc \"저녁 일곱 시\" (bảy giờ tối) nên giờ học của hai người khác nhau."
+  }
+ },
+ {
+  "type": "main_idea",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "저는 매일 아침에 삼십 분씩 걸어요. 그러면 하루가 훨씬 상쾌해요."
+   },
+   {
+    "who": "남",
+    "text": "저는 바빠서 운동할 시간이 없어요."
+   },
+   {
+    "who": "여",
+    "text": "짧게라도 꾸준히 하는 게 중요해요."
+   }
+  ],
+  "stem": "여자의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "운동은 시간이 많을 때 해야 합니다.",
+   "짧게라도 꾸준히 운동하는 것이 중요합니다.",
+   "아침에는 운동을 하면 안 됩니다.",
+   "걷기보다 달리기가 더 좋습니다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자는 \"짧게라도 꾸준히 하는 게 중요해요\"라고 말했으므로 짧게라도 꾸준히 운동하는 것이 중심 생각입니다. 시간이 많을 때만 하라거나 달리기가 더 좋다는 말은 없고, 아침에 걷는 것을 권하고 있습니다.",
+   "en": "The woman said \"짧게라도 꾸준히 하는 게 중요해요\" (Even if it's short, doing it steadily is important), so her main idea is to exercise steadily even briefly. She never says to exercise only when there is plenty of time or that running is better, and she in fact recommends walking in the morning.",
+   "ja": "女性は「짧게라도 꾸준히 하는 게 중요해요」と言ったので、短くても続けて運動することが中心となる考えです。時間があるときだけ運動しろとも走る方がいいとも言っておらず、朝の散歩を勧めています。",
+   "zh": "女的说\"짧게라도 꾸준히 하는 게 중요해요\"(哪怕时间短,坚持更重要),所以中心思想是即使短也要坚持运动。她没有说有时间才运动或跑步更好,反而推荐早上散步。",
+   "vi": "Người phụ nữ nói \"짧게라도 꾸준히 하는 게 중요해요\" (Dù ngắn nhưng làm đều đặn mới quan trọng) nên ý chính là tập thể dục đều đặn dù ngắn. Cô không nói chỉ tập khi có nhiều thời gian hay chạy bộ tốt hơn, mà còn khuyên đi bộ vào buổi sáng."
+  }
+ },
+ {
+  "type": "main_idea",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "저는 물건을 사기 전에 꼭 후기를 읽어요. 실패하는 일이 줄어요."
+   },
+   {
+    "who": "여",
+    "text": "저는 읽으면 오히려 고르기 힘들던데요."
+   },
+   {
+    "who": "남",
+    "text": "그래도 읽어 보면 도움이 돼요."
+   }
+  ],
+  "stem": "남자의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "물건을 사기 전에 후기를 확인하는 것이 좋습니다.",
+   "물건은 비싼 것을 사야 합니다.",
+   "후기는 믿으면 안 됩니다.",
+   "물건은 직접 만들어야 합니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자는 \"물건을 사기 전에 꼭 후기를 읽어요\", \"읽어 보면 도움이 돼요\"라고 했으므로 사기 전에 후기를 확인하는 것이 좋다는 것이 중심 생각입니다. 비싼 물건이나 직접 만들기에 대한 말은 없고, 후기를 믿지 말라는 것은 남자가 아니라 반대 의견입니다.",
+   "en": "The man said \"물건을 사기 전에 꼭 후기를 읽어요\" (I always read reviews before buying) and \"읽어 보면 도움이 돼요\" (reading them helps), so his main idea is that checking reviews before buying is good. He says nothing about expensive goods or making things yourself, and not trusting reviews is the opposite of his view.",
+   "ja": "男性は「물건을 사기 전에 꼭 후기를 읽어요」「읽어 보면 도움이 돼요」と言ったので、買う前に口コミを確認するのがよいというのが中心となる考えです。高い物や手作りの話はなく、口コミを信じるなというのは男性の考えとは逆です。",
+   "zh": "男的说\"물건을 사기 전에 꼭 후기를 읽어요\"(买东西前我一定看评价)和\"읽어 보면 도움이 돼요\"(看了有帮助),所以中心思想是买东西前查看评价比较好。没有提到买贵的或自己做,而不要相信评价与他的想法相反。",
+   "vi": "Người đàn ông nói \"물건을 사기 전에 꼭 후기를 읽어요\" (Trước khi mua tôi nhất định đọc đánh giá) và \"읽어 보면 도움이 돼요\" (đọc thì có ích) nên ý chính là nên xem đánh giá trước khi mua. Anh không nói gì về đồ đắt tiền hay tự làm, còn không tin đánh giá là ý ngược lại với anh."
+  }
+ },
+ {
+  "type": "main_idea",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "해설",
+    "text": "아침에 일찍 일어나려면 전날 밤에 일찍 자야 합니다. 잠자기 전에 휴대 전화를 오래 보면 잠이 늦게 옵니다."
+   }
+  ],
+  "stem": "이 이야기의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "휴대 전화는 아침에만 보는 것이 좋습니다.",
+   "잠은 많이 잘수록 좋습니다.",
+   "아침 운동은 건강에 좋습니다.",
+   "일찍 일어나려면 밤에 휴대 전화를 줄이고 일찍 자야 합니다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "\"일찍 일어나려면 전날 밤에 일찍 자야 합니다\"와 \"휴대 전화를 오래 보면 잠이 늦게 옵니다\"를 합치면 밤에 휴대 전화를 줄이고 일찍 자야 한다는 뜻입니다. 아침에만 휴대 전화를 보라거나 많이 잘수록 좋다거나 아침 운동이 좋다는 말은 없습니다.",
+   "en": "Combining \"일찍 일어나려면 전날 밤에 일찍 자야 합니다\" (to get up early you must sleep early the night before) and \"휴대 전화를 오래 보면 잠이 늦게 옵니다\" (using a phone for long delays sleep) means you should cut phone use at night and sleep early. Nothing says to use the phone only in the morning, that more sleep is always better, or that morning exercise is good.",
+   "ja": "「일찍 일어나려면 전날 밤에 일찍 자야 합니다」と「휴대 전화를 오래 보면 잠이 늦게 옵니다」を合わせると、夜に携帯電話を減らして早く寝るべきだという意味になります。朝だけ携帯電話を見ろ、たくさん寝るほどよい、朝の運動がよいという話はありません。",
+   "zh": "把\"일찍 일어나려면 전날 밤에 일찍 자야 합니다\"(想早起就要前一晚早睡)和\"휴대 전화를 오래 보면 잠이 늦게 옵니다\"(长时间看手机会晚入睡)合起来,意思是晚上要少看手机并早睡。没有说只在早上看手机、睡得越多越好或晨练有益。",
+   "vi": "Gộp \"일찍 일어나려면 전날 밤에 일찍 자야 합니다\" (muốn dậy sớm phải ngủ sớm tối hôm trước) với \"휴대 전화를 오래 보면 잠이 늦게 옵니다\" (xem điện thoại lâu thì khó ngủ) nghĩa là ban đêm nên bớt dùng điện thoại và ngủ sớm. Không có lời nào nói chỉ xem điện thoại buổi sáng, ngủ càng nhiều càng tốt hay tập thể dục buổi sáng tốt."
+  }
+ },
+ {
+  "type": "main_idea",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "내일 발표인데 너무 떨려요."
+   },
+   {
+    "who": "여",
+    "text": "많이 연습하면 자신감이 생겨요. 거울 앞에서 소리 내서 해 보세요."
+   },
+   {
+    "who": "남",
+    "text": "그렇게 해 볼게요."
+   }
+  ],
+  "stem": "여자의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "발표는 하지 않는 것이 좋습니다.",
+   "발표 자료는 짧을수록 좋습니다.",
+   "충분히 연습하면 자신감이 생깁니다.",
+   "발표는 거울 앞에서 해야 합니다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "여자는 \"많이 연습하면 자신감이 생겨요\"라고 했으므로 충분히 연습하면 자신감이 생긴다는 것이 중심 생각입니다. 발표를 하지 말라거나 자료가 짧을수록 좋다는 말은 없고, 거울 앞은 연습 방법의 하나일 뿐입니다.",
+   "en": "The woman said \"많이 연습하면 자신감이 생겨요\" (If you practice a lot, you gain confidence), so her main idea is that enough practice builds confidence. She never says to avoid presenting or that shorter materials are better, and the mirror is only one way to practice.",
+   "ja": "女性は「많이 연습하면 자신감이 생겨요」と言ったので、十分に練習すれば自信がつくというのが中心となる考えです。発表をするなとも資料が短いほどよいとも言っておらず、鏡の前は練習方法の一つにすぎません。",
+   "zh": "女的说\"많이 연습하면 자신감이 생겨요\"(多练习就会有自信),所以中心思想是充分练习就会有自信。她没有说不要发表或资料越短越好,镜子前只是练习方法之一。",
+   "vi": "Người phụ nữ nói \"많이 연습하면 자신감이 생겨요\" (Luyện tập nhiều thì sẽ có tự tin) nên ý chính là luyện tập đủ thì có tự tin. Cô không nói đừng thuyết trình hay tài liệu càng ngắn càng tốt, còn trước gương chỉ là một cách luyện tập."
+  }
+ },
+ {
+  "type": "main_idea",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "해설",
+    "text": "저는 쓰레기를 줄이려고 장바구니를 가지고 다녀요. 작은 일이지만 모두가 하면 환경에 큰 도움이 돼요."
+   }
+  ],
+  "stem": "이 이야기의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "작은 실천도 모두가 하면 환경에 도움이 됩니다.",
+   "장바구니는 값이 비쌉니다.",
+   "쓰레기는 집에서 버려야 합니다.",
+   "환경 문제는 해결할 수 없습니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "\"작은 일이지만 모두가 하면 환경에 큰 도움이 돼요\"라는 말이 중심 생각입니다. 장바구니 가격, 쓰레기를 버리는 장소, 해결할 수 없다는 내용은 나오지 않습니다.",
+   "en": "The line \"작은 일이지만 모두가 하면 환경에 큰 도움이 돼요\" (It is a small thing, but if everyone does it, it greatly helps the environment) is the main idea. The price of shopping bags, where to throw trash, and the claim that the problem cannot be solved are never mentioned.",
+   "ja": "「작은 일이지만 모두가 하면 환경에 큰 도움이 돼요」という言葉が中心となる考えです。買い物かごの値段・ごみを捨てる場所・解決できないという内容は出てきません。",
+   "zh": "\"작은 일이지만 모두가 하면 환경에 큰 도움이 돼요\"(虽然是小事,但大家都做就对环境很有帮助)这句话是中心思想。没有提到购物袋的价格、扔垃圾的地点或无法解决的内容。",
+   "vi": "Câu \"작은 일이지만 모두가 하면 환경에 큰 도움이 돼요\" (Tuy là việc nhỏ nhưng mọi người cùng làm thì giúp ích rất lớn cho môi trường) là ý chính. Giá túi đi chợ, nơi vứt rác hay việc không thể giải quyết đều không được nhắc đến."
+  }
+ },
+ {
+  "type": "situation",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "여보세요, 한빛 식당입니다."
+   },
+   {
+    "who": "남",
+    "text": "내일 저녁 일곱 시에 네 명 자리가 있어요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 있습니다. 성함을 말씀해 주세요."
+   }
+  ],
+  "stem": "남자는 왜 전화했습니까?",
+  "opts": [
+   "식당 자리를 예약하려고",
+   "길을 물어보려고",
+   "메뉴를 바꾸려고",
+   "일자리를 구하려고"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 \"내일 저녁 일곱 시에 네 명 자리가 있어요?\"라고 물었고 여자가 \"성함을 말씀해 주세요\"라고 했으므로 자리를 예약하려는 전화입니다. 길, 메뉴, 일자리에 대한 말은 나오지 않습니다.",
+   "en": "The man asked \"내일 저녁 일곱 시에 네 명 자리가 있어요?\" (Do you have a table for four tomorrow at seven?) and the woman said \"성함을 말씀해 주세요\" (Please tell me your name), so he is calling to reserve a table. Directions, the menu and a job are never mentioned.",
+   "ja": "男性が「내일 저녁 일곱 시에 네 명 자리가 있어요?」と聞き、女性が「성함을 말씀해 주세요」と言ったので、席を予約するための電話です。道・メニュー・仕事の話は出てきません。",
+   "zh": "男的问\"내일 저녁 일곱 시에 네 명 자리가 있어요?\"(明晚七点有四人座位吗?),女的说\"성함을 말씀해 주세요\"(请告诉我您的姓名),所以是为了订座而打的电话。没有提到路线、菜单或工作。",
+   "vi": "Người đàn ông hỏi \"내일 저녁 일곱 시에 네 명 자리가 있어요?\" (Tối mai bảy giờ còn bàn bốn người không?) và người phụ nữ nói \"성함을 말씀해 주세요\" (Xin cho biết tên) nên đây là cuộc gọi để đặt bàn. Đường đi, thực đơn hay việc làm đều không được nhắc đến."
+  }
+ },
+ {
+  "type": "situation",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "해설",
+    "text": "손님 여러분께 알려 드립니다. 지하 주차장에 있는 하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다."
+   }
+  ],
+  "stem": "이 방송을 하는 이유는 무엇입니까?",
+  "opts": [
+   "주차 요금을 알리려고",
+   "차 주인에게 차를 살펴보라고 부탁하려고",
+   "새 차를 소개하려고",
+   "주차장 문을 닫는다고 알리려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "\"하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다\"라고 했으므로 차 주인에게 차를 살펴보라고 부탁하는 방송입니다. 요금, 새 차, 주차장 문 닫는 시간은 말하지 않았습니다.",
+   "en": "The announcement says \"하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다\" (The lights of one white car are on. Will the owner please check), so it asks the owner to look at the car. Fees, a new car and closing time are not mentioned.",
+   "ja": "「하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다」と言ったので、車の持ち主に車を見てほしいと頼む放送です。料金・新車・駐車場の閉まる時間は話していません。",
+   "zh": "广播说\"하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다\"(一辆白色车的灯亮着,请车主确认),所以是请车主查看车辆的广播。没有提到费用、新车或停车场关门。",
+   "vi": "Thông báo nói \"하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다\" (Một chiếc xe trắng đang bật đèn. Xin chủ xe kiểm tra) nên đây là thông báo nhờ chủ xe kiểm tra xe. Phí đỗ xe, xe mới hay giờ đóng cửa bãi xe đều không được nói đến."
+  }
+ },
+ {
+  "type": "situation",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "남",
+    "text": "미안해요. 많이 기다렸지요? 버스가 오지 않고 길도 너무 막혔어요."
+   },
+   {
+    "who": "여",
+    "text": "괜찮아요, 저도 방금 왔어요."
+   }
+  ],
+  "stem": "남자는 무엇을 하고 있습니까?",
+  "opts": [
+   "칭찬하고 있습니다.",
+   "사과하고 있습니다.",
+   "거절하고 있습니다.",
+   "부탁하고 있습니다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 \"미안해요. 많이 기다렸지요?\"라고 하며 늦은 이유를 설명하고 있으므로 사과하는 상황입니다. 칭찬, 거절, 부탁하는 말은 없고 여자도 \"괜찮아요\"라고 받아 줍니다.",
+   "en": "The man says \"미안해요. 많이 기다렸지요?\" (I'm sorry. Did you wait long?) and explains why he was late, so he is apologizing. There is no praise, refusal or request, and the woman accepts it with \"괜찮아요\" (It's okay).",
+   "ja": "男性が「미안해요. 많이 기다렸지요?」と言って遅れた理由を説明しているので、謝っている場面です。褒める・断る・頼む言葉はなく、女性も「괜찮아요」と受け入れています。",
+   "zh": "男的说\"미안해요. 많이 기다렸지요?\"(对不起,等很久了吧?)并解释迟到的原因,所以是在道歉。没有夸奖、拒绝或请求的话,女的也用\"괜찮아요\"(没关系)接受了。",
+   "vi": "Người đàn ông nói \"미안해요. 많이 기다렸지요?\" (Xin lỗi. Bạn đợi lâu lắm phải không?) và giải thích lý do đến muộn nên đây là tình huống xin lỗi. Không có lời khen, từ chối hay nhờ vả, và người phụ nữ cũng đáp lại bằng \"괜찮아요\" (Không sao)."
+  }
+ },
+ {
+  "type": "situation",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "여",
+    "text": "어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?"
+   },
+   {
+    "who": "남",
+    "text": "영수증 가지고 계세요?"
+   }
+  ],
+  "stem": "여자는 무엇을 하러 왔습니까?",
+  "opts": [
+   "신발을 수리하러 왔습니다.",
+   "신발 값을 깎으러 왔습니다.",
+   "신발을 교환하러 왔습니다.",
+   "신발을 선물하러 왔습니다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "여자가 \"어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?\"라고 했고 남자가 영수증을 물으므로 신발을 교환하러 온 것입니다. 수리, 값 깎기, 선물에 대한 말은 없습니다.",
+   "en": "The woman said \"어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?\" (I bought these shoes yesterday and they hurt. Can I get one size bigger?) and the man asks for the receipt, so she came to exchange the shoes. Repair, bargaining and gifts are not mentioned.",
+   "ja": "女性が「어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?」と言い、男性がレシートを尋ねたので、靴を交換しに来たのです。修理・値切り・プレゼントの話はありません。",
+   "zh": "女的说\"어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?\"(这是昨天买的鞋,脚疼,能换大一码的吗?),男的问收据,所以她是来换鞋的。没有提到修理、砍价或送礼。",
+   "vi": "Người phụ nữ nói \"어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?\" (Đôi giày mua hôm qua làm tôi đau chân. Tôi lấy lại cỡ lớn hơn một số được không?) và người đàn ông hỏi hóa đơn nên cô đến để đổi giày. Sửa chữa, trả giá hay làm quà đều không được nhắc đến."
+  }
+ },
+ {
+  "type": "situation",
+  "levels": [
+   1,
+   2
+  ],
+  "lines": [
+   {
+    "who": "해설",
+    "text": "내일부터 삼 일 동안 도서관 공사가 있습니다. 그동안에는 일 층 열람실만 이용하실 수 있습니다."
+   }
+  ],
+  "stem": "이 안내를 하는 이유는 무엇입니까?",
+  "opts": [
+   "도서관이 이사한다고 알리려고",
+   "새 책이 들어왔다고 알리려고",
+   "도서관 이용 요금을 알리려고",
+   "공사 기간의 이용 방법을 알리려고"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "\"삼 일 동안 도서관 공사가 있습니다. 그동안에는 일 층 열람실만 이용하실 수 있습니다\"라고 했으므로 공사 기간에 어떻게 이용하는지 알리는 안내입니다. 이사, 새 책, 이용 요금에 대한 말은 없습니다.",
+   "en": "The notice says \"삼 일 동안 도서관 공사가 있습니다. 그동안에는 일 층 열람실만 이용하실 수 있습니다\" (There will be construction for three days. Until then only the first-floor reading room can be used), so it explains how to use the library during construction. Moving, new books and fees are not mentioned.",
+   "ja": "「삼 일 동안 도서관 공사가 있습니다. 그동안에는 일 층 열람실만 이용하실 수 있습니다」と言ったので、工事期間中の利用方法を知らせる案内です。移転・新刊・利用料金の話はありません。",
+   "zh": "通知说\"삼 일 동안 도서관 공사가 있습니다. 그동안에는 일 층 열람실만 이용하실 수 있습니다\"(图书馆施工三天,期间只能使用一楼阅览室),所以是告知施工期间如何使用的通知。没有提到搬迁、新书或使用费。",
+   "vi": "Thông báo nói \"삼 일 동안 도서관 공사가 있습니다. 그동안에는 일 층 열람실만 이용하실 수 있습니다\" (Thư viện thi công ba ngày. Trong thời gian đó chỉ dùng được phòng đọc tầng một) nên đây là thông báo cách sử dụng trong thời gian thi công. Chuyển địa điểm, sách mới hay phí sử dụng đều không được nhắc đến."
+  }
+ }
+]

@@ -1,0 +1,492 @@
+[
+ {
+  "id": "L1-02",
+  "type": "vocab_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "머리가 아파서 ( )에 갔어요.",
+  "prompt": "",
+  "opts": [
+   "병원",
+   "은행",
+   "시장",
+   "영화관"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "아파서 의사를 만나러 가는 곳은 '병원'이에요. 다른 곳은 치료받는 곳이 아니에요.",
+   "en": "You go to a hospital ('병원') to see a doctor when you are ill. The other places are not for treatment.",
+   "ja": "具合が悪いとき医者に会いに行く所は「병원(病院)」です。他は治療を受ける所ではありません。",
+   "zh": "生病时去看医生的地方是“병원(医院)”。其他地方不能看病。",
+   "vi": "Khi ốm, nơi đi gặp bác sĩ là '병원' (bệnh viện). Các nơi khác không phải chỗ chữa bệnh."
+  }
+ },
+ {
+  "id": "L1-04",
+  "type": "vocab_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "날씨가 추워요. ( )를 입으세요.",
+  "prompt": "",
+  "opts": [
+   "우산",
+   "코트",
+   "가방",
+   "지갑"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "추울 때 입는 것은 '코트'예요. 우산·가방·지갑은 입는 물건이 아니에요.",
+   "en": "A '코트' (coat) is worn when it is cold. An umbrella, bag, or wallet is not worn.",
+   "ja": "寒いときに着るのは「코트(コート)」です。傘・かばん・財布は着る物ではありません。",
+   "zh": "天冷时穿的是“코트(大衣)”。伞、包、钱包不是穿的东西。",
+   "vi": "Khi trời lạnh thì mặc '코트' (áo khoác). Ô, túi, ví không phải đồ để mặc."
+  }
+ },
+ {
+  "id": "L2-01",
+  "type": "vocab_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "시험을 앞두고 ( ) 때문에 잠을 잘 수 없었어요.",
+  "prompt": "",
+  "opts": [
+   "휴식",
+   "긴장",
+   "졸업",
+   "계획"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "시험 전에 잠을 못 자게 하는 마음 상태는 '긴장'이에요. 휴식은 오히려 잠을 돕는 말이에요.",
+   "en": "The state of mind that keeps you awake before an exam is '긴장' (nervousness). Rest would help you sleep.",
+   "ja": "試験前に眠れなくなる心の状態は「긴장(緊張)」です。休息はむしろ眠りを助けます。",
+   "zh": "考试前让人睡不着的状态是“긴장(紧张)”。休息反而有助于睡眠。",
+   "vi": "Trạng thái khiến không ngủ được trước kỳ thi là '긴장' (căng thẳng). Nghỉ ngơi lại giúp ngủ."
+  }
+ },
+ {
+  "id": "L2-03",
+  "type": "vocab_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "그는 약속을 어겨서 친구들의 ( )을 잃었어요.",
+  "prompt": "",
+  "opts": [
+   "신뢰",
+   "취미",
+   "소포",
+   "운동"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "약속을 어기면 믿음, 곧 '신뢰'를 잃어요. 취미·소포·운동은 약속과 관계가 없어요.",
+   "en": "Breaking promises costs you trust ('신뢰'). Hobbies, parcels, and exercise are unrelated.",
+   "ja": "約束を破ると信頼(신뢰)を失います。趣味・小包・運動は関係ありません。",
+   "zh": "违背约定会失去“신뢰(信任)”。爱好、包裹、运动与此无关。",
+   "vi": "Thất hứa thì mất lòng tin ('신뢰'). Sở thích, bưu kiện, vận động không liên quan."
+  }
+ },
+ {
+  "id": "L2-04",
+  "type": "vocab_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "이 일은 경험이 ( ) 사람이 하는 것이 좋아요.",
+  "prompt": "",
+  "opts": [
+   "가벼운",
+   "얇은",
+   "풍부한",
+   "느린"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "'경험이 풍부하다'는 경험이 많다는 뜻이에요. 다른 말은 '경험'과 함께 쓰지 않아요.",
+   "en": "'경험이 풍부하다' means rich in experience. The others do not go with '경험'.",
+   "ja": "「경험이 풍부하다」は経験が豊富という意味です。他は「경험」と一緒に使いません。",
+   "zh": "“경험이 풍부하다”是经验丰富的意思。其他词不与“경험”搭配。",
+   "vi": "'경험이 풍부하다' nghĩa là giàu kinh nghiệm. Các từ khác không đi với '경험'."
+  }
+ },
+ {
+  "id": "L3-01",
+  "type": "vocab_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "정부는 저출산 문제를 해결하기 위한 ( ) 마련에 나섰다.",
+  "prompt": "",
+  "opts": [
+   "대답",
+   "대접",
+   "대책",
+   "대화"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "문제를 해결할 방법은 '대책'이에요. 대답·대접·대화는 뜻이 달라요.",
+   "en": "A way to solve a problem is a '대책' (countermeasure). '대답', '대접', '대화' mean other things.",
+   "ja": "問題を解決する方法は「대책(対策)」です。「대답・대접・대화」は意味が違います。",
+   "zh": "解决问题的办法是“대책(对策)”。“대답、대접、대화”意思不同。",
+   "vi": "Cách giải quyết vấn đề là '대책' (đối sách). '대답', '대접', '대화' có nghĩa khác."
+  }
+ },
+ {
+  "id": "L3-02",
+  "type": "vocab_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "두 회사는 서로의 기술을 공유하며 ( ) 관계를 유지하고 있다.",
+  "prompt": "",
+  "opts": [
+   "상생하는",
+   "상충하는",
+   "상환하는",
+   "상영하는"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "함께 살아가며 이익을 나누는 관계는 '상생'이에요. '상충'은 부딪친다는 뜻이에요.",
+   "en": "A relationship where both benefit is '상생' (win-win). '상충' means to conflict.",
+   "ja": "共に利益を分かち合う関係は「상생(共生)」です。「상충」は衝突するという意味です。",
+   "zh": "共同受益的关系是“상생(共赢)”。“상충”是冲突的意思。",
+   "vi": "Mối quan hệ cùng có lợi là '상생' (cùng thắng). '상충' nghĩa là xung đột."
+  }
+ },
+ {
+  "id": "L3-03",
+  "type": "vocab_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "이번 조사 결과는 그의 주장을 뒷받침하는 ( ) 근거가 되었다.",
+  "prompt": "",
+  "opts": [
+   "피상적인",
+   "감정적인",
+   "일방적인",
+   "객관적인"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "주장을 뒷받침하려면 사실에 바탕을 둔 '객관적인' 근거가 필요해요.",
+   "en": "To support a claim you need '객관적인' (objective) evidence based on facts.",
+   "ja": "主張を裏付けるには事実に基づく「객관적인(客観的な)」根拠が必要です。",
+   "zh": "要支持主张，需要以事实为基础的“객관적인(客观的)”依据。",
+   "vi": "Để củng cố lập luận cần căn cứ '객관적인' (khách quan) dựa trên sự thật."
+  }
+ },
+ {
+  "id": "L3-04",
+  "type": "vocab_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "수출이 늘면서 경기가 ( ) 조짐을 보이고 있다.",
+  "prompt": "",
+  "opts": [
+   "회피할",
+   "회복될",
+   "회수할",
+   "회상할"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "수출이 늘면 경기가 다시 좋아져요. 그래서 '회복될'이 맞아요.",
+   "en": "Rising exports mean the economy improves again, so '회복될' (recover).",
+   "ja": "輸出が増えれば景気が再び良くなるので「회복될(回復する)」が合います。",
+   "zh": "出口增加则经济好转，所以用“회복될(恢复)”。",
+   "vi": "Xuất khẩu tăng thì kinh tế khá lên nên chọn '회복될' (phục hồi)."
+  }
+ },
+ {
+  "id": "L3-05",
+  "type": "vocab_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "그는 어려운 상황에서도 ( ) 태도로 문제를 해결해 나갔다.",
+  "prompt": "",
+  "opts": [
+   "모호한",
+   "의연한",
+   "빈번한",
+   "사소한"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "어려운 상황에서 흔들리지 않는 태도는 '의연한'이에요.",
+   "en": "An attitude that stays steady in hard times is '의연한' (composed).",
+   "ja": "困難な状況でも揺らがない態度は「의연한(毅然とした)」です。",
+   "zh": "困难中不动摇的态度是“의연한(从容坚定的)”。",
+   "vi": "Thái độ không dao động trong hoàn cảnh khó là '의연한' (điềm tĩnh, kiên định)."
+  }
+ },
+ {
+  "id": "L1-06",
+  "type": "grammar_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "저는 학교( ) 가요.",
+  "prompt": "",
+  "opts": [
+   "를",
+   "이",
+   "와",
+   "에"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "장소로 이동할 때는 '에'를 써요. '를·이·와'는 목적어·주어·함께 하는 대상에 붙어요.",
+   "en": "Use '에' for a destination. '를', '이', '와' mark an object, a subject, and 'together with'.",
+   "ja": "移動先には「에」を使います。「를・이・와」は目的語・主語・「〜と」に付きます。",
+   "zh": "表示去向用“에”。“를、이、와”分别接宾语、主语、“和”。",
+   "vi": "Điểm đến dùng '에'. '를', '이', '와' gắn với tân ngữ, chủ ngữ và 'cùng với'."
+  }
+ },
+ {
+  "id": "L1-08",
+  "type": "grammar_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "한국 음식을 ( ) 싶어요.",
+  "prompt": "",
+  "opts": [
+   "먹어서",
+   "먹으면",
+   "먹고",
+   "먹는데"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "'-고 싶다'는 하고 싶은 일을 말해요. 다른 연결 어미는 '싶다' 앞에 쓸 수 없어요.",
+   "en": "'-고 싶다' expresses a wish to do something. The other endings cannot come before '싶다'.",
+   "ja": "「-고 싶다」は〜したいという願望を表します。他の語尾は「싶다」の前に使えません。",
+   "zh": "“-고 싶다”表示想做某事。其他词尾不能放在“싶다”前面。",
+   "vi": "'-고 싶다' diễn tả muốn làm gì đó. Các đuôi từ khác không đứng trước '싶다'."
+  }
+ },
+ {
+  "id": "L1-10",
+  "type": "grammar_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "저는 커피( ) 좋아해요.",
+  "prompt": "",
+  "opts": [
+   "를",
+   "을",
+   "이",
+   "에서"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "'커피'는 받침이 없어서 목적어 조사 '를'을 써요. '을'은 받침이 있는 말 뒤에 써요.",
+   "en": "'커피' has no final consonant, so the object particle is '를'. '을' follows a final consonant.",
+   "ja": "「커피」はパッチムがないので目的語の助詞は「를」です。「을」はパッチムのある語に付きます。",
+   "zh": "“커피”没有收音，宾格助词用“를”。“을”接在有收音的词后面。",
+   "vi": "'커피' không có patchim nên trợ từ tân ngữ là '를'. '을' đi sau từ có patchim."
+  }
+ },
+ {
+  "id": "L2-06",
+  "type": "grammar_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "하늘이 흐려서 비가 올 ( ) 같아요.",
+  "prompt": "",
+  "opts": [
+   "것",
+   "때",
+   "수",
+   "줄"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "추측은 '-ㄹ 것 같다'로 말해요. '때·수·줄'은 이 표현에 쓰지 않아요.",
+   "en": "A guess is '-ㄹ 것 같다'. '때', '수', '줄' are not used in this pattern.",
+   "ja": "推測は「-ㄹ 것 같다」で言います。「때・수・줄」はこの表現には使いません。",
+   "zh": "推测用“-ㄹ 것 같다”。“때、수、줄”不用于这个句型。",
+   "vi": "Phỏng đoán nói bằng '-ㄹ 것 같다'. '때', '수', '줄' không dùng trong mẫu này."
+  }
+ },
+ {
+  "id": "L2-07",
+  "type": "grammar_blank",
+  "levels": [
+   1,
+   2
+  ],
+  "setId": "",
+  "body": "열심히 연습( ) 실력이 많이 늘었어요.",
+  "prompt": "",
+  "opts": [
+   "하느라고",
+   "하려고",
+   "하더라도",
+   "한 덕분에"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "좋은 결과의 원인은 '-ㄴ 덕분에'로 말해요. '-느라고'는 바쁜 이유, '-더라도'는 양보예요.",
+   "en": "The cause of a good result is '-ㄴ 덕분에' (thanks to). '-느라고' is for a busy reason, '-더라도' is concessive.",
+   "ja": "良い結果の原因は「-ㄴ 덕분에(おかげで)」で言います。「-느라고」は忙しい理由、「-더라도」は譲歩です。",
+   "zh": "好结果的原因用“-ㄴ 덕분에(多亏)”。“-느라고”表示忙碌的原因，“-더라도”表示让步。",
+   "vi": "Nguyên nhân của kết quả tốt dùng '-ㄴ 덕분에' (nhờ). '-느라고' là lý do bận rộn, '-더라도' là nhượng bộ."
+  }
+ },
+ {
+  "id": "L3-06",
+  "type": "grammar_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "아무리 바빠( ) 건강은 챙겨야 한다.",
+  "prompt": "",
+  "opts": [
+   "서",
+   "니까",
+   "려면",
+   "도"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'아무리 -아도'는 어떤 상황이어도 결과가 같다는 뜻이에요.",
+   "en": "'아무리 -아도' means 'no matter how…' — the result stays the same.",
+   "ja": "「아무리 -아도」はどんな状況でも結果が同じという意味です。",
+   "zh": "“아무리 -아도”表示无论怎样结果都一样。",
+   "vi": "'아무리 -아도' nghĩa là dù thế nào đi nữa kết quả vẫn như vậy."
+  }
+ },
+ {
+  "id": "L3-07",
+  "type": "grammar_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "그의 도움이 없었다( ) 이 일은 불가능했을 것이다.",
+  "prompt": "",
+  "opts": [
+   "면",
+   "거나",
+   "는데",
+   "자마자"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "과거 사실과 반대로 가정할 때 '-었다면'을 써요.",
+   "en": "Use '-었다면' to suppose something contrary to the past.",
+   "ja": "過去の事実と反対の仮定には「-었다면(〜たなら)」を使います。",
+   "zh": "假设与过去事实相反时用“-었다면”。",
+   "vi": "Dùng '-었다면' để giả định trái với sự thật trong quá khứ."
+  }
+ },
+ {
+  "id": "L3-08",
+  "type": "grammar_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "그는 사실을 알고( ) 모르는 척했다.",
+  "prompt": "",
+  "opts": [
+   "서",
+   "며",
+   "도",
+   "니까"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "'알고도'는 알면서도 반대로 행동했다는 뜻이에요.",
+   "en": "'알고도' means 'even knowing', and then acting the opposite way.",
+   "ja": "「알고도」は知っていながら反対の行動をしたという意味です。",
+   "zh": "“알고도”表示明明知道却做出相反的举动。",
+   "vi": "'알고도' nghĩa là biết mà vẫn hành động ngược lại."
+  }
+ },
+ {
+  "id": "L3-09",
+  "type": "grammar_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "시험에 합격하( ) 위해 밤새워 공부했다.",
+  "prompt": "",
+  "opts": [
+   "는",
+   "자",
+   "기",
+   "려고"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "목적은 '-기 위해'로 말해요. '-려고'는 '위해' 없이 써요.",
+   "en": "Purpose is '-기 위해'. '-려고' is used without '위해'.",
+   "ja": "目的は「-기 위해」で言います。「-려고」は「위해」なしで使います。",
+   "zh": "目的用“-기 위해”。“-려고”不与“위해”连用。",
+   "vi": "Mục đích diễn đạt bằng '-기 위해'. '-려고' dùng không có '위해'."
+  }
+ },
+ {
+  "id": "L3-10",
+  "type": "grammar_blank",
+  "levels": [
+   2
+  ],
+  "setId": "",
+  "body": "그는 크게 성공했( ) 겸손함을 잃지 않았다.",
+  "prompt": "",
+  "opts": [
+   "음에도",
+   "으려고",
+   "으므로",
+   "자마자"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "성공했지만 겸손했다는 반대 내용이라서 '-음에도'가 맞아요.",
+   "en": "He succeeded yet stayed humble — a contrast, so '-음에도' (even though).",
+   "ja": "成功したが謙虚だったという反対の内容なので「-음에도(にもかかわらず)」が合います。",
+   "zh": "成功了却依然谦逊，是转折，所以用“-음에도(尽管)”。",
+   "vi": "Thành công nhưng vẫn khiêm tốn là đối lập nên dùng '-음에도' (mặc dù)."
+  }
+ }
+]

@@ -1,0 +1,20 @@
+학교|hakgyo|n|학생이 배우는 곳|school|学校|学校|trường học|학교에 걸어서 가요.
+선생님|seonsaengnim|n|학생을 가르치는 사람|teacher|先生|老师|giáo viên|선생님이 교실에 계세요.
+학생|haksaeng|n|학교에서 배우는 사람|student|学生|学生|học sinh, sinh viên|저는 대학교 학생이에요.
+교실|gyosil|n|수업을 하는 방|classroom|教室|教室|lớp học|교실이 아주 깨끗해요.
+책|chaek|n|글이 담긴 묶음|book|本|书|sách|도서관에서 책을 빌렸어요.
+공부하다|gongbuhada|v|지식을 배우고 익히다|to study|勉強する|学习|học|매일 한국어를 공부해요.
+시험|siheom|n|실력을 알아보는 일|exam, test|試験|考试|kỳ thi|내일 시험이 있어요.
+숙제|sukje|n|집에서 해 오는 과제|homework|宿題|作业|bài tập về nhà|숙제를 다 했어요.
+질문|jilmun|n|궁금한 것을 묻는 일|question|質問|提问|câu hỏi|질문이 있어요.
+대답|daedap|n|물음에 답하는 말|answer, reply|返事|回答|câu trả lời|선생님께 대답했어요.
+읽다|ikda|v|글을 보고 소리 내거나 이해하다|to read|読む|读|đọc|저녁에 소설을 읽어요.
+쓰다|sseuda|v|글자를 적다|to write|書く|写|viết|일기를 써요.
+듣다|deutda|v|소리를 귀로 받아들이다|to listen|聞く|听|nghe|음악을 들어요.
+배우다|baeuda|v|지식이나 기술을 익히다|to learn|習う|学|học|요리를 배워요.
+가르치다|gareuchida|v|지식을 알려 주다|to teach|教える|教|dạy|언니가 영어를 가르쳐요.
+도서관|doseogwan|n|책을 빌려주는 곳|library|図書館|图书馆|thư viện|도서관은 조용해요.
+수업|sueop|n|학생을 가르치는 시간|class, lesson|授業|课|giờ học|수업이 아홉 시에 시작해요.
+방학|banghak|n|학교가 쉬는 긴 기간|school vacation|休み|假期|kỳ nghỉ|방학에 여행을 갈 거예요.
+졸업|joreop|n|학교 과정을 마치는 일|graduation|卒業|毕业|tốt nghiệp|다음 달에 졸업해요.
+외우다|oeuda|v|잊지 않게 기억하다|to memorize|覚える|背|học thuộc|단어를 매일 열 개씩 외워요.

@@ -1,0 +1,20 @@
+물|mul|n|마시는 맑은 액체|water|水|水|nước|물을 자주 마셔요.
+집|jip|n|사람이 사는 곳|home, house|家|家|nhà|우리 집은 서울에 있어요.
+밥|bap|n|쌀로 지은 음식, 식사|cooked rice, meal|ご飯|饭|cơm|아침에 밥을 먹어요.
+친구|chingu|n|가깝게 지내는 사람|friend|友達|朋友|bạn bè|민수는 제 친구예요.
+가족|gajok|n|함께 사는 사람들|family|家族|家人|gia đình|가족과 같이 살아요.
+시간|sigan|n|때의 길이, 여유|time|時間|时间|thời gian|지금은 시간이 없어요.
+오늘|oneul|n|지금 지나가는 이 날|today|今日|今天|hôm nay|오늘은 날씨가 좋아요.
+사다|sada|v|돈을 주고 물건을 얻다|to buy|買う|买|mua|시장에서 사과를 사요.
+자다|jada|v|눈을 감고 쉬다|to sleep|寝る|睡觉|ngủ|밤 열한 시에 자요.
+먹다|meokda|v|음식을 입에 넣어 삼키다|to eat|食べる|吃|ăn|점심을 먹어요.
+좋다|jota|a|마음에 들다, 훌륭하다|good, to like|良い|好|tốt, thích|이 노래가 좋아요.
+크다|keuda|a|크기가 많다|big|大きい|大|to, lớn|이 가방은 커요.
+작다|jakda|a|크기가 적다|small|小さい|小|nhỏ|제 방은 작아요.
+빨리|ppalli|d|시간을 적게 들여서|quickly|早く|快|nhanh|빨리 오세요.
+많이|mani|d|수나 양이 넉넉하게|a lot|たくさん|很多|nhiều|물을 많이 마셔요.
+옷|ot|n|몸에 입는 것|clothes|服|衣服|quần áo|새 옷을 샀어요.
+돈|don|n|물건을 사는 데 쓰는 것|money|お金|钱|tiền|돈이 필요해요.
+아침|achim|n|해가 뜰 무렵|morning|朝|早晨|buổi sáng|아침에 운동해요.
+전화|jeonhwa|n|멀리서 말을 주고받는 것|phone call|電話|电话|điện thoại|어머니께 전화해요.
+날씨|nalssi|n|그날의 비·바람·기온 상태|weather|天気|天气|thời tiết|오늘 날씨가 맑아요.

@@ -1,0 +1,80 @@
+김치|gimchi|n|배추로 만든 매운 반찬|kimchi|キムチ|泡菜|kim chi|김치가 아주 맛있어요.
+식당|sikdang|n|음식을 파는 곳|restaurant|食堂|餐厅|nhà hàng|식당에서 저녁을 먹어요.
+메뉴|menyu|n|음식 이름을 적은 표|menu|メニュー|菜单|thực đơn|메뉴를 보고 음식을 골라요.
+주문하다|jumunhada|v|음식을 달라고 말하다|to order|注文する|点菜|gọi món|여기서 음식을 주문해요.
+마시다|masida|v|물이나 차를 입으로 넘기다|to drink|飲む|喝|uống|따뜻한 차를 마시고 싶어요.
+맛있다|masitda|a|맛이 좋다|delicious|おいしい|好吃|ngon|이 국수는 정말 맛있어요.
+맵다|maepda|a|고추처럼 얼얼한 맛이 나다|spicy|辛い|辣|cay|김치가 너무 맵습니다.
+배고프다|baegopeuda|a|먹고 싶은 느낌이 들다|hungry|お腹がすく|饿|đói|아침을 안 먹어서 배고프네요.
+조금|jogeum|d|적은 양으로|a little|少し|一点儿|một chút|국을 조금 더 주세요.
+과일|gwail|n|사과나 배 같은 먹을거리|fruit|果物|水果|trái cây|저는 과일을 좋아해요.
+방|bang|n|집 안의 칸|room|部屋|房间|phòng|제 방은 작아요.
+침대|chimdae|n|누워서 자는 가구|bed|ベッド|床|giường|침대에서 자요.
+의자|uija|n|앉을 때 쓰는 가구|chair|椅子|椅子|ghế|의자에 앉으세요.
+부엌|bueok|n|음식을 만드는 곳|kitchen|台所|厨房|nhà bếp|엄마가 부엌에서 요리해요.
+창문|changmun|n|빛이 들어오는 문|window|窓|窗户|cửa sổ|창문이 아주 커요.
+열다|yeolda|v|닫힌 것을 트다|to open|開ける|打开|mở|문을 열어요.
+청소하다|cheongsohada|v|더러운 곳을 치우다|to clean|掃除する|打扫|dọn dẹp|주말에 방을 청소해요.
+넓다|neolda|a|공간이 크다|wide|広い|宽敞|rộng|거실이 넓어요.
+깨끗하다|kkaekkeuthada|a|더럽지 않다|clean|きれいだ|干净|sạch sẽ|방이 깨끗해요.
+아주|aju|d|정도가 매우|very|とても|很|rất|이 집은 아주 조용해요.
+어제|eoje|n|오늘의 바로 전날|yesterday|昨日|昨天|hôm qua|어제 친구를 만났어요.
+내일|naeil|n|오늘의 다음 날|tomorrow|明日|明天|ngày mai|내일 학교에 가요.
+주말|jumal|n|토요일과 일요일|weekend|週末|周末|cuối tuần|주말에 영화를 봐요.
+월요일|woryoil|n|일주일의 첫 요일|Monday|月曜日|星期一|thứ Hai|월요일에는 일찍 일어나요.
+봄|bom|n|꽃이 피는 계절|spring|春|春天|mùa xuân|봄에는 꽃이 많이 펴요.
+겨울|gyeoul|n|가장 추운 계절|winter|冬|冬天|mùa đông|겨울에 눈이 와요.
+늦다|neutda|v|정한 시간보다 뒤가 되다|to be late|遅れる|迟到|muộn|지금 가면 늦어요.
+바쁘다|bappeuda|a|할 일이 많아 틈이 없다|busy|忙しい|忙|bận|이번 주는 바쁘지 않아요.
+항상|hangsang|d|언제나 늘|always|いつも|总是|luôn luôn|저는 항상 일찍 자요.
+자주|jaju|d|짧은 간격으로 여러 번|often|よく|经常|thường xuyên|친구를 자주 만나요.
+가게|gage|n|물건을 파는 작은 곳|shop|店|商店|cửa hàng|가게에서 우유를 사요.
+가격|gagyeok|n|물건의 값|price|価格|价格|giá cả|가격을 알려 주세요.
+시장|sijang|n|여러 가게가 모인 곳|market|市場|市场|chợ|시장에서 과일을 팔아요.
+가방|gabang|n|물건을 넣어 드는 것|bag|かばん|包|cặp, túi|가방이 무거워요.
+팔다|palda|v|돈을 받고 물건을 주다|to sell|売る|卖|bán|이 가게는 빵을 팔아요.
+계산하다|gyesanhada|v|물건값을 내다|to pay|会計する|结账|thanh toán|카드로 계산해요.
+고르다|goreuda|v|여럿 중에서 뽑다|to choose|選ぶ|挑选|chọn|마음에 드는 색을 고르세요.
+싸다|ssada|a|값이 낮다|cheap|安い|便宜|rẻ|이 모자는 싸요.
+비싸다|bissada|a|값이 높다|expensive|高い|贵|đắt|여기는 조금 비싸요.
+모두|modu|d|빠짐없이 다|all|全部|全部|tất cả|사과는 모두 천 원이에요.
+머리|meori|n|몸의 맨 위 부분|head|頭|头|đầu|머리가 아파요.
+손|son|n|물건을 잡는 몸의 부분|hand|手|手|tay|밥 먹기 전에 손을 씻어요.
+신발|sinbal|n|발에 신는 것|shoes|靴|鞋|giày|새 신발을 샀어요.
+모자|moja|n|머리에 쓰는 것|hat|帽子|帽子|mũ|모자를 쓰고 나가요.
+바지|baji|n|다리에 입는 옷|pants|ズボン|裤子|quần|바지가 조금 커요.
+입다|ipda|v|옷을 몸에 걸치다|to wear|着る|穿|mặc|따뜻한 옷을 입어요.
+신다|sinda|v|신발을 발에 끼우다|to put on shoes|履く|穿(鞋)|đi (giày)|운동화를 신어요.
+예쁘다|yeppeuda|a|보기에 좋고 아름답다|pretty|きれいだ|漂亮|đẹp|꽃이 정말 예쁘네요.
+길다|gilda|a|한쪽 끝이 멀다|long|長い|长|dài|머리가 길어요.
+잘|jal|d|좋고 틀림없이|well|よく|好好地|tốt, giỏi|이 신발은 발에 잘 맞아요.
+비|bi|n|하늘에서 내리는 물|rain|雨|雨|mưa|비가 와요.
+눈|nun|n|겨울에 내리는 흰 것|snow|雪|雪|tuyết|눈이 많이 와요.
+바람|baram|n|공기의 움직임|wind|風|风|gió|바람이 시원해요.
+하늘|haneul|n|땅 위의 높은 곳|sky|空|天空|bầu trời|하늘이 파래요.
+바다|bada|n|짜고 넓은 물|sea|海|大海|biển|여름에 바다에 가요.
+불다|bulda|v|바람이 움직이다|to blow|吹く|吹|thổi|바람이 세게 불어요.
+덥다|deopda|a|기온이 높아 땀이 나다|hot|暑い|热|nóng|여름은 덥습니다.
+춥다|chupda|a|기온이 낮아 몸이 떨리다|cold|寒い|冷|lạnh|겨울은 춥습니다.
+맑다|makda|a|구름이 없고 환하다|clear|晴れている|晴朗|trong xanh|오늘은 하늘이 맑아요.
+점점|jeomjeom|d|조금씩 더|gradually|だんだん|渐渐|dần dần|날씨가 점점 따뜻해요.
+일어나다|ireonada|v|잠에서 깨어 몸을 세우다|to wake up|起きる|起床|thức dậy|아침 일곱 시에 일어나요.
+씻다|ssitda|v|물로 더러움을 없애다|to wash|洗う|洗|rửa|일어나서 얼굴을 씻어요.
+출근하다|chulgeunhada|v|일하러 회사에 가다|to go to work|出勤する|上班|đi làm|아버지는 일찍 출근해요.
+쉬다|swida|v|일을 멈추고 편히 있다|to rest|休む|休息|nghỉ ngơi|집에서 푹 쉬어요.
+운동하다|undonghada|v|몸을 움직여 힘을 기르다|to exercise|運動する|运动|tập thể dục|공원에서 운동해요.
+끝나다|kkeunnada|v|일이 다 되어 마치다|to end|終わる|结束|kết thúc|수업이 다섯 시에 끝나요.
+점심|jeomsim|n|낮에 먹는 밥|lunch|昼ごはん|午饭|bữa trưa|점심은 학교에서 먹어요.
+저녁|jeonyeok|n|해가 질 무렵|evening|夕方|傍晚|buổi tối|저녁에 가족과 밥을 먹어요.
+피곤하다|pigonhada|a|몸이 힘들고 지치다|tired|疲れる|累|mệt|오늘은 많이 피곤해요.
+보통|botong|d|특별하지 않고 흔히|usually|普通|通常|thường|보통 밤 열 시에 자요.
+빠르다|ppareuda|a|속도가 높다|fast|速い|快|nhanh|기차가 빠르지요.
+쉽다|swipda|a|하기가 어렵지 않다|easy|易しい|容易|dễ|이 책은 읽기 쉽습니다.
+어렵다|eoryeopda|a|하기 힘들다|difficult|難しい|难|khó|이 문제는 어렵습니다.
+재미있다|jaemiitda|a|즐겁고 흥미가 있다|fun|面白い|有趣|thú vị|영화가 재미있어요.
+조용하다|joyonghada|a|소리가 거의 없다|quiet|静かだ|安静|yên tĩnh|도서관은 조용해요.
+멀다|meolda|a|거리가 많이 떨어져 있다|far|遠い|远|xa|우리 집은 학교에서 멀어요.
+가깝다|gakkapda|a|거리가 짧다|near|近い|近|gần|지하철역이 가깝습니다.
+천천히|cheoncheonhi|d|느린 속도로|slowly|ゆっくり|慢慢地|chậm rãi|천천히 말해 주세요.
+너무|neomu|d|정도가 지나치게|too|あまりに|太|quá|오늘은 너무 더워요.
+가끔|gakkeum|d|이따금|sometimes|時々|偶尔|thỉnh thoảng|가끔 친구와 영화를 봐요.

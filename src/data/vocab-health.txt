@@ -1,0 +1,80 @@
+어깨|eokkae|n|목과 팔 사이의 윗부분|shoulder|肩|肩膀|vai|어깨가 자주 뭉쳐요.
+허리|heori|n|몸 가운데 잘록한 부분|waist, lower back|腰|腰|thắt lưng|오래 앉아 있으면 허리가 아파요.
+무릎|mureup|n|다리 중간에 접히는 관절|knee|膝|膝盖|đầu gối|계단을 오르면 무릎이 아파요.
+피부|pibu|n|몸을 덮고 있는 겉껍질|skin|肌, 皮膚|皮肤|da|겨울에는 피부가 건조해요.
+근육|geunyuk|n|몸을 움직이게 하는 살|muscle|筋肉|肌肉|cơ bắp|운동하면 근육이 생겨요.
+뼈|ppyeo|n|몸을 받치는 단단한 것|bone|骨|骨头|xương|우유는 뼈에 좋아요.
+굽히다|gupida|v|몸을 앞으로 구부리다|to bend|曲げる|弯曲|cúi, uốn|허리를 굽혀서 신발을 신어요.
+펴다|pyeoda|v|굽은 것을 곧게 하다|to straighten|伸ばす|伸直|duỗi thẳng|허리를 펴고 앉으세요.
+튼튼하다|teunteunhada|a|단단하고 힘이 세다|sturdy, strong|丈夫だ|结实|khỏe mạnh, chắc chắn|뼈가 튼튼하면 잘 안 다쳐요.
+뻐근하다|ppeogeunhada|a|몸이 굳은 듯 아프다|stiff and sore|凝っている|酸痛|mỏi, cứng|오래 앉아 있어서 어깨가 뻐근해요.
+어지럽다|eojireopda|a|머리가 빙빙 도는 느낌이다|dizzy|めまいがする|头晕|chóng mặt|일어나자마자 어지러워요.
+쓰리다|sseurida|a|속이 아리고 아프다|to burn, to sting|ひりひり痛む|灼痛|xót, rát|빈속에 커피를 마시면 속이 쓰려요.
+메스껍다|meseukkeopda|a|토할 것 같은 느낌이다|nauseous|吐き気がする|恶心|buồn nôn|차를 오래 타면 속이 메스꺼워요.
+저리다|jeorida|a|몸이 찌릿찌릿하다|numb, tingling|しびれる|发麻|tê|오래 앉아 있어서 다리가 저려요.
+붓다|buda|v|몸의 한 곳이 부풀다|to swell|むくむ|肿|sưng, phù|많이 걸어서 발이 부었어요.
+쑤시다|ssusida|v|뼈마디가 욱신거리다|to ache|ずきずき痛む|酸痛|đau nhức|비가 오면 온몸이 쑤셔요.
+몸살|momsal|n|피로로 몸이 아픈 증상|body aches|全身の痛み|浑身酸痛|đau mình mẩy|어제부터 몸살 기운이 있어요.
+콧물|konmul|n|코에서 흐르는 물|runny nose|鼻水|鼻涕|nước mũi|콧물이 자꾸 나와요.
+통증|tongjeung|n|아픈 느낌|pain|痛み|疼痛|cơn đau|통증이 조금 줄었어요.
+갑자기|gapjagi|d|뜻밖에 곧|suddenly|突然|突然|đột nhiên|갑자기 배가 아파요.
+접수하다|jeopsuhada|v|진료를 신청하다|to register|受付する|挂号|tiếp nhận, đăng ký|먼저 접수해 주세요.
+진료|jillyo|n|의사가 환자를 살피는 일|medical care|診療|诊疗|khám chữa bệnh|진료는 아홉 시에 시작해요.
+처방전|cheobangjeon|n|약 이름을 적은 종이|prescription|処方箋|处方单|đơn thuốc|처방전을 약국에 내요.
+예약하다|yeyakada|v|미리 시간을 정해 두다|to book|予約する|预约|đặt lịch|병원을 목요일로 예약했어요.
+진찰하다|jinchalhada|v|의사가 몸 상태를 살피다|to examine|診察する|诊察|khám bệnh|의사가 환자를 천천히 진찰해요.
+복용하다|bogyonghada|v|약을 먹다|to take medicine|服用する|服用|uống thuốc|약은 설명서대로 복용하세요.
+대기실|daegisil|n|차례를 기다리는 방|waiting room|待合室|候诊室|phòng chờ|대기실에서 이름을 기다려요.
+증상|jeungsang|n|아프거나 불편한 상태|symptom|症状|症状|triệu chứng|증상을 의사에게 말해요.
+친절하다|chinjeolhada|a|상냥하고 잘 도와주다|kind|親切だ|亲切|tử tế, thân thiện|간호사가 아주 친절해요.
+미리|miri|d|일이 있기 전에|in advance|前もって|提前|trước|미리 와서 기다렸어요.
+체력|cheryeok|n|몸이 가진 힘|physical strength|体力|体力|thể lực|요즘 체력이 많이 좋아졌어요.
+준비운동|junbiundong|n|운동 전의 가벼운 동작|warm-up|準備運動|准备运动|khởi động|달리기 전에 준비운동을 해요.
+스트레칭|seuteureching|n|몸을 늘려 푸는 동작|stretching|ストレッチ|拉伸|giãn cơ|자기 전에 스트레칭을 해요.
+땀|ttam|n|몸에서 나오는 짠 물|sweat|汗|汗|mồ hôi|운동하고 땀을 많이 흘렸어요.
+달리다|dallida|v|빠르게 뛰어가다|to run|走る|跑|chạy|공원에서 매일 아침 달려요.
+산책하다|sanchaekada|v|천천히 걸으며 쉬다|to take a walk|散歩する|散步|đi dạo|저녁마다 공원에서 산책해요.
+단련하다|dallyeonhada|v|몸을 튼튼하게 만들다|to train|鍛える|锻炼|rèn luyện|매일 운동으로 몸을 단련해요.
+가볍다|gabyeopda|a|무겁지 않다|light|軽い|轻|nhẹ|가벼운 운동부터 시작해요.
+힘들다|himdeulda|a|하기 어렵고 지치다|hard, tiring|きつい|吃力|vất vả, mệt|처음에는 달리기가 힘들어요.
+꾸준히|kkujunhi|d|쉬지 않고 계속해서|steadily|こつこつ|坚持地|đều đặn|꾸준히 운동하면 건강해져요.
+영양|yeongyang|n|몸에 필요한 성분|nutrition|栄養|营养|dinh dưỡng|영양이 풍부한 음식을 먹어요.
+식습관|sikseupgwan|n|음식을 먹는 버릇|eating habits|食習慣|饮食习惯|thói quen ăn uống|식습관을 조금씩 바꾸고 있어요.
+채소|chaeso|n|잎이나 뿌리를 먹는 식물|vegetable|野菜|蔬菜|rau củ|채소를 매일 먹으려고 해요.
+열량|yeollyang|n|음식이 가진 에너지|calories|カロリー|热量|calo|열량이 낮은 음식을 골라요.
+짜다|jjada|a|소금 맛이 강하다|salty|塩辛い|咸|mặn|국이 너무 짜요.
+싱겁다|singgeopda|a|맛이 약하다|bland|薄味だ|淡|nhạt|저는 싱거운 음식이 좋아요.
+거르다|georeuda|v|차례를 빼고 건너뛰다|to skip|抜く|漏掉|bỏ (bữa)|아침을 거르면 힘이 없어요.
+과식하다|gwasikada|v|너무 많이 먹다|to overeat|食べ過ぎる|暴食|ăn quá nhiều|저녁에 과식하면 힘들어요.
+섭취하다|seopchwihada|v|영양을 몸에 받아들이다|to consume|摂取する|摄取|nạp, hấp thụ|단백질을 충분히 섭취해요.
+골고루|golgoru|d|한쪽으로 치우치지 않게|evenly|まんべんなく|均匀地|đều, đủ loại|음식을 골고루 먹어요.
+스트레스|seuteureseu|n|마음이 괴롭고 긴장된 상태|stress|ストレス|压力|căng thẳng, áp lực|스트레스를 받으면 잠이 안 와요.
+숙면|sungmyeon|n|깊이 잘 자는 잠|sound sleep|熟睡|熟睡|giấc ngủ sâu|숙면을 위해 일찍 누워요.
+기분|gibun|n|마음에 느끼는 상태|mood|気分|心情|tâm trạng|산책하면 기분이 좋아져요.
+졸리다|jollida|a|잠이 오는 느낌이다|sleepy|眠い|困|buồn ngủ|점심을 먹으면 졸려요.
+우울하다|uulhada|a|마음이 가라앉고 답답하다|gloomy|憂うつだ|忧郁|u sầu|비 오는 날에는 기분이 우울해요.
+불안하다|buranhada|a|마음이 편하지 않다|anxious|不安だ|不安|lo lắng|시험 전날에는 마음이 불안해요.
+뒤척이다|dwicheogida|v|누워서 몸을 자꾸 돌리다|to toss and turn|寝返りを打つ|辗转反侧|trằn trọc|밤새 뒤척여서 피곤해요.
+긴장하다|ginjanghada|v|몸과 마음이 굳어지다|to be nervous|緊張する|紧张|hồi hộp|면접 전에 많이 긴장했어요.
+풀다|pulda|v|쌓인 것을 없애다|to relieve|解消する|缓解|giải tỏa|운동으로 스트레스를 풀어요.
+푹|puk|d|깊이 충분히|soundly|ぐっすり|好好地|ngon giấc|주말에는 푹 쉬고 싶어요.
+응급실|eunggeupsil|n|급한 환자를 보는 곳|emergency room|救急外来|急诊室|phòng cấp cứu|응급실에 빨리 갔어요.
+사고|sago|n|뜻밖에 생긴 나쁜 일|accident|事故|事故|tai nạn|길에서 작은 사고가 났어요.
+부상|busang|n|몸에 입은 상처|injury|けが|伤势|chấn thương|선수가 부상으로 쉬고 있어요.
+구급차|gugeupcha|n|환자를 싣는 차|ambulance|救急車|救护车|xe cấp cứu|구급차가 빠르게 지나갔어요.
+다치다|dachida|v|몸에 상처가 생기다|to get hurt|けがをする|受伤|bị thương|넘어져서 다리를 다쳤어요.
+넘어지다|neomeojida|v|서 있다가 쓰러지다|to fall down|転ぶ|摔倒|ngã|눈길에서 넘어졌어요.
+조심하다|josimhada|v|다치지 않게 주의하다|to be careful|気をつける|小心|cẩn thận|계단에서는 조심하세요.
+위험하다|wiheomhada|a|다칠 가능성이 있다|dangerous|危険だ|危险|nguy hiểm|젖은 바닥은 위험해요.
+안전하다|anjeonhada|a|위험이 없다|safe|安全だ|安全|an toàn|안전하게 길을 건너요.
+재빨리|jaeppalli|d|아주 빠르게|quickly|素早く|迅速地|nhanh chóng|재빨리 도움을 요청했어요.
+건강검진|geongangeomjin|n|몸 상태를 정기적으로 살핌|health checkup|健康診断|健康检查|khám sức khỏe|일 년에 한 번 건강검진을 받아요.
+면역력|myeonyeongnyeok|n|병을 이기는 몸의 힘|immunity|免疫力|免疫力|khả năng miễn dịch|잠을 잘 자면 면역력이 높아져요.
+습관|seupgwan|n|오래 반복해 몸에 밴 행동|habit|習慣|习惯|thói quen|좋은 습관이 건강을 지켜요.
+위생|wisaeng|n|깨끗하게 건강을 지키는 일|hygiene|衛生|卫生|vệ sinh|음식을 만들 때는 위생이 중요해요.
+지키다|jikida|v|잃지 않게 잘 보살피다|to protect|守る|保护|giữ gìn|규칙적인 생활로 건강을 지켜요.
+씻다|ssitda|v|물로 더러움을 없애다|to wash|洗う|洗|rửa|밥 먹기 전에 손을 씻어요.
+피하다|pihada|v|가까이 가지 않다|to avoid|避ける|避开|tránh|사람이 많은 곳은 피해요.
+규칙적이다|gyuchikjeogida|a|일정하게 반복되다|regular|規則的だ|有规律|đều đặn|생활이 규칙적이에요.
+깨끗하다|kkaekkeutada|a|더럽지 않고 맑다|clean|きれいだ|干净|sạch sẽ|방을 깨끗하게 치워요.
+철저히|cheoljeohi|d|빈틈없이 꼼꼼하게|thoroughly|徹底的に|彻底地|triệt để|위생 관리를 철저히 해요.

@@ -1,0 +1,20 @@
+여행|yeohaeng|n|다른 곳을 다니며 즐기는 일|trip, travel|旅行|旅行|du lịch|제주도로 여행을 가요.
+공항|gonghang|n|비행기가 뜨고 내리는 곳|airport|空港|机场|sân bay|공항까지 한 시간 걸려요.
+비행기|bihaenggi|n|하늘을 나는 탈것|airplane|飛行機|飞机|máy bay|비행기가 열 시에 떠요.
+표|pyo|n|탈 수 있다는 증서|ticket|切符|票|vé|기차표를 샀어요.
+예약하다|yeyakada|v|미리 약속해 두다|to reserve|予約する|预订|đặt trước|호텔을 예약했어요.
+호텔|hotel|n|돈을 내고 자는 곳|hotel|ホテル|酒店|khách sạn|호텔이 바다 근처에 있어요.
+지도|jido|n|땅의 모습을 그린 그림|map|地図|地图|bản đồ|지도를 보고 찾아가요.
+길|gil|n|사람이 다니는 곳|road, way|道|路|đường|길을 잃었어요.
+기차|gicha|n|철길 위를 달리는 탈것|train|汽車|火车|tàu hỏa|기차로 부산에 가요.
+지하철|jihacheol|n|땅속을 다니는 전철|subway|地下鉄|地铁|tàu điện ngầm|지하철이 빨라요.
+버스|beoseu|n|많은 사람이 타는 차|bus|バス|公交车|xe buýt|버스를 타고 학교에 가요.
+택시|taeksi|n|돈을 내고 타는 차|taxi|タクシー|出租车|taxi|택시를 불렀어요.
+여권|yeogwon|n|외국에 갈 때 쓰는 증명서|passport|パスポート|护照|hộ chiếu|여권을 가져왔어요.
+짐|jim|n|옮기는 물건|luggage|荷物|行李|hành lý|짐이 너무 무거워요.
+관광|gwangwang|n|다른 곳의 풍경을 구경하는 일|sightseeing|観光|观光|tham quan|서울에서 관광을 했어요.
+사진|sajin|n|카메라로 찍은 모습|photo|写真|照片|ảnh|여기서 사진을 찍어요.
+출발하다|chulbalhada|v|길을 떠나다|to depart|出発する|出发|xuất phát|아침 일곱 시에 출발해요.
+도착하다|dochakada|v|목적지에 이르다|to arrive|到着する|到达|đến nơi|열두 시에 도착했어요.
+숙소|sukso|n|여행 중에 머무는 곳|lodging|宿|住处|chỗ ở|숙소가 깨끗해요.
+기념품|ginyeompum|n|여행을 기억하려고 사는 물건|souvenir|お土産|纪念品|quà lưu niệm|가족에게 줄 기념품을 샀어요.

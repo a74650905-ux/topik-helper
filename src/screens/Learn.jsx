@@ -1,0 +1,416 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useApp, Ring, Bar, IconArrow, IconCheck, IconSpeaker } from '../ui.jsx';
+import { COURSES, STEPS_PER_COURSE, stepWords } from '../data.js';
+import { LANG_NAMES } from '../langs.js';
+import { PASS_SCORE, buildStepQuiz, courseDoneCount, meaningOf, nextStep, stepKey, stepState } from '../logic.js';
+import { speakOnce } from '../speech.js';
+import { recordAnswer } from '../storage.js';
+import { newSeed } from '../util.js';
+
+/* ---------------- course list ---------------- */
+export function CourseList() {
+  const { t, db, go } = useApp();
+  return (
+    <main className="page narrow">
+      <p className="lead">{t('coursesLead')}</p>
+      <ul className="rows">
+        {COURSES.map((c) => {
+          const n = courseDoneCount(db, c.id);
+          return (
+            <li key={c.id}>
+              <button type="button" className="row tall" onClick={() => go('course', { course: c.id })}>
+                <Ring value={n} max={STEPS_PER_COURSE} size={44} stroke={6} label={t('courseCount', { n })} />
+                <span className="row-main">
+                  <span className="row-title">{t(`course_${c.id}`)}</span>
+                  <span className="row-sub">
+                    {t('courseCount', { n })} · {t(c.level === 1 ? 'levelI' : 'levelII')}
+                  </span>
+                </span>
+                <IconArrow size={18} />
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </main>
+  );
+}
+
+/* ---------------- course detail: 10-cell stamp grid ---------------- */
+function StepCell({ course, step }) {
+  const { t, db, go } = useApp();
+  const st = stepState(db, course, step);
+  let sub = null;
+  let aria = `${t('stepLabel', { n: step })}, ${t('cellNew')}`;
+  if (st.kind === 'done') {
+    sub = (
+      <>
+        <IconCheck size={14} />
+        <span>{t('cellDone')}</span>
+      </>
+    );
+    aria = `${t('stepLabel', { n: step })}, ${t('cellDone')}, ${t('quizScoreAria', { n: st.best })}`;
+  } else if (st.kind === 'ready') {
+    sub = <span>{t('cellReady')}</span>;
+    aria = `${t('stepLabel', { n: step })}, ${t('cellReadyAria')}`;
+  } else if (st.kind === 'learning') {
+    sub = <span>{`${st.seen}/10`}</span>;
+    aria = `${t('stepLabel', { n: step })}, ${t('cellLearningAria', { n: st.seen })}`;
+  }
+  return (
+    <button
+      type="button"
+      className={`cell is-${st.kind}`}
+      style={st.kind === 'done' ? { background: `var(--step-${step})` } : undefined}
+      aria-label={aria}
+      onClick={() => go(st.kind === 'ready' ? 'stepquiz' : 'learn', { course, step })}
+    >
+      <span className="cell-n">{step}</span>
+      <span className="cell-sub">{sub}</span>
+      {st.kind === 'learning' ? <span className="cell-bar" style={{ width: `${(st.seen / 10) * 100}%` }} /> : null}
+    </button>
+  );
+}
+
+export function CourseDetail({ course }) {
+  const { t, db, go } = useApp();
+  const n = courseDoneCount(db, course);
+  const next = nextStep(db);
+  const nextHere = next && next.course === course ? next.step : null;
+  let firstOpen = null;
+  for (let s = 1; s <= STEPS_PER_COURSE; s += 1) {
+    if (stepState(db, course, s).kind !== 'done') {
+      firstOpen = s;
+      break;
+    }
+  }
+  const target = nextHere || firstOpen;
+  return (
+    <main className="page narrow">
+      <p className="lead">
+        {t('courseSummary', { name: t(`course_${course}`), n })}
+        {target ? ` · ${t('nextStepIs', { n: target })}` : ''}
+      </p>
+      <div className="cells" role="list">
+        {Array.from({ length: STEPS_PER_COURSE }, (_, i) => (
+          <div role="listitem" key={i} className="cell-item">
+            <StepCell course={course} step={i + 1} />
+          </div>
+        ))}
+      </div>
+      <p className="sm muted note">{t('stepRule')}</p>
+      {target ? (
+        <div className="stack">
+          <button
+            type="button"
+            className="btn primary block"
+            onClick={() => go(stepState(db, course, target).kind === 'ready' ? 'stepquiz' : 'learn', { course, step: target })}
+          >
+            {t('continueStep', { n: target })}
+            <IconArrow size={18} />
+          </button>
+        </div>
+      ) : (
+        <p className="title">{t('courseAllDone')}</p>
+      )}
+    </main>
+  );
+}
+
+/* ---------------- vocabulary cards ---------------- */
+export function Learn({ course, step, onlyIds }) {
+  const { t, lang, db, commit, go, speech } = useApp();
+  const words = useMemo(() => {
+    const all = stepWords(course, step);
+    return onlyIds ? all.filter((w) => onlyIds.includes(w.id)) : all;
+  }, [course, step, onlyIds]);
+  const [idx, setIdx] = useState(0);
+  const [flipped, setFlipped] = useState(false);
+  const [marks, setMarks] = useState({}); // wordId -> true (known) / false (again)
+  const [finished, setFinished] = useState(false);
+  const w = words[idx];
+
+  const judge = (known) => {
+    if (!w) return;
+    const prev = db.vocab[w.id] || { seen: 0, known: false, last: 0 };
+    const vocab = { ...db.vocab, [w.id]: { seen: prev.seen + 1, known, last: Date.now() } };
+    const seenNow = stepWords(course, step).filter((x) => vocab[x.id] && vocab[x.id].seen > 0).length;
+    const key = stepKey(course, step);
+    const prevStep = db.steps[key] || { seen: 0, quizBest: 0, done: false, at: 0 };
+    const steps = { ...db.steps, [key]: { ...prevStep, seen: Math.min(10, seenNow), at: Date.now() } };
+    commit({ vocab, steps });
+    setMarks((m) => ({ ...m, [w.id]: known }));
+    setFlipped(false);
+    if (idx + 1 >= words.length) setFinished(true);
+    else setIdx(idx + 1);
+  };
+
+  if (words.length === 0) {
+    return (
+      <main className="page narrow">
+        <p className="muted">{t('noWords')}</p>
+      </main>
+    );
+  }
+
+  if (finished) {
+    const knownN = Object.values(marks).filter(Boolean).length;
+    const againIds = Object.keys(marks).filter((id) => !marks[id]);
+    const st = stepState(db, course, step);
+    return (
+      <main className="page narrow">
+        <p className="hero">{t('learnDone', { known: knownN, total: words.length })}</p>
+        <p className="muted">{againIds.length > 0 ? tp2(t, 'againCount', againIds.length) : t('learnAllKnown')}</p>
+        <div className="stack">
+          {st.kind !== 'new' && st.kind !== 'learning' ? (
+            <button type="button" className="btn primary block" onClick={() => go('stepquiz', { course, step })}>
+              {t('startStepQuiz')}
+              <IconArrow size={18} />
+            </button>
+          ) : null}
+          {againIds.length > 0 ? (
+            <button type="button" className="btn block" onClick={() => go('learn', { course, step, only: againIds })}>
+              {t('reviewAgain')}
+            </button>
+          ) : null}
+          <button type="button" className="btn block" onClick={() => go('course', { course })}>
+            {t('backToCourse')}
+          </button>
+        </div>
+      </main>
+    );
+  }
+
+  const flip = () => setFlipped((f) => !f);
+  const rate = db.settings.rate;
+  const others = ['ko', 'en', 'ja', 'zh', 'vi'].filter((c) => c !== lang);
+  return (
+    <>
+      <main className="page narrow with-bar">
+        <div className="session-top">
+          <span className="count">{`${idx + 1}/${words.length}`}</span>
+          <span className="chip">{t(`course_${course}`)}</span>
+        </div>
+        <Bar value={idx} max={words.length} label={t('progress')} />
+        <div
+          className={`flip${flipped ? ' is-flipped' : ''}`}
+          role="button"
+          tabIndex={0}
+          aria-pressed={flipped}
+          aria-label={`${w.ko} - ${t('flipHint')}`}
+          onClick={flip}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              flip();
+            }
+          }}
+        >
+          <div className="flip-inner">
+            <div className="flip-face front" aria-hidden={flipped}>
+              <span className="word">{w.ko}</span>
+              <span className="sm muted">
+                {t(`pos_${w.pos}`)} · {w.rom}
+              </span>
+              <span className="cap muted hint">{t('flipHint')}</span>
+            </div>
+            <div className="flip-face back" aria-hidden={!flipped}>
+              <span className="word small">{w.ko}</span>
+              <span className="sm muted">
+                {t(`pos_${w.pos}`)} · {t('roman')}: {w.rom}
+              </span>
+              <dl className="means">
+                <div className="mean main">
+                  <dt>{LANG_NAMES[lang]}</dt>
+                  <dd>{w.mean[lang]}</dd>
+                </div>
+                {others.map((c) => (
+                  <div className="mean" key={c}>
+                    <dt>{LANG_NAMES[c]}</dt>
+                    <dd>{w.mean[c]}</dd>
+                  </div>
+                ))}
+              </dl>
+              <div className="example">
+                <span className="cap muted">{t('example')}</span>
+                <span className="lg">{w.ex}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="tools">
+          <button type="button" className="btn" disabled={!speech.supported} onClick={() => speakOnce(w.ko, rate)}>
+            <IconSpeaker />
+            {t('speak')}
+          </button>
+          {!speech.supported ? <p className="sm muted">{t('speakOff')}</p> : null}
+          {speech.supported && speech.hasKo === false ? <p className="sm muted">{t('speakNoVoice')}</p> : null}
+        </div>
+      </main>
+      <div className="bottom-bar">
+        <div className="bar-row">
+          <button type="button" className="btn" onClick={() => judge(false)}>
+            {t('again')}
+          </button>
+          <button type="button" className="btn primary" onClick={() => judge(true)}>
+            {t('gotIt')}
+          </button>
+        </div>
+      </div>
+    </>
+  );
+}
+
+function tp2(t, key, n) {
+  return t(key, { n });
+}
+
+/* ---------------- Step check quiz (choose the meaning) ---------------- */
+export function StepQuiz({ course, step }) {
+  const { t, lang, db, commit, go, speech } = useApp();
+  const [seed] = useState(() => newSeed());
+  const quiz = useMemo(() => buildStepQuiz(course, step, lang, seed), [course, step, lang, seed]);
+  const [idx, setIdx] = useState(0);
+  const [picked, setPicked] = useState(null);
+  const [submitted, setSubmitted] = useState(false);
+  const [score, setScore] = useState(0);
+  const [finished, setFinished] = useState(false);
+  const wasDone = useRef(stepState(db, course, step).kind === 'done');
+  const words = stepWords(course, step);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0 });
+  }, [idx, finished]);
+
+  if (words.length === 0 || quiz.length === 0) {
+    return (
+      <main className="page narrow">
+        <p className="muted">{t('noWords')}</p>
+      </main>
+    );
+  }
+
+  const q = quiz[idx];
+  const word = words.find((x) => x.id === q.wordId);
+  const ok = submitted && picked === q.ans;
+
+  const submit = () => {
+    if (picked === null || submitted) return;
+    const good = picked === q.ans;
+    setSubmitted(true);
+    if (good) setScore((s) => s + 1);
+    commit({ stats: recordAnswer(db.stats, good) });
+  };
+  const next = () => {
+    if (idx + 1 < quiz.length) {
+      setIdx(idx + 1);
+      setPicked(null);
+      setSubmitted(false);
+    } else {
+      const key = stepKey(course, step);
+      const prev = db.steps[key] || { seen: 0, quizBest: 0, done: false, at: 0 };
+      const best = Math.max(prev.quizBest, score);
+      const done = prev.done || best >= PASS_SCORE;
+      commit({ steps: { ...db.steps, [key]: { seen: Math.max(prev.seen, 10), quizBest: best, done, at: Date.now() } } });
+      setFinished(true);
+    }
+  };
+
+  if (finished) {
+    const passed = score >= PASS_SCORE;
+    return (
+      <main className="page narrow">
+        <div className={`stamp-card${passed ? ' is-pass' : ''}`} style={passed ? { background: `var(--step-${step})` } : undefined}>
+          <span className="stamp-check" aria-hidden="true">
+            {passed ? <IconCheck size={32} /> : null}
+          </span>
+          <p className="hero">{`${score}/${quiz.length}`}</p>
+          <p className="title">
+            {passed ? t('stepCompleted', { n: step }) : t('stepNotYet', { need: PASS_SCORE })}
+          </p>
+        </div>
+        <div className="stack">
+          {passed ? (
+            <button type="button" className="btn primary block" onClick={() => go('course', { course })}>
+              {t('backToCourse')}
+            </button>
+          ) : (
+            <>
+              <button type="button" className="btn primary block" onClick={() => go('learn', { course, step })}>
+                {t('reviewWords')}
+              </button>
+              <button type="button" className="btn block" onClick={() => go('course', { course })}>
+                {t('backToCourse')}
+              </button>
+            </>
+          )}
+        </div>
+        {wasDone.current && !passed ? <p className="sm muted note">{t('keepsDone')}</p> : null}
+      </main>
+    );
+  }
+
+  return (
+    <>
+      <main className="page narrow with-bar">
+        <div className="session-top">
+          <span className="count">{`${idx + 1}/${quiz.length}`}</span>
+          <span className="chip">{t('stepQuizTag')}</span>
+        </div>
+        <Bar value={idx + (submitted ? 1 : 0)} max={quiz.length} label={t('progress')} />
+        <p className="sm muted ask">{t('pickMeaning')}</p>
+        <p className="word quiz-word">{word.ko}</p>
+        <div className="tools">
+          <button type="button" className="btn" disabled={!speech.supported} onClick={() => speakOnce(word.ko, db.settings.rate)}>
+            <IconSpeaker />
+            {t('speak')}
+          </button>
+        </div>
+        <ul className="opts" role="radiogroup" aria-label={t('pickMeaning')}>
+          {q.opts.map((o, i) => {
+            const chosen = picked === i;
+            let cls = 'opt';
+            if (!submitted && chosen) cls += ' selected';
+            if (submitted && i === q.ans) cls += ' is-answer';
+            if (submitted && chosen && i !== q.ans) cls += ' is-mine';
+            return (
+              <li key={i} role="presentation">
+                <button type="button" role="radio" aria-checked={chosen} className={cls} disabled={submitted} onClick={() => setPicked(i)}>
+                  <span className="mark">{['①', '②', '③', '④'][i]}</span>
+                  <span className="opt-text">{o}</span>
+                  {submitted && i === q.ans ? (
+                    <span className="opt-tag good">
+                      <IconCheck size={16} />
+                      {t('tagCorrect')}
+                    </span>
+                  ) : null}
+                  {submitted && chosen && i !== q.ans ? <span className="opt-tag bad">{t('tagMine')}</span> : null}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+        {submitted ? (
+          <section className="feedback" aria-live="polite">
+            <p className={`verdict ${ok ? 'good' : 'bad'}`}>{ok ? t('correct') : t('wrongWithAnswer', { n: ['①', '②', '③', '④'][q.ans] })}</p>
+            <p className="lg">{`${word.ko} = ${meaningOf(word, lang)}`}</p>
+          </section>
+        ) : null}
+      </main>
+      <div className="bottom-bar">
+        {!submitted && picked === null ? <p className="cap muted bar-hint">{t('pickOne')}</p> : null}
+        <div className="bar-row">
+          {submitted ? (
+            <button type="button" className="btn primary" onClick={next}>
+              {idx + 1 >= quiz.length ? t('seeResult') : t('next')}
+            </button>
+          ) : (
+            <button type="button" className="btn primary" disabled={picked === null} onClick={submit}>
+              {t('submit')}
+            </button>
+          )}
+        </div>
+      </div>
+    </>
+  );
+}

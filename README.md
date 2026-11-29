@@ -1,15 +1,21 @@
-# 토픽 연습장 (TOPIK Practice)
+# 토픽 연습장 (TOPIK Practice) v2
 
-한국어능력시험(TOPIK) 대비 **비공식** 모의 퀴즈 + 주제별 어휘 카드 웹앱입니다.
+한국어능력시험(TOPIK) 대비 **비공식** 연습 웹앱입니다. 매일 10단어씩 Step 칸을 채우고, 읽기·듣기 모의 문항으로 시험 유형을 연습합니다.
 
 - 라이브: https://a74650905-ux.github.io/topik-helper/
-- 5개 언어 UI: 한국어 / English / 日本語 / 中文 / Tiếng Việt
-- 모의 퀴즈 60문항(초급·중급·고급 각 20문항, 어휘·문법·읽기 빈칸·상황 대화), 즉시 해설
-- 어휘 카드 100단어(일상·학교·직장·여행·건강 각 20단어), 로마자·품사·5개 언어 뜻·예문, 브라우저 내장 음성(Web Speech API)
-- 오답노트 자동 저장, 일일 진행률(목표 10문항)과 연속 학습일 — 모두 브라우저 localStorage에만 저장
-- 회원가입·로그인·결제·광고·외부 네트워크 요청 없음
+- 5개 언어 UI·해설·어휘 뜻: 한국어 / English / 日本語 / 中文 / Tiếng Việt
+- 회원가입·로그인·결제·광고·외부 링크·외부 네트워크 요청 없음. 기록은 브라우저 localStorage에만 저장됩니다.
 
-문제와 해설, 어휘 데이터는 모두 자체 제작했고 공식 기출문제는 사용하지 않았습니다.
+## v2 구성
+
+| 영역 | 내용 |
+|---|---|
+| 어휘 도장깨기 | 6코스(일상·사람과 관계·학교와 공부·직장과 업무·여행과 교통·건강과 생활) × Step 1~10 × 10단어 = **600단어**. 카드 10장(뒤집기·발음)을 보고 Step 확인 퀴즈에서 8/10 이상이면 칸이 색 + 체크 + "완료"로 채워지고 저장됩니다. |
+| 시험 모드 | TOPIK I 읽기 / TOPIK I 듣기 / TOPIK II 읽기 / TOPIK II 듣기. 각 모드에 실제 시험 구성(문항 수·시간)을 병기한 **축소판**입니다. 유형별 연습도 가능합니다. |
+| 문항 은행 | 읽기 71문항(TOPIK I 30 · TOPIK II 71, 12유형) + 듣기 30문항(6유형) = **101문항**, 모두 자체 제작. 보기·문항 순서는 시드로 섞고, 이전에 틀린 문항을 우선 출제합니다. |
+| 듣기 | 브라우저 내장 Web Speech API(ko-KR)로 대본을 낭독합니다. 자동재생 없음, 문항당 2회, 대본은 채점 전까지 숨김. 한국어 음성이 없으면 듣기 모드를 비활성화하고 안내합니다. |
+| 오답노트 | 급수·유형 필터, 정렬, 다시 풀기, 삭제, 전체 비우기(2단계 확인). |
+| 설정 | 언어, 하루 목표(5/10/20), 음성 속도(0.9/1.0), 대본 표시, 데이터 초기화(2단계 확인). |
 
 ## 개발
 
@@ -19,5 +25,9 @@ npm run dev      # 로컬 개발
 npm run build    # dist/ 생성
 ```
 
-- Vite + React. GitHub Pages(`/topik-helper/`)에 배포하므로 `vite.config.js`의 `base: '/topik-helper/'`를 유지해야 합니다.
-- `main` 브랜치에 push 하면 `.github/workflows/deploy.yml`이 빌드해 GitHub Pages로 배포합니다. (Settings → Pages → Source: GitHub Actions)
+- Vite + React. `vite.config.js`의 `base: '/topik-helper/'`를 유지해야 GitHub Pages에서 CSS·JS가 로드됩니다.
+- `main`에 push 하면 `.github/workflows/deploy.yml`이 빌드해 GitHub Pages로 배포합니다. (Settings → Pages → Source: GitHub Actions)
+- 디자인 토큰과 규칙은 [`DESIGN.md`](./DESIGN.md), 데이터는 `src/data/`(어휘 `vocab-*.txt`, 문항 `q-*.json`).
+- 저장 키는 `topik.v2.*`. v1(`topik.v1.*`) 기록은 최초 1회 복사하며 v1 키는 지우지 않습니다.
+
+문제·해설·어휘 데이터는 공식 기출문제와 공식 어휘 목록을 사용하지 않고 직접 작성했습니다. TOPIK은 주관 기관의 시험이며 이 앱과 무관한 비공식 연습 도구입니다.

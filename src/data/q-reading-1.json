@@ -1,0 +1,302 @@
+[
+  {
+    "type": "synonym", "levels": [1, 2], "setId": "",
+    "body": "어제 친구와 크게 [[다퉜어요]].", "prompt": "",
+    "opts": ["싸웠어요", "만났어요", "웃었어요", "놀았어요"], "ans": 0,
+    "ex": {
+      "ko": "'다투다'는 서로 말이나 행동으로 싸운다는 뜻이라서 '싸웠어요'와 의미가 비슷합니다. '만났어요', '웃었어요', '놀았어요'는 사이가 나빠진 상황을 나타내지 않습니다.",
+      "en": "'다퉜어요' means 'quarreled', so it is close in meaning to '싸웠어요' (fought). The other words (met, laughed, played) do not describe a conflict.",
+      "ja": "「다퉜어요」は言い争ったという意味で、「싸웠어요」(けんかした)とほぼ同じ意味です。「만났어요」「웃었어요」「놀았어요」は争いを表しません。",
+      "zh": "“다퉜어요”的意思是争吵,与“싸웠어요”(吵架了)意思相近。“만났어요”“웃었어요”“놀았어요”都不表示发生了冲突。",
+      "vi": "'다퉜어요' nghĩa là đã cãi nhau, gần nghĩa với '싸웠어요' (đã cãi nhau). Các từ '만났어요', '웃었어요', '놀았어요' không diễn tả sự xung đột."
+    }
+  },
+  {
+    "type": "synonym", "levels": [1, 2], "setId": "",
+    "body": "이 가방은 값이 [[저렴해서]] 샀어요.", "prompt": "",
+    "opts": ["비싸서", "싸서", "커서", "가벼워서"], "ans": 1,
+    "ex": {
+      "ko": "'저렴하다'는 값이 낮다는 뜻이라서 '싸다'와 의미가 비슷합니다. '비싸서'는 반대 뜻이고 '커서', '가벼워서'는 값과 관계가 없습니다.",
+      "en": "'저렴하다' means the price is low, so it is close in meaning to '싸다' (cheap). '비싸서' is the opposite, and '커서' (big) and '가벼워서' (light) have nothing to do with price.",
+      "ja": "「저렴하다」は値段が低いという意味で、「싸다」(安い)とほぼ同じ意味です。「비싸서」は反対の意味で、「커서」「가벼워서」は値段と関係がありません。",
+      "zh": "“저렴하다”表示价格低,与“싸다”(便宜)意思相近。“비싸서”意思相反,“커서”“가벼워서”与价格无关。",
+      "vi": "'저렴하다' nghĩa là giá thấp, gần nghĩa với '싸다' (rẻ). '비싸서' có nghĩa trái ngược, còn '커서' (to) và '가벼워서' (nhẹ) không liên quan đến giá."
+    }
+  },
+  {
+    "type": "synonym", "levels": [1, 2], "setId": "",
+    "body": "그 식당은 음식이 [[매우]] 맛있어요.", "prompt": "",
+    "opts": ["가끔", "조금", "아주", "아마"], "ans": 2,
+    "ex": {
+      "ko": "'매우'는 정도가 높다는 뜻이라서 '아주'와 의미가 비슷합니다. '가끔'은 횟수, '조금'은 적은 정도, '아마'는 추측을 나타내서 맞지 않습니다.",
+      "en": "'매우' means 'very' (a high degree), so it is close in meaning to '아주'. '가끔' (sometimes) is about frequency, '조금' (a little) is a low degree, and '아마' (maybe) is a guess, so they do not fit.",
+      "ja": "「매우」は程度が高いという意味で、「아주」(とても)とほぼ同じ意味です。「가끔」は回数、「조금」は少ない程度、「아마」は推測を表すので合いません。",
+      "zh": "“매우”表示程度很高,与“아주”(非常)意思相近。“가끔”表示次数,“조금”表示程度低,“아마”表示推测,所以都不合适。",
+      "vi": "'매우' nghĩa là mức độ cao, gần nghĩa với '아주' (rất). '가끔' nói về tần suất, '조금' là mức độ ít, '아마' là phỏng đoán nên không phù hợp."
+    }
+  },
+  {
+    "type": "synonym", "levels": [1, 2], "setId": "",
+    "body": "그는 거짓말을 하지 않아서 사람들에게 [[신뢰를 받는다]].", "prompt": "",
+    "opts": ["미움을 산다", "부탁을 받는다", "칭찬을 한다", "믿음을 얻는다"], "ans": 3,
+    "ex": {
+      "ko": "'신뢰를 받다'는 사람들이 믿어 준다는 뜻이라서 '믿음을 얻는다'와 의미가 비슷합니다. '미움을 산다'는 반대 뜻이고 '부탁을 받는다', '칭찬을 한다'는 믿음과 직접 관계가 없습니다.",
+      "en": "'신뢰를 받는다' means that people trust him, so it is close in meaning to '믿음을 얻는다' (gains trust). '미움을 산다' is the opposite, and '부탁을 받는다' and '칭찬을 한다' are not directly about trust.",
+      "ja": "「신뢰를 받는다」は人々に信じてもらえるという意味で、「믿음을 얻는다」(信頼を得る)とほぼ同じ意味です。「미움을 산다」は反対の意味で、「부탁을 받는다」「칭찬을 한다」は信頼と直接関係がありません。",
+      "zh": "“신뢰를 받는다”表示被人们信任,与“믿음을 얻는다”(获得信任)意思相近。“미움을 산다”意思相反,“부탁을 받는다”“칭찬을 한다”与信任没有直接关系。",
+      "vi": "'신뢰를 받는다' nghĩa là được mọi người tin tưởng, gần nghĩa với '믿음을 얻는다' (có được niềm tin). '미움을 산다' có nghĩa trái ngược, còn '부탁을 받는다' và '칭찬을 한다' không liên quan trực tiếp đến sự tin tưởng."
+    }
+  },
+  {
+    "type": "synonym", "levels": [1, 2], "setId": "",
+    "body": "이 일은 [[반드시]] 오늘 끝내야 해요.", "prompt": "",
+    "opts": ["꼭", "아마", "가끔", "별로"], "ans": 0,
+    "ex": {
+      "ko": "'반드시'는 틀림없이 꼭 해야 한다는 뜻이라서 '꼭'과 의미가 비슷합니다. '아마'는 추측, '가끔'은 횟수, '별로'는 부정의 뜻이라서 문장에 맞지 않습니다.",
+      "en": "'반드시' means 'without fail', so it is close in meaning to '꼭' (surely). '아마' (maybe) is a guess, '가끔' (sometimes) is about frequency, and '별로' (not very) is negative, so none of them fit.",
+      "ja": "「반드시」は必ずするという意味で、「꼭」(必ず)とほぼ同じ意味です。「아마」は推測、「가끔」は回数、「별로」は否定的な意味なので文に合いません。",
+      "zh": "“반드시”表示一定要做,与“꼭”(一定)意思相近。“아마”表示推测,“가끔”表示次数,“별로”带有否定意味,所以都不符合句意。",
+      "vi": "'반드시' nghĩa là nhất định phải làm, gần nghĩa với '꼭' (nhất định). '아마' là phỏng đoán, '가끔' là tần suất, '별로' mang nghĩa phủ định nên không hợp với câu."
+    }
+  },
+  {
+    "type": "antonym", "levels": [2], "setId": "",
+    "body": "도로가 [[복잡해서]] 길을 찾기 어려웠다.", "prompt": "",
+    "opts": ["위험해서", "단순해서", "시끄러워서", "어두워서"], "ans": 1,
+    "ex": {
+      "ko": "'복잡하다'는 여러 가지가 얽혀 있다는 뜻이라서 반대 의미인 '단순하다'가 정답입니다. '위험하다', '시끄럽다', '어둡다'는 복잡함의 반대가 아닙니다.",
+      "en": "'복잡하다' means many things are tangled together, so its opposite '단순하다' (simple) is correct. '위험하다' (dangerous), '시끄럽다' (noisy) and '어둡다' (dark) are not opposites of complicated.",
+      "ja": "「복잡하다」はいろいろなものが入り組んでいるという意味なので、反対の意味の「단순하다」(単純だ)が正解です。「위험하다」「시끄럽다」「어둡다」は複雑の反対ではありません。",
+      "zh": "“복잡하다”表示错综复杂,所以反义词“단순하다”(简单)是正确答案。“위험하다”“시끄럽다”“어둡다”都不是“复杂”的反义词。",
+      "vi": "'복잡하다' nghĩa là nhiều thứ rối rắm, nên từ trái nghĩa '단순하다' (đơn giản) là đáp án đúng. '위험하다' (nguy hiểm), '시끄럽다' (ồn ào) và '어둡다' (tối) không trái nghĩa với phức tạp."
+    }
+  },
+  {
+    "type": "antonym", "levels": [2], "setId": "",
+    "body": "그는 회의에서 새 계획에 [[찬성했다]].", "prompt": "",
+    "opts": ["반대했다", "동의했다", "발표했다", "질문했다"], "ans": 0,
+    "ex": {
+      "ko": "'찬성하다'는 의견에 같은 뜻을 보인다는 말이라서 반대 의미인 '반대하다'가 정답입니다. '동의하다'는 비슷한 뜻이고 '발표하다', '질문하다'는 찬반을 나타내는 말이 아닙니다.",
+      "en": "'찬성하다' means to agree with an opinion, so its opposite '반대하다' (to oppose) is correct. '동의하다' (to consent) is similar in meaning, and '발표하다' (to present) and '질문하다' (to ask) do not express for or against.",
+      "ja": "「찬성하다」は意見に賛成するという意味なので、反対の意味の「반대하다」(反対する)が正解です。「동의하다」は似た意味で、「발표하다」「질문하다」は賛否を表す言葉ではありません。",
+      "zh": "“찬성하다”表示赞成某种意见,所以反义词“반대하다”(反对)是正确答案。“동의하다”意思相近,“발표하다”“질문하다”并不表示赞成或反对。",
+      "vi": "'찬성하다' nghĩa là tán thành ý kiến, nên từ trái nghĩa '반대하다' (phản đối) là đáp án đúng. '동의하다' có nghĩa gần giống, còn '발표하다' (phát biểu) và '질문하다' (hỏi) không biểu thị tán thành hay phản đối."
+    }
+  },
+  {
+    "type": "antonym", "levels": [2], "setId": "",
+    "body": "지난달보다 이 가게의 손님이 [[증가했다]].", "prompt": "",
+    "opts": ["유지했다", "확대했다", "감소했다", "시작했다"], "ans": 2,
+    "ex": {
+      "ko": "'증가하다'는 수나 양이 늘어난다는 뜻이라서 반대 의미인 '감소하다'가 정답입니다. '유지하다'는 그대로 두는 것이고 '확대하다', '시작하다'는 줄어든다는 뜻이 아닙니다.",
+      "en": "'증가하다' means a number or amount goes up, so its opposite '감소하다' (to decrease) is correct. '유지하다' (to keep the same) stays unchanged, and '확대하다' (to expand) and '시작하다' (to start) do not mean decreasing.",
+      "ja": "「증가하다」は数や量が増えるという意味なので、反対の意味の「감소하다」(減少する)が正解です。「유지하다」はそのまま保つこと、「확대하다」「시작하다」は減るという意味ではありません。",
+      "zh": "“증가하다”表示数量增加,所以反义词“감소하다”(减少)是正确答案。“유지하다”是保持不变,“확대하다”“시작하다”都不表示减少。",
+      "vi": "'증가하다' nghĩa là số lượng tăng lên, nên từ trái nghĩa '감소하다' (giảm) là đáp án đúng. '유지하다' là giữ nguyên, còn '확대하다' (mở rộng) và '시작하다' (bắt đầu) không có nghĩa là giảm."
+    }
+  },
+  {
+    "type": "antonym", "levels": [2], "setId": "",
+    "body": "그는 성격이 [[적극적이어서]] 모임에서 발표를 자주 한다.", "prompt": "",
+    "opts": ["긍정적이어서", "외향적이어서", "낙천적이어서", "소극적이어서"], "ans": 3,
+    "ex": {
+      "ko": "'적극적'은 스스로 앞장서서 하는 태도라서 반대 의미인 '소극적'이 정답입니다. '긍정적', '외향적', '낙천적'은 성격을 나타내지만 적극적의 반대는 아닙니다.",
+      "en": "'적극적' means taking the initiative, so its opposite '소극적' (passive) is correct. '긍정적' (positive), '외향적' (outgoing) and '낙천적' (optimistic) also describe personality but are not opposites of active.",
+      "ja": "「적극적」は自分から進んで行う態度なので、反対の意味の「소극적」(消極的)が正解です。「긍정적」「외향적」「낙천적」も性格を表しますが、積極的の反対ではありません。",
+      "zh": "“적극적”表示主动向前的态度,所以反义词“소극적”(消极)是正确答案。“긍정적”“외향적”“낙천적”虽然也描述性格,但不是“积极”的反义词。",
+      "vi": "'적극적' nghĩa là chủ động đi đầu, nên từ trái nghĩa '소극적' (thụ động) là đáp án đúng. '긍정적' (tích cực), '외향적' (hướng ngoại) và '낙천적' (lạc quan) cũng nói về tính cách nhưng không trái nghĩa với chủ động."
+    }
+  },
+  {
+    "type": "antonym", "levels": [2], "setId": "",
+    "body": "그는 공기가 [[깨끗한]] 시골로 이사했다.", "prompt": "",
+    "opts": ["맑은", "조용한", "오염된", "시원한"], "ans": 2,
+    "ex": {
+      "ko": "'깨끗하다'는 더럽지 않다는 뜻이라서 반대 의미인 '오염되다'가 정답입니다. '맑은'은 비슷한 뜻이고 '조용한', '시원한'은 공기의 더러움과 관계가 없습니다.",
+      "en": "'깨끗하다' means not dirty, so its opposite '오염되다' (polluted) is correct. '맑은' (clear) is similar in meaning, and '조용한' (quiet) and '시원한' (cool) have nothing to do with dirty air.",
+      "ja": "「깨끗하다」は汚れていないという意味なので、反対の意味の「오염되다」(汚染される)が正解です。「맑은」は似た意味で、「조용한」「시원한」は空気の汚れと関係がありません。",
+      "zh": "“깨끗하다”表示不脏,所以反义词“오염되다”(被污染)是正确答案。“맑은”意思相近,“조용한”“시원한”与空气脏污无关。",
+      "vi": "'깨끗하다' nghĩa là không bẩn, nên từ trái nghĩa '오염되다' (bị ô nhiễm) là đáp án đúng. '맑은' (trong lành) có nghĩa gần giống, còn '조용한' (yên tĩnh) và '시원한' (mát mẻ) không liên quan đến độ bẩn của không khí."
+    }
+  },
+  {
+    "type": "topic", "levels": [2], "setId": "",
+    "body": "저는 매일 아침 일찍 일어나서 공원을 달립니다. 처음에는 힘들었지만 지금은 달리지 않으면 하루가 시작되지 않는 느낌입니다. 달리기를 하고 나면 몸도 가볍고 기분도 좋아집니다.", "prompt": "",
+    "opts": ["아침 달리기 습관", "공원의 여러 시설", "일찍 일어나는 방법", "건강 검진의 필요성"], "ans": 0,
+    "ex": {
+      "ko": "글 전체가 매일 아침 달리기를 하는 습관과 그 좋은 점을 이야기하므로 '아침 달리기 습관'이 화제입니다. 공원의 시설, 일찍 일어나는 방법, 건강 검진은 글에 나오지 않습니다.",
+      "en": "The whole text talks about the habit of running every morning and its benefits, so 'morning running habit' is the topic. Park facilities, ways to wake up early and health checkups are not mentioned.",
+      "ja": "文章全体が毎朝走る習慣とその良い点について話しているので、「朝のランニング習慣」が話題です。公園の施設、早起きの方法、健康診断は文章に出てきません。",
+      "zh": "全文讲的是每天早晨跑步的习惯及其好处,所以话题是“早晨跑步的习惯”。公园设施、早起的方法、健康检查在文中都没有出现。",
+      "vi": "Cả bài nói về thói quen chạy bộ mỗi sáng và lợi ích của nó nên chủ đề là 'thói quen chạy bộ buổi sáng'. Cơ sở vật chất của công viên, cách dậy sớm và khám sức khỏe không được nhắc đến."
+    }
+  },
+  {
+    "type": "topic", "levels": [2], "setId": "",
+    "body": "이 도서관은 월요일부터 토요일까지 문을 엽니다. 책은 한 사람이 다섯 권까지 두 주 동안 빌릴 수 있습니다. 기간 안에 돌려주지 않으면 며칠 동안 책을 빌릴 수 없습니다.", "prompt": "",
+    "opts": ["책을 사는 방법", "도서관 이용 규칙", "도서관의 역사", "책을 고르는 기준"], "ans": 1,
+    "ex": {
+      "ko": "글은 도서관이 문을 여는 날, 빌릴 수 있는 책의 수와 기간, 늦게 돌려줄 때의 규칙을 설명하므로 '도서관 이용 규칙'이 화제입니다. 책을 사는 방법, 도서관의 역사, 책을 고르는 기준은 나오지 않습니다.",
+      "en": "The text explains the opening days, the number of books and the loan period, and the rule for late returns, so 'library rules' is the topic. How to buy books, the library's history and how to choose books are not mentioned.",
+      "ja": "文章は図書館の開館日、借りられる本の数と期間、遅れて返したときの決まりを説明しているので、「図書館の利用ルール」が話題です。本の買い方、図書館の歴史、本の選び方は出てきません。",
+      "zh": "文章介绍了图书馆的开放日、可借的册数和期限以及逾期归还的规定,所以话题是“图书馆使用规则”。买书的方法、图书馆的历史、选书的标准都没有提到。",
+      "vi": "Bài viết giải thích ngày mở cửa, số sách và thời hạn mượn, cùng quy định khi trả muộn nên chủ đề là 'quy tắc sử dụng thư viện'. Cách mua sách, lịch sử thư viện và tiêu chí chọn sách không được nhắc đến."
+    }
+  },
+  {
+    "type": "topic", "levels": [2], "setId": "",
+    "body": "김치는 배추에 소금과 양념을 넣어 만든 음식입니다. 시간이 지나면 맛이 변하는데, 이것을 발효라고 합니다. 발효된 김치에는 몸에 좋은 균이 많습니다.", "prompt": "",
+    "opts": ["배추를 키우는 방법", "김치를 파는 장소", "김치의 발효와 장점", "김치 요리의 종류"], "ans": 2,
+    "ex": {
+      "ko": "글은 김치가 시간이 지나 발효되는 과정과 발효된 김치의 좋은 점을 설명하므로 '김치의 발효와 장점'이 화제입니다. 배추 재배, 판매 장소, 요리 종류는 글에 나오지 않습니다.",
+      "en": "The text explains how kimchi ferments over time and the benefits of fermented kimchi, so 'fermentation of kimchi and its benefits' is the topic. Growing cabbage, where to sell kimchi and types of kimchi dishes are not mentioned.",
+      "ja": "文章はキムチが時間とともに発酵する過程と発酵したキムチの良い点を説明しているので、「キムチの発酵と長所」が話題です。白菜の栽培、販売場所、料理の種類は出てきません。",
+      "zh": "文章介绍了泡菜随时间发酵的过程以及发酵泡菜的好处,所以话题是“泡菜的发酵与优点”。种白菜、销售地点、菜肴种类文中都没有提到。",
+      "vi": "Bài viết giải thích quá trình kim chi lên men theo thời gian và lợi ích của kim chi đã lên men nên chủ đề là 'sự lên men của kim chi và ưu điểm'. Việc trồng cải thảo, nơi bán và các món ăn từ kim chi không được nhắc đến."
+    }
+  },
+  {
+    "type": "topic", "levels": [2], "setId": "",
+    "body": "어제 친구와 영화를 보았습니다. 주인공이 어려운 상황에서도 포기하지 않는 모습이 인상 깊었습니다. 영화가 끝난 후에도 한참 동안 그 장면이 생각났습니다.", "prompt": "",
+    "opts": ["영화관의 위치", "친구와의 약속", "주인공의 직업", "영화를 본 느낌"], "ans": 3,
+    "ex": {
+      "ko": "글쓴이가 본 영화에서 받은 인상과 영화가 끝난 뒤의 생각을 쓰고 있으므로 '영화를 본 느낌'이 화제입니다. 영화관의 위치, 친구와의 약속, 주인공의 직업은 글의 중심이 아닙니다.",
+      "en": "The writer describes the impression the movie made and the thoughts after it ended, so 'feelings about watching the movie' is the topic. The theater's location, the plan with a friend and the main character's job are not the focus.",
+      "ja": "筆者は見た映画から受けた印象と、映画が終わった後の思いを書いているので、「映画を見た感想」が話題です。映画館の場所、友達との約束、主人公の職業は文章の中心ではありません。",
+      "zh": "作者写的是看电影后的印象以及电影结束后的想法,所以话题是“看电影的感受”。电影院的位置、与朋友的约定、主人公的职业都不是文章的重点。",
+      "vi": "Người viết kể về ấn tượng khi xem phim và suy nghĩ sau khi phim kết thúc nên chủ đề là 'cảm nhận khi xem phim'. Vị trí rạp chiếu phim, cuộc hẹn với bạn và nghề nghiệp của nhân vật chính không phải trọng tâm."
+    }
+  },
+  {
+    "type": "topic", "levels": [2], "setId": "",
+    "body": "요즘 일회용 컵 대신 개인 컵을 가지고 다니는 사람이 늘고 있습니다. 일회용 컵을 줄이면 쓰레기를 크게 줄일 수 있습니다. 일부 카페에서는 개인 컵을 가져오면 값을 깎아 주기도 합니다.", "prompt": "",
+    "opts": ["일회용 컵 줄이기", "카페의 새 메뉴", "커피의 종류", "컵 만드는 방법"], "ans": 0,
+    "ex": {
+      "ko": "글은 개인 컵을 사용해 일회용 컵을 줄이는 움직임과 그 효과를 설명하므로 '일회용 컵 줄이기'가 화제입니다. 카페의 새 메뉴, 커피의 종류, 컵 만드는 방법은 글에 나오지 않습니다.",
+      "en": "The text explains the movement to reduce disposable cups by using personal cups and its effect, so 'reducing disposable cups' is the topic. New cafe menu items, types of coffee and how cups are made are not mentioned.",
+      "ja": "文章は個人用カップを使って使い捨てカップを減らす動きとその効果を説明しているので、「使い捨てカップを減らすこと」が話題です。カフェの新メニュー、コーヒーの種類、カップの作り方は出てきません。",
+      "zh": "文章介绍了使用个人杯子来减少一次性杯子的做法及其效果,所以话题是“减少一次性杯子”。咖啡店的新菜单、咖啡的种类、杯子的制作方法文中都没有提到。",
+      "vi": "Bài viết giải thích xu hướng dùng cốc cá nhân để giảm cốc dùng một lần và hiệu quả của nó nên chủ đề là 'giảm cốc dùng một lần'. Thực đơn mới của quán cà phê, các loại cà phê và cách làm cốc không được nhắc đến."
+    }
+  },
+  {
+    "type": "main_idea", "levels": [2], "setId": "",
+    "body": "많은 사람들이 성공하려면 재능이 가장 중요하다고 생각한다. 그러나 재능이 있어도 꾸준히 노력하지 않으면 결과를 얻기 어렵다. 결국 성공을 만드는 것은 포기하지 않는 태도이다.", "prompt": "",
+    "opts": ["재능이 있으면 노력하지 않아도 성공한다.", "성공하려면 꾸준히 노력하는 태도가 중요하다.", "재능이 없는 사람이 더 크게 성공한다.", "성공하려면 먼저 자신의 재능을 찾아야 한다."], "ans": 1,
+    "ex": {
+      "ko": "글쓴이는 재능이 있어도 꾸준한 노력과 포기하지 않는 태도가 없으면 성공하기 어렵다고 말하므로 노력하는 태도가 중요하다는 것이 중심 생각입니다. 나머지 보기는 재능만으로 성공한다거나 재능을 찾는 일이 먼저라는 내용이라 글쓴이의 주장과 맞지 않습니다.",
+      "en": "The writer says that even with talent, success is hard without steady effort and a never-give-up attitude, so the main idea is that a persistent attitude matters. The other options say talent alone is enough or that finding talent comes first, which does not match the writer's claim.",
+      "ja": "筆者は才能があっても、努力し続けてあきらめない態度がなければ成功は難しいと述べているので、努力し続ける態度が大切だというのが中心的な考えです。他の選択肢は才能だけで成功できるとか才能を探すことが先だという内容で、筆者の主張に合いません。",
+      "zh": "作者认为即使有才能,没有持续的努力和不放弃的态度也很难成功,所以中心思想是持续努力的态度很重要。其他选项说只靠才能就能成功或先要找到才能,与作者的主张不符。",
+      "vi": "Người viết cho rằng dù có tài năng, nếu không nỗ lực đều đặn và không bỏ cuộc thì khó thành công, nên ý chính là thái độ nỗ lực bền bỉ quan trọng. Các lựa chọn còn lại nói chỉ cần tài năng hoặc phải tìm tài năng trước, không khớp với quan điểm của người viết."
+    }
+  },
+  {
+    "type": "main_idea", "levels": [2], "setId": "",
+    "body": "휴대폰으로 길을 찾는 것이 편해지면서 사람들은 길을 외우려고 하지 않는다. 하지만 스스로 길을 기억하려고 노력하면 공간을 이해하는 능력이 좋아진다. 가끔은 지도를 보지 않고 걸어 보는 것이 좋다.", "prompt": "",
+    "opts": ["휴대폰 지도는 사용하지 않는 것이 좋다.", "길을 잘 찾는 사람은 지도를 보지 않는다.", "가끔은 스스로 길을 기억해 보는 것이 도움이 된다.", "새로운 길을 걸으면 휴대폰이 필요 없어진다."], "ans": 2,
+    "ex": {
+      "ko": "글쓴이는 스스로 길을 기억하려고 하면 공간을 이해하는 능력이 좋아지므로 가끔은 지도 없이 걸어 보라고 권하고 있습니다. 휴대폰 지도를 아예 쓰지 말라는 것이 아니라 '가끔'이라고 했기 때문에 다른 보기들은 중심 생각이 아닙니다.",
+      "en": "The writer says that trying to remember routes yourself improves your sense of space, so he recommends walking without a map once in a while. He does not say to stop using phone maps altogether but says 'sometimes', so the other options are not the main idea.",
+      "ja": "筆者は自分で道を覚えようとすると空間を理解する能力が良くなるので、時々は地図を見ずに歩いてみるよう勧めています。携帯の地図を全く使うなというのではなく「時々」と言っているので、他の選択肢は中心的な考えではありません。",
+      "zh": "作者认为自己努力记路会提高空间理解能力,所以建议偶尔不看地图走走。他并不是说完全不要用手机地图,而是说“偶尔”,所以其他选项都不是中心思想。",
+      "vi": "Người viết cho rằng tự cố gắng nhớ đường sẽ cải thiện khả năng hiểu không gian nên khuyên thỉnh thoảng đi bộ mà không xem bản đồ. Người viết không bảo ngừng dùng bản đồ điện thoại hoàn toàn mà chỉ nói 'thỉnh thoảng', nên các lựa chọn còn lại không phải ý chính."
+    }
+  },
+  {
+    "type": "main_idea", "levels": [2], "setId": "",
+    "body": "아파트에 살면서 이웃에게 인사를 하는 사람이 줄었다. 하지만 작은 인사 한마디가 이웃 사이의 거리를 가깝게 만든다. 나는 오늘부터 먼저 인사를 건네려고 한다.", "prompt": "",
+    "opts": ["아파트보다 단독주택에 사는 것이 좋다.", "이웃과는 적당한 거리를 두는 것이 편하다.", "이웃을 만나면 인사를 받는 것이 중요하다.", "이웃에게 먼저 인사하면 관계가 가까워진다."], "ans": 3,
+    "ex": {
+      "ko": "글쓴이는 작은 인사 한마디가 이웃 사이를 가깝게 만든다고 보고 자신이 먼저 인사를 하겠다고 합니다. 이웃과 거리를 두자거나 인사를 받는 것이 중요하다는 말은 글에 없습니다.",
+      "en": "The writer believes a small greeting brings neighbors closer and says he will greet them first. The text never says to keep a distance from neighbors or that receiving greetings is what matters.",
+      "ja": "筆者は小さなあいさつ一言が隣人との距離を縮めると考え、自分から先にあいさつをするつもりだと述べています。隣人と距離を置こうとか、あいさつを受けることが大切だという内容は文章にありません。",
+      "zh": "作者认为一句小小的问候能拉近邻居之间的距离,并表示自己要先打招呼。文中没有说要与邻居保持距离,也没有说被问候很重要。",
+      "vi": "Người viết cho rằng một lời chào nhỏ làm hàng xóm gần gũi hơn và nói mình sẽ chào trước. Bài không nói nên giữ khoảng cách với hàng xóm hay việc được chào là quan trọng."
+    }
+  },
+  {
+    "type": "main_idea", "levels": [2], "setId": "",
+    "body": "책을 읽을 때 빨리 많이 읽는 것이 좋다고 생각하는 사람이 있다. 그러나 읽은 내용을 생각해 보지 않으면 금방 잊어버린다. 한 권이라도 천천히 생각하며 읽는 것이 더 의미 있다.", "prompt": "",
+    "opts": ["책은 천천히 생각하며 읽는 것이 의미 있다.", "책은 짧은 시간에 많이 읽을수록 좋다.", "책을 읽은 뒤에는 빨리 잊어버려야 한다.", "한 권의 책을 여러 번 읽어야 한다."], "ans": 0,
+    "ex": {
+      "ko": "글쓴이는 빨리 많이 읽어도 생각하지 않으면 잊어버리므로 한 권이라도 천천히 생각하며 읽는 것이 의미 있다고 주장합니다. 많이 읽을수록 좋다는 것은 글쓴이가 반박하는 생각이고, 잊어버려야 한다거나 여러 번 읽으라는 말은 없습니다.",
+      "en": "The writer argues that reading fast and a lot is pointless if you do not think about it, so reading even one book slowly and thoughtfully is more meaningful. 'The more the better' is the idea the writer argues against, and the text never says to forget or to reread many times.",
+      "ja": "筆者は速く多く読んでも考えなければ忘れてしまうので、一冊でもゆっくり考えながら読むほうが意味があると主張しています。たくさん読むほど良いというのは筆者が反論する考えで、忘れるべきだとか何度も読むべきだという内容はありません。",
+      "zh": "作者主张即使读得又快又多,不思考也会很快忘记,所以哪怕只读一本,慢慢思考着读才更有意义。“读得越多越好”是作者反驳的观点,文中也没有说应该忘记或要反复多读。",
+      "vi": "Người viết cho rằng đọc nhanh và nhiều mà không suy nghĩ thì sẽ quên ngay, nên dù chỉ một cuốn, đọc chậm và suy nghĩ vẫn có ý nghĩa hơn. 'Càng đọc nhiều càng tốt' là quan điểm người viết phản bác, và bài cũng không nói phải quên hay đọc lại nhiều lần."
+    }
+  },
+  {
+    "type": "main_idea", "levels": [2], "setId": "",
+    "body": "시장에서 물건을 살 때 값을 깎는 것은 흔한 일이다. 하지만 상인에게도 생활이 있기 때문에 지나치게 값을 깎는 것은 바람직하지 않다. 적당한 값을 내고 서로 기분 좋게 거래해야 한다.", "prompt": "",
+    "opts": ["시장에서는 값을 깎는 것이 당연하다.", "서로 기분 좋도록 적당한 값에 거래해야 한다.", "상인은 처음부터 값을 낮게 불러야 한다.", "물건은 시장보다 마트에서 사는 것이 좋다."], "ans": 1,
+    "ex": {
+      "ko": "글쓴이는 상인의 생활도 생각해서 지나치게 깎지 말고 적당한 값에 서로 기분 좋게 거래해야 한다고 말합니다. 값을 깎는 것이 당연하다는 것은 글쓴이가 비판하는 생각이고, 상인의 가격 책정이나 마트 이야기는 나오지 않습니다.",
+      "en": "The writer says we should think of the merchant's livelihood, avoid bargaining too hard, and trade at a fair price so both sides feel good. 'Bargaining is natural' is the idea the writer criticizes, and the text says nothing about merchants setting low prices or about supermarkets.",
+      "ja": "筆者は商人の生活も考えて、値切りすぎず適当な値段でお互い気持ちよく取引すべきだと述べています。値切るのは当然だというのは筆者が批判する考えで、商人の値付けやスーパーの話は出てきません。",
+      "zh": "作者说要考虑商贩的生活,不要过分砍价,应该以合适的价格让双方心情愉快地交易。“砍价是理所当然的”是作者批评的想法,文中也没有提到商贩定低价或超市。",
+      "vi": "Người viết nói rằng cần nghĩ đến cuộc sống của người bán, không nên mặc cả quá mức mà nên mua bán với giá hợp lý để cả hai vui vẻ. 'Mặc cả là điều đương nhiên' là quan điểm người viết phê phán, và bài không nhắc đến việc người bán ra giá thấp hay siêu thị."
+    }
+  },
+  {
+    "type": "detail_match", "levels": [1, 2], "setId": "",
+    "body": "민수 씨에게\n민수 씨, 내일 모임이 한 시간 늦어져서 오후 여섯 시에 시작해요. 장소는 그대로 학교 앞 식당이에요. 오실 때 사진을 가져와 주세요. - 지연", "prompt": "",
+    "opts": ["모임 장소가 바뀌었다.", "모임이 한 시간 빨라졌다.", "지연 씨가 사진을 가져온다.", "모임은 오후 여섯 시에 시작한다."], "ans": 3,
+    "ex": {
+      "ko": "메모에 모임이 한 시간 늦어져서 오후 여섯 시에 시작한다고 쓰여 있습니다. 장소는 그대로이고, 모임은 빨라진 것이 아니라 늦어졌으며, 사진은 민수 씨가 가져옵니다.",
+      "en": "The note says the meeting was delayed by an hour and starts at six in the evening. The place is unchanged, the meeting was delayed rather than moved earlier, and Minsu is the one who brings the photos.",
+      "ja": "メモに、集まりが一時間遅れて午後六時に始まると書いてあります。場所はそのままで、集まりは早まったのではなく遅れたのであり、写真を持ってくるのはミンスさんです。",
+      "zh": "便条上写着聚会推迟了一小时,下午六点开始。地点没有变,聚会是推迟而不是提前,带照片的是民秀。",
+      "vi": "Tin nhắn ghi rằng buổi họp bị lùi một tiếng và bắt đầu lúc sáu giờ chiều. Địa điểm vẫn giữ nguyên, buổi họp bị lùi chứ không phải sớm hơn, và người mang ảnh đến là Minsu."
+    }
+  },
+  {
+    "type": "detail_match", "levels": [1, 2], "setId": "",
+    "body": "저는 지난 주말에 처음으로 등산을 했습니다. 산이 높지 않아서 두 시간쯤 걸렸습니다. 정상에서 먹은 김밥이 아주 맛있었습니다. 다음에는 가족과 함께 가고 싶습니다.", "prompt": "",
+    "opts": ["산이 아주 높았다.", "혼자서 다시 가고 싶다.", "예전에도 등산을 한 적이 있다.", "정상에서 김밥을 먹었다."], "ans": 3,
+    "ex": {
+      "ko": "글쓴이는 정상에서 김밥을 먹었고 아주 맛있었다고 했습니다. 산은 높지 않았고, 등산은 처음이었으며, 다음에는 가족과 함께 가고 싶다고 했습니다.",
+      "en": "The writer ate gimbap at the summit and said it was delicious. The mountain was not high, it was the first hike, and next time the writer wants to go with family.",
+      "ja": "筆者は頂上でのり巻きを食べて、とてもおいしかったと言っています。山は高くなく、登山は初めてで、次は家族と一緒に行きたいと言っています。",
+      "zh": "作者在山顶吃了紫菜包饭,说非常好吃。山并不高,这是第一次爬山,下次想和家人一起去。",
+      "vi": "Người viết đã ăn kimbap trên đỉnh núi và nói rất ngon. Ngọn núi không cao, đây là lần leo núi đầu tiên và lần sau người viết muốn đi cùng gia đình."
+    }
+  },
+  {
+    "type": "detail_match", "levels": [1, 2], "setId": "",
+    "body": "수영장 이용 안내\n이용 시간: 오전 여섯 시부터 오후 아홉 시까지\n쉬는 날: 매달 첫째 월요일\n수영 모자는 꼭 써야 합니다. 어린이는 어른과 함께 들어와야 합니다.", "prompt": "",
+    "opts": ["밤 열 시까지 문을 연다.", "매달 첫째 월요일에는 쉰다.", "수영 모자를 쓰지 않아도 된다.", "어린이는 혼자 들어갈 수 있다."], "ans": 1,
+    "ex": {
+      "ko": "안내문에 쉬는 날이 매달 첫째 월요일이라고 쓰여 있습니다. 문은 오후 아홉 시까지 열고, 수영 모자는 꼭 써야 하며, 어린이는 어른과 함께 들어가야 합니다.",
+      "en": "The notice says the closed day is the first Monday of every month. It closes at nine in the evening, a swimming cap is required, and children must enter with an adult.",
+      "ja": "案内文に、休みの日は毎月第一月曜日と書かれています。営業は午後九時までで、水泳帽は必ずかぶる必要があり、子どもは大人と一緒に入らなければなりません。",
+      "zh": "告示上写着休息日是每月第一个星期一。开放到晚上九点,必须戴泳帽,儿童必须由大人陪同入场。",
+      "vi": "Thông báo ghi ngày nghỉ là thứ Hai đầu tiên của mỗi tháng. Hồ bơi mở đến chín giờ tối, bắt buộc đội mũ bơi và trẻ em phải vào cùng người lớn."
+    }
+  },
+  {
+    "type": "detail_match", "levels": [1, 2], "setId": "",
+    "body": "우리 동네에는 일요일마다 작은 시장이 열린다. 농부들이 직접 키운 채소와 과일을 가져와서 판다. 값이 마트보다 싸고 신선해서 사람들이 많이 찾는다. 나도 매주 아침에 장을 보러 간다.", "prompt": "",
+    "opts": ["시장은 매일 열린다.", "값이 마트보다 비싸다.", "농부들이 키운 채소와 과일을 판다.", "나는 저녁에 장을 보러 간다."], "ans": 2,
+    "ex": {
+      "ko": "글에서 농부들이 직접 키운 채소와 과일을 가져와서 판다고 했습니다. 시장은 일요일마다 열리고, 값은 마트보다 싸며, 글쓴이는 아침에 장을 보러 갑니다.",
+      "en": "The text says farmers bring and sell the vegetables and fruit they grew themselves. The market opens every Sunday, prices are cheaper than the supermarket, and the writer goes shopping in the morning.",
+      "ja": "文章に、農家の人たちが自分で育てた野菜と果物を持ってきて売ると書かれています。市場は毎週日曜日に開かれ、値段はスーパーより安く、筆者は朝に買い物に行きます。",
+      "zh": "文中说农民们把亲手种的蔬菜和水果带来卖。市场每周日开放,价格比超市便宜,作者是早上去买菜。",
+      "vi": "Bài viết nói rằng nông dân mang rau và trái cây tự trồng đến bán. Chợ mở vào mỗi Chủ nhật, giá rẻ hơn siêu thị và người viết đi chợ vào buổi sáng."
+    }
+  },
+  {
+    "type": "detail_match", "levels": [1, 2], "setId": "",
+    "body": "고양이는 하루 중 대부분을 잠자는 데 쓴다. 보통 열두 시간에서 열여섯 시간쯤 자는데, 이는 사냥에 필요한 힘을 모으기 위해서라고 한다. 그래서 집에서 키우는 고양이도 낮에 자주 잠을 잔다.", "prompt": "",
+    "opts": ["고양이는 보통 열두 시간 이상 잔다.", "집 고양이는 낮에 거의 자지 않는다.", "고양이는 사냥 때문에 잠을 자지 못한다.", "고양이는 하루에 여덟 시간 이하로 잔다."], "ans": 0,
+    "ex": {
+      "ko": "글에서 고양이는 보통 열두 시간에서 열여섯 시간쯤 잔다고 했으므로 열두 시간 이상 잔다는 말이 맞습니다. 집 고양이도 낮에 자주 자고, 잠은 사냥에 필요한 힘을 모으기 위한 것이며, 여덟 시간 이하로 자는 것이 아닙니다.",
+      "en": "The text says cats usually sleep twelve to sixteen hours, so sleeping twelve hours or more is correct. House cats also sleep often during the day, the sleep is to save strength for hunting, and it is not eight hours or less.",
+      "ja": "文章に、猫は普通十二時間から十六時間ほど寝るとあるので、十二時間以上寝るという内容が正しいです。飼い猫も昼によく寝て、睡眠は狩りに必要な力をためるためで、八時間以下ではありません。",
+      "zh": "文中说猫通常睡十二到十六个小时,所以睡十二个小时以上是正确的。家猫白天也经常睡觉,睡觉是为了积蓄捕猎所需的力气,并不是八小时以下。",
+      "vi": "Bài viết nói mèo thường ngủ khoảng mười hai đến mười sáu tiếng nên ngủ từ mười hai tiếng trở lên là đúng. Mèo nhà cũng hay ngủ ban ngày, giấc ngủ là để tích lũy sức cho việc săn mồi, và không phải ngủ dưới tám tiếng."
+    }
+  }
+]
