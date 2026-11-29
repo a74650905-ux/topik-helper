@@ -1,0 +1,354 @@
+[
+ {
+  "id": "i-l-31",
+  "tier": "i",
+  "area": "listen",
+  "no": 31,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 집은 역에서 걸어서 십 분쯤 걸리고, 학교까지는 버스로 두 정거장이에요."
+   },
+   {
+    "who": "남",
+    "text": "주차장도 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 차 한 대를 세울 수 있어요. 대신 월세가 조금 비싼 편입니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "학교까지 버스로 세 정거장이다.",
+   "이 집에는 차 한 대를 세울 수 있다.",
+   "이 집의 월세는 아주 싸다.",
+   "역까지는 버스로 간다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 차 한 대를 세울 수 있다고 했으므로 그 내용이 맞습니다. 학교까지는 두 정거장이고 월세는 비싼 편이며 역까지는 걸어서 십 분이라고 했습니다.",
+   "en": "She says one car can be parked, so that is correct. School is two stops away, the rent is rather high, and the station is a ten-minute walk.",
+   "ja": "車1台を止められると言ったのでその内容が合います。学校までは2停留所、家賃はやや高く、駅までは徒歩10分です。",
+   "zh": "她说能停一辆车，所以该项正确。到学校两站，月租偏贵，到车站是步行十分钟。",
+   "vi": "Cô ấy nói đỗ được một xe nên ý đó đúng. Đến trường hai trạm, tiền thuê hơi đắt, đến ga đi bộ mười phút."
+  }
+ },
+ {
+  "id": "i-l-32",
+  "tier": "i",
+  "area": "listen",
+  "no": 32,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "제주도로 가는 비행기가 오후 두 시에 출발하는데 표가 두 장 남았어요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 그걸로 예약해 주세요. 돌아오는 비행기는 일요일 저녁으로 해 주세요."
+   },
+   {
+    "who": "남",
+    "text": "네, 예약이 끝나면 문자로 알려 드릴게요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "비행기 표는 세 장 남았다.",
+   "여자는 제주도로 여행을 간다.",
+   "돌아오는 비행기는 토요일이다.",
+   "예약 결과는 전화로 알려 준다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 제주도로 가는 표를 예약해 달라고 했으므로 그 내용이 맞습니다. 표는 두 장 남았고, 돌아오는 비행기는 일요일 저녁이며, 결과는 문자로 알려 준다고 했습니다.",
+   "en": "She asks to book the flight to Jeju, so that is correct. Two seats are left, the return is Sunday evening, and the result comes by text message.",
+   "ja": "女性が済州島行きの票を予約してほしいと言ったのでその内容が合います。残り2席、帰りは日曜日の夜、結果はSMSで知らせます。",
+   "zh": "女人请对方预订去济州岛的票，所以该项正确。剩两张票，回程是周日晚上，结果用短信通知。",
+   "vi": "Cô ấy nhờ đặt vé đi Jeju nên ý đó đúng. Còn hai vé, chuyến về tối Chủ nhật, kết quả báo bằng tin nhắn."
+  }
+ },
+ {
+  "id": "i-l-33",
+  "tier": "i",
+  "area": "listen",
+  "no": 33,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "내일 회의가 세 시인데 참석자 중에 두 명이 늦는다고 했어요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 세 시 삼십 분으로 미룰까요?"
+   },
+   {
+    "who": "남",
+    "text": "아니요, 자료 설명이 먼저 있으니까 세 시에 시작하고 늦은 사람은 중간에 들어오게 합시다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "회의는 세 시 삼십 분에 시작한다.",
+   "두 사람이 늦는다고 했다.",
+   "회의 자료가 아직 없다.",
+   "회의는 다음 주로 미뤘다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 참석자 중 두 명이 늦는다고 했으므로 그 내용이 맞습니다. 회의는 세 시에 시작하고, 자료 설명이 먼저 있으며, 다음 주로 미루지 않았습니다.",
+   "en": "He says two attendees will be late, so that is correct. The meeting starts at three, materials are explained first, and it is not postponed.",
+   "ja": "参加者のうち2人が遅れると言ったのでその内容が合います。会議は3時に始まり、資料説明が先で、来週には延ばしていません。",
+   "zh": "他说有两位参加者会迟到，所以该项正确。会议三点开始，先说明资料，没有推迟到下周。",
+   "vi": "Anh ấy nói hai người sẽ đến muộn nên ý đó đúng. Cuộc họp bắt đầu lúc 3 giờ, giải thích tài liệu trước, không hoãn sang tuần sau."
+  }
+ },
+ {
+  "id": "i-l-34",
+  "tier": "i",
+  "area": "listen",
+  "no": 34,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "오늘 저녁에 같이 밥 먹을래?"
+   },
+   {
+    "who": "남",
+    "text": "좋아. 나는 매운 음식은 잘 못 먹어."
+   },
+   {
+    "who": "여",
+    "text": "그럼 매운 음식이 없는 데로 가자. 지난번에 갔던 데는 어때?"
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "남자는 매운 음식을 좋아한다.",
+   "남자는 매운 음식을 잘 못 먹는다.",
+   "두 사람은 지난번에 만나지 않았다.",
+   "여자는 저녁 약속을 취소했다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 매운 음식을 잘 못 먹는다고 했으므로 그 내용이 맞습니다. 여자는 매운 음식이 없는 곳으로 가자고 했고, 지난번에 갔던 곳을 다시 이야기하고 있습니다.",
+   "en": "He says he cannot eat spicy food well, so that is correct. She suggests a place without spicy food and refers to somewhere they went before.",
+   "ja": "男性が辛いものが苦手だと言ったのでその内容が合います。女性は辛くない店に行こうと言い、前に行った店の話をしています。",
+   "zh": "男人说自己不太能吃辣，所以该项正确。女人提议去不辣的店，还提到上次去过的地方。",
+   "vi": "Anh ấy nói không ăn cay giỏi nên ý đó đúng. Cô ấy đề nghị đến nơi không cay và nhắc chỗ đã đến lần trước."
+  }
+ },
+ {
+  "id": "i-l-35",
+  "tier": "i",
+  "area": "listen",
+  "no": 35,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "내일 소풍인데 오후에 비가 온대요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 오전에 가서 점심 전에 돌아오면 되겠네요."
+   },
+   {
+    "who": "남",
+    "text": "좋아요. 아이들에게 준비물을 알려 주세요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "소풍은 취소되었다.",
+   "오후에 비가 온다.",
+   "점심은 밖에서 먹는다.",
+   "내일은 하루 종일 맑다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 오후에 비가 온다고 했으므로 그 내용이 맞습니다. 소풍은 오전에 다녀오기로 했고, 점심 전에 돌아오기로 했으므로 취소되거나 밖에서 점심을 먹지는 않습니다.",
+   "en": "He says it will rain in the afternoon, so that is correct. They decide to go in the morning and return before lunch, so the trip is not cancelled and lunch is not outdoors.",
+   "ja": "午後に雨が降ると言ったのでその内容が合います。午前に行って昼前に帰ることにしたので、中止でも外で昼食でもありません。",
+   "zh": "他说下午会下雨，所以该项正确。决定上午去、午饭前回来，所以没有取消，也不在外面吃午饭。",
+   "vi": "Anh ấy nói chiều sẽ mưa nên ý đó đúng. Họ định đi buổi sáng và về trước bữa trưa nên không hủy và không ăn trưa ngoài trời."
+  }
+ },
+ {
+  "id": "i-l-36",
+  "tier": "i",
+  "area": "listen",
+  "no": 36,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 달부터 회의가 월요일 아침에서 수요일 오후로 바뀌었어요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 제가 준비할 시간이 이틀 더 생기겠네요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "회의는 없어졌다.",
+   "회의는 수요일 오후로 바뀌었다.",
+   "남자는 준비할 시간이 줄었다.",
+   "회의는 금요일에 한다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "회의가 수요일 오후로 바뀌었다고 했으므로 그 내용이 맞습니다. 남자는 준비할 시간이 이틀 더 생긴다고 했으므로 줄었다는 말은 틀립니다.",
+   "en": "She says the meeting moved to Wednesday afternoon, so that is correct. He gains two more days to prepare, so 'less time' is wrong.",
+   "ja": "会議が水曜日の午後に変わったと言ったのでその内容が合います。男性は準備時間が2日増えると言ったので「減った」は誤りです。",
+   "zh": "她说会议改到周三下午，所以该项正确。男人说准备时间多了两天，所以“减少”是错的。",
+   "vi": "Cô ấy nói cuộc họp chuyển sang chiều thứ Tư nên ý đó đúng. Anh ấy nói có thêm hai ngày chuẩn bị nên 'giảm' là sai."
+  }
+ },
+ {
+  "id": "i-l-37",
+  "tier": "i",
+  "area": "listen",
+  "no": 37,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이 운동화는 인기 상품이라 지금 250 사이즈만 남았어요."
+   },
+   {
+    "who": "여",
+    "text": "저는 245를 신어서 안 되겠네요. 같은 디자인 다른 색은 없어요?"
+   },
+   {
+    "who": "남",
+    "text": "흰색은 다음 주에 들어옵니다. 오늘은 검은색만 있어요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "운동화는 245 사이즈만 남았다.",
+   "여자는 245 사이즈를 신는다.",
+   "흰색은 오늘 살 수 있다.",
+   "여자는 다른 디자인을 골랐다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 245를 신는다고 했으므로 그 내용이 맞습니다. 남은 사이즈는 250이고, 흰색은 다음 주에 들어오며, 여자는 같은 디자인의 다른 색을 찾고 있습니다.",
+   "en": "She says she wears 245, so that is correct. Only 250 is left, white arrives next week, and she is asking for another colour of the same design.",
+   "ja": "女性が245を履くと言ったのでその内容が合います。残りは250、白は来週入荷、女性は同じデザインの別の色を探しています。",
+   "zh": "女人说自己穿245，所以该项正确。只剩250，白色下周到货，她在找同款其他颜色。",
+   "vi": "Cô ấy nói đi cỡ 245 nên ý đó đúng. Chỉ còn 250, màu trắng tuần sau mới về, cô ấy tìm màu khác cùng mẫu."
+  }
+ },
+ {
+  "id": "i-l-38",
+  "tier": "i",
+  "area": "listen",
+  "no": 38,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 약은 하루 두 번 식후에 드시고, 일주일 뒤에 다시 오세요."
+   },
+   {
+    "who": "남",
+    "text": "운동은 해도 되나요?"
+   },
+   {
+    "who": "여",
+    "text": "가벼운 걷기는 괜찮지만 무거운 운동은 피하세요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "약은 하루 세 번 먹는다.",
+   "남자는 일주일 뒤에 다시 온다.",
+   "가벼운 걷기는 피해야 한다.",
+   "남자는 무거운 운동을 해도 된다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "일주일 뒤에 다시 오라고 했으므로 그 내용이 맞습니다. 약은 하루 두 번 먹고, 무거운 운동은 피하며, 가벼운 걷기는 괜찮다고 했습니다.",
+   "en": "He is told to come back in a week, so that is correct. The medicine is twice a day, heavy exercise should be avoided, and light walking is fine.",
+   "ja": "1週間後にまた来るように言われたのでその内容が合います。薬は1日2回、激しい運動は避け、軽い散歩は大丈夫です。",
+   "zh": "让他一周后再来，所以该项正确。药一天两次，避免剧烈运动，轻走可以。",
+   "vi": "Anh ấy được hẹn một tuần sau quay lại nên ý đó đúng. Thuốc ngày hai lần, tránh vận động nặng, đi bộ nhẹ thì được."
+  }
+ },
+ {
+  "id": "i-l-39",
+  "tier": "i",
+  "area": "listen",
+  "no": 39,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 달에 요리 강좌를 새로 시작해요. 매주 금요일 저녁 일곱 시에 두 시간씩 합니다."
+   },
+   {
+    "who": "남",
+    "text": "재료비는 따로 내야 하나요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 수강료와 별도로 만 원을 내셔야 합니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "강좌는 매주 두 번 있다.",
+   "재료비는 수강료에 포함된다.",
+   "수강료만 내면 된다.",
+   "강좌는 금요일 저녁에 있다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "매주 금요일 저녁 일곱 시에 한다고 했으므로 그 내용이 맞습니다. 강좌는 일주일에 한 번이고, 재료비는 수강료와 별도로 내야 합니다.",
+   "en": "It is every Friday evening at seven, so that is correct. The class is once a week and the material fee is separate from the tuition.",
+   "ja": "毎週金曜日の夜7時に行うと言ったのでその内容が合います。週1回で、材料費は受講料とは別に払います。",
+   "zh": "每周五晚上七点上课，所以该项正确。一周一次，材料费与学费分开交。",
+   "vi": "Lớp vào tối thứ Sáu lúc 7 giờ nên ý đó đúng. Mỗi tuần một lần, tiền nguyên liệu trả riêng với học phí."
+  }
+ },
+ {
+  "id": "i-l-40",
+  "tier": "i",
+  "area": "listen",
+  "no": 40,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "남",
+    "text": "저는 운동을 시작한 지 석 달이 되었습니다. 처음에는 십 분도 힘들었지만 지금은 매일 삼십 분씩 걷습니다."
+   },
+   {
+    "who": "남",
+    "text": "중요한 것은 한 번에 많이 하는 것이 아니라, 하루도 거르지 않고 조금씩 하는 것이라고 생각합니다."
+   }
+  ],
+  "stem": "남자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "운동은 한 번에 오래 해야 한다.",
+   "걷기보다 달리기가 더 좋다.",
+   "운동을 하려면 시간이 많이 필요하다.",
+   "운동은 매일 조금씩 꾸준히 하는 것이 중요하다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자는 '한 번에 많이 하는 것이 아니라 하루도 거르지 않고 조금씩 하는 것'이 중요하다고 했습니다. 한 번에 오래 하거나 달리기가 더 좋다는 말은 하지 않았습니다.",
+   "en": "He says what matters is not doing a lot at once but doing a little every day without skipping. He never says long sessions or running are better.",
+   "ja": "「一度にたくさんするのではなく、毎日少しずつ欠かさずにすること」が大切だと言っています。一度に長くする・走る方が良いとは言っていません。",
+   "zh": "他说重要的不是一次做很多，而是每天不间断地做一点。没有说一次做很久或跑步更好。",
+   "vi": "Anh ấy nói quan trọng không phải làm nhiều một lúc mà là mỗi ngày một ít không bỏ. Không nói tập lâu một lần hay chạy bộ tốt hơn."
+  }
+ }
+]

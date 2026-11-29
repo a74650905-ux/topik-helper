@@ -1,0 +1,266 @@
+[
+ {
+  "id": "i-r-57",
+  "tier": "i",
+  "area": "read",
+  "no": 57,
+  "type": "vocab_blank",
+  "body": "인기 있는 공연은 표를 ( ) 구해야 좋은 자리를 잡을 수 있다.",
+  "opts": [
+   "금방",
+   "벌써",
+   "아까",
+   "미리"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "자리를 잡으려면 정해진 때보다 앞서 구해야 하므로 '미리'가 알맞습니다. '벌써'와 '아까'는 이미 지난 일, '금방'은 곧이라는 뜻이라 문장과 맞지 않습니다.",
+   "en": "'미리' (in advance) fits because you must book earlier than others to get a seat. '벌써' and '아까' refer to something already past, and '금방' means soon.",
+   "ja": "席を取るには決まった時より前に予約する必要があるので「미리」（あらかじめ）が合います。「벌써」「아까」はすでに過ぎたこと、「금방」はすぐにという意味です。",
+   "zh": "要占到座位就必须提前预订，所以“미리”（事先）合适。“벌써”“아까”指已经过去的事，“금방”是马上。",
+   "vi": "'미리' (trước) là đúng vì phải đặt vé sớm hơn người khác mới có chỗ. '벌써' và '아까' chỉ việc đã qua, '금방' nghĩa là sắp."
+  }
+ },
+ {
+  "id": "i-r-58",
+  "tier": "i",
+  "area": "read",
+  "no": 58,
+  "type": "vocab_blank",
+  "body": "그 회사는 직원들의 의견을 ( ) 새로운 제도를 만들었다.",
+  "opts": [
+   "발표해서",
+   "반대해서",
+   "복사해서",
+   "반영해서"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "직원들의 의견을 제도에 담았다는 뜻이므로 '반영해서'가 알맞습니다. '반대해서'는 뜻이 반대이고, '복사해서'와 '발표해서'는 의견을 제도에 담는 일과 관계가 없습니다.",
+   "en": "'반영해서' (reflecting) fits because the company put employees' opinions into the new system. '반대해서' means opposing, and '복사해서' or '발표해서' do not mean incorporating opinions.",
+   "ja": "従業員の意見を制度に取り入れたという意味なので「반영해서」（反映して）が合います。「반대해서」は反対する、「복사해서」「발표해서」は意見を取り入れることとは関係ありません。",
+   "zh": "意思是把员工的意见反映到制度中，所以“반영해서”（反映）合适。“반대해서”是反对，“복사해서”“발표해서”与采纳意见无关。",
+   "vi": "'반영해서' (phản ánh) là đúng vì công ty đưa ý kiến nhân viên vào chế độ mới. '반대해서' là phản đối, còn '복사해서' hay '발표해서' không liên quan đến việc tiếp thu ý kiến."
+  }
+ },
+ {
+  "id": "i-r-59",
+  "tier": "i",
+  "area": "read",
+  "no": 59,
+  "type": "vocab_blank",
+  "body": "이 약은 식사 후에 ( ) 드세요.",
+  "opts": [
+   "갑자기",
+   "무심코",
+   "우연히",
+   "규칙적으로"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "약은 정해진 시간에 계속 먹는 것이 중요하므로 '규칙적으로'가 알맞습니다. '무심코', '우연히', '갑자기'는 계획 없이 생긴 일을 나타내서 약 복용 안내에 맞지 않습니다.",
+   "en": "'규칙적으로' (regularly) fits because medicine should be taken at set times. '무심코', '우연히' and '갑자기' describe unplanned actions and do not suit medicine instructions.",
+   "ja": "薬は決まった時間に続けて飲むことが大切なので「규칙적으로」（規則的に）が合います。「무심코」「우연히」「갑자기」は計画のない行動を表すので薬の案内に合いません。",
+   "zh": "药要按规定时间持续服用，所以“규칙적으로”（有规律地）合适。“무심코”“우연히”“갑자기”表示没有计划的行动，不适合用药说明。",
+   "vi": "'규칙적으로' (đều đặn) là đúng vì thuốc cần uống đúng giờ. '무심코', '우연히', '갑자기' chỉ hành động không có kế hoạch, không hợp với hướng dẫn uống thuốc."
+  }
+ },
+ {
+  "id": "i-r-65",
+  "tier": "i",
+  "area": "read",
+  "no": 65,
+  "type": "grammar_blank",
+  "body": "아무리 피곤( ) 오늘은 이 일을 꼭 끝내야 한다.",
+  "opts": [
+   "하려고",
+   "해서",
+   "하니까",
+   "하더라도"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'아무리'와 함께 쓰여 '피곤해도'라는 양보의 뜻을 만드는 것은 '하더라도'입니다. '해서', '하니까', '하려고'는 '아무리'와 함께 양보의 뜻을 나타내지 못합니다.",
+   "en": "'아무리' pairs with '하더라도' to mean 'even if' (even if tired). The other endings do not make a concessive meaning with '아무리'.",
+   "ja": "「아무리」と一緒に使って「疲れても」という譲歩の意味を作るのは「하더라도」です。他の語尾は「아무리」と譲歩の意味を作れません。",
+   "zh": "与“아무리”连用表示“即使累”的让步意义的是“하더라도”。其他词尾不能与“아무리”构成让步意义。",
+   "vi": "'아무리' đi với '하더라도' tạo nghĩa nhượng bộ 'dù có mệt'. Các đuôi còn lại không tạo được nghĩa này với '아무리'."
+  }
+ },
+ {
+  "id": "i-r-66",
+  "tier": "i",
+  "area": "read",
+  "no": 66,
+  "type": "grammar_blank",
+  "body": "그는 늦잠을 자( ) 약속 시간에 늦고 말았다.",
+  "opts": [
+   "기 위해서",
+   "는 대신에",
+   "을 만큼",
+   "는 바람에"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "앞의 일 때문에 뒤의 좋지 않은 결과가 생겼으므로 '-는 바람에'를 씁니다. '-는 대신에'는 대체, '-을 만큼'은 정도, '-기 위해서'는 목적을 나타내서 결과의 원인을 말할 수 없습니다.",
+   "en": "The bad result came from the earlier action, so '-는 바람에' (because of) is right. The others express replacement, degree or purpose, not cause of a negative result.",
+   "ja": "前の出来事が原因で後ろによくない結果が起きたので「-는 바람에」を使います。他は代替・程度・目的を表し、悪い結果の原因にはなりません。",
+   "zh": "因为前面的事出现了不好的结果，所以用“-는 바람에”（因为……）。其他选项表示代替、程度或目的，不能表示不良结果的原因。",
+   "vi": "'-는 바람에' dùng khi hành động trước gây ra kết quả không tốt. Các đuôi còn lại chỉ sự thay thế, mức độ hay mục đích."
+  }
+ },
+ {
+  "id": "i-r-67",
+  "tier": "i",
+  "area": "read",
+  "no": 67,
+  "type": "grammar_blank",
+  "body": "그는 돈이 없( ) 비싼 옷을 샀다.",
+  "opts": [
+   "으면",
+   "는데",
+   "어야",
+   "는데도"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "돈이 없다는 사실과 반대되는 행동을 했으므로 양보의 '-는데도'가 알맞습니다. '-는데'는 뒤에 오는 말과 자연스럽게 이어지지 않고, '-어야'와 '-으면'은 조건을 나타내서 앞뒤가 맞지 않습니다.",
+   "en": "He did the opposite of what his lack of money suggests, so the concessive '-는데도' (even though) fits. '-는데' does not connect naturally here, and '-어야'/'-으면' mark conditions.",
+   "ja": "お金がないという事実に反する行動をしたので、譲歩の「-는데도」が合います。「-는데」は自然につながらず、「-어야」「-으면」は条件を表します。",
+   "zh": "他做了与没钱这一事实相反的事，所以让步的“-는데도”（尽管）合适。“-는데”连接不自然，“-어야”“-으면”表示条件。",
+   "vi": "Anh ta làm việc trái với việc không có tiền nên '-는데도' (dù) hợp. '-는데' không nối tự nhiên, còn '-어야'/'-으면' chỉ điều kiện."
+  }
+ },
+ {
+  "id": "i-r-69",
+  "tier": "i",
+  "area": "read",
+  "no": 69,
+  "type": "synonym",
+  "body": "그는 매일 [[꾸준히]] 운동한다.",
+  "opts": [
+   "일부러",
+   "가끔",
+   "벌써",
+   "계속"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'꾸준히'는 쉬지 않고 계속한다는 뜻이라 '계속'과 의미가 비슷합니다. '가끔'은 자주 하지 않는다는 뜻이고, '벌써'와 '일부러'는 시간이나 의도를 나타냅니다.",
+   "en": "'꾸준히' means doing something steadily and continuously, so it is close to '계속' (continuously). '가끔' means occasionally, while '벌써' and '일부러' express time or intention.",
+   "ja": "「꾸준히」は休まず続けるという意味なので「계속」（ずっと）と似ています。「가끔」はたまに、「벌써」「일부러」は時間や意図を表します。",
+   "zh": "“꾸준히”是不间断地持续，和“계속”（一直）意思相近。“가끔”是偶尔，“벌써”“일부러”表示时间或意图。",
+   "vi": "'꾸준히' nghĩa là đều đặn, liên tục nên gần nghĩa với '계속' (tiếp tục). '가끔' là thỉnh thoảng, còn '벌써' và '일부러' chỉ thời gian hay ý định."
+  }
+ },
+ {
+  "id": "i-r-70",
+  "tier": "i",
+  "area": "read",
+  "no": 70,
+  "type": "synonym",
+  "body": "이 문제는 생각보다 [[간단히]] 해결되었다.",
+  "opts": [
+   "갑자기",
+   "늦게",
+   "조용히",
+   "쉽게"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'간단히'는 복잡하지 않고 쉽게 처리된다는 뜻이라 '쉽게'와 의미가 비슷합니다. '늦게', '조용히', '갑자기'는 해결의 방법이나 속도와 관계가 없습니다.",
+   "en": "'간단히' means being handled simply without complexity, close to '쉽게' (easily). '늦게', '조용히' and '갑자기' do not describe how easily something was solved.",
+   "ja": "「간단히」は複雑でなく簡単に処理するという意味で「쉽게」（簡単に）と似ています。「늦게」「조용히」「갑자기」は解決の方法や速さとは関係ありません。",
+   "zh": "“간단히”是不复杂、简单地处理，和“쉽게”（容易地）意思相近。“늦게”“조용히”“갑자기”与解决方式或速度无关。",
+   "vi": "'간단히' nghĩa là xử lý đơn giản, gần với '쉽게' (dễ dàng). '늦게', '조용히', '갑자기' không liên quan đến cách giải quyết."
+  }
+ },
+ {
+  "id": "i-r-91",
+  "tier": "i",
+  "area": "read",
+  "no": 91,
+  "type": "order",
+  "body": "(가) 그래서 요즘은 아침을 꼭 챙겨 먹습니다.\n(나) 작년에는 아침을 거의 먹지 않았습니다.\n(다) 그런데 자주 배가 아파서 병원에 갔더니 아침을 먹으라고 했습니다.",
+  "opts": [
+   "(나)-(가)-(다)",
+   "(가)-(나)-(다)",
+   "(다)-(나)-(가)",
+   "(나)-(다)-(가)"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "작년의 습관을 말하는 (나)로 시작하고, 병원에 간 일을 이어 주는 '그런데'가 있는 (다)가 오며, 그 결과 지금의 습관을 말하는 '그래서'의 (가)로 끝납니다. 따라서 (나)-(다)-(가)입니다.",
+   "en": "Start with (나), the habit last year; (다) follows because '그런데' introduces the hospital visit, and (가) ends with '그래서' describing the habit now. So the order is (나)-(다)-(가).",
+   "ja": "去年の習慣を述べる(나)から始まり、病院に行ったことをつなぐ「그런데」の(다)、その結果の今の習慣を述べる「그래서」の(가)で終わります。よって(나)-(다)-(가)です。",
+   "zh": "先说去年的习惯(나)，接着是带“그런데”的(다)（去医院），最后是带“그래서”说明现在习惯的(가)。所以顺序是(나)-(다)-(가)。",
+   "vi": "Bắt đầu bằng (나) nói về thói quen năm ngoái, tiếp theo là (다) có '그런데' nối việc đi bệnh viện, cuối cùng là (가) có '그래서' nói thói quen hiện nay: (나)-(다)-(가)."
+  }
+ },
+ {
+  "id": "i-r-92",
+  "tier": "i",
+  "area": "read",
+  "no": 92,
+  "type": "order",
+  "body": "(가) 하지만 몇 번 연습하니 실수가 줄었습니다.\n(나) 처음에는 손님이 무서워서 말도 잘 못 했습니다.\n(다) 저는 지난달부터 편의점에서 아르바이트를 합니다.",
+  "opts": [
+   "(나)-(다)-(가)",
+   "(다)-(가)-(나)",
+   "(가)-(나)-(다)",
+   "(다)-(나)-(가)"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "아르바이트를 시작한 때를 말하는 (다)가 먼저 오고, 처음의 어려움을 말하는 (나), 어려움을 '하지만'으로 뒤집는 (가) 순서가 자연스럽습니다. 따라서 (다)-(나)-(가)입니다.",
+   "en": "(다) introduces when the part-time job started, (나) tells the difficulty at first, and (가) turns it with '하지만' (but). The order is (다)-(나)-(가).",
+   "ja": "アルバイトを始めた時期を述べる(다)が最初で、最初の難しさを述べる(나)、それを「하지만」で逆転させる(가)の順が自然です。よって(다)-(나)-(가)です。",
+   "zh": "先说开始打工时间的(다)，再说最初困难的(나)，最后用“하지만”转折的(가)最自然。所以是(다)-(나)-(가)。",
+   "vi": "(다) nói khi bắt đầu làm thêm, (나) nói khó khăn lúc đầu, (가) dùng '하지만' để chuyển ý. Thứ tự là (다)-(나)-(가)."
+  }
+ },
+ {
+  "id": "i-r-93",
+  "tier": "i",
+  "area": "read",
+  "no": 93,
+  "type": "order",
+  "body": "(가) 이제는 쓰레기를 버릴 때 꼭 분리해서 버립니다.\n(나) 얼마 전에 환경 보호에 대한 수업을 들었습니다.\n(다) 수업에서 분리수거가 생각보다 중요하다는 것을 알게 되었습니다.",
+  "opts": [
+   "(나)-(가)-(다)",
+   "(다)-(나)-(가)",
+   "(가)-(나)-(다)",
+   "(나)-(다)-(가)"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "수업을 들은 일을 말하는 (나)로 시작하고, 그 수업에서 알게 된 내용인 (다), 그 결과 지금의 행동인 (가) 순서입니다. 따라서 (나)-(다)-(가)입니다.",
+   "en": "It starts with (나), taking the class; (다) explains what was learned there, and (가) shows the resulting behaviour now. So the order is (나)-(다)-(가).",
+   "ja": "授業を受けたことを述べる(나)で始まり、その授業で分かった内容の(다)、その結果の今の行動(가)の順です。よって(나)-(다)-(가)です。",
+   "zh": "开头是上课的(나)，然后是课上了解到的(다)，最后是因此现在做的(가)。所以顺序是(나)-(다)-(가)。",
+   "vi": "Bắt đầu bằng (나) việc học lớp, (다) nội dung biết được từ lớp, (가) hành động hiện nay. Thứ tự là (나)-(다)-(가)."
+  }
+ },
+ {
+  "id": "i-r-94",
+  "tier": "i",
+  "area": "read",
+  "no": 94,
+  "type": "practical",
+  "body": "[동네 도서관 독서 교실 안내]\n기간: 3월 4일 ~ 4월 26일, 매주 토요일 오전 10시\n대상: 초등학생 1~3학년 20명\n장소: 도서관 2층 강의실\n신청: 2월 20일부터 도서관 홈페이지에서\n준비물: 필기도구, 읽고 싶은 책 한 권",
+  "opts": [
+   "책은 도서관에서 준비해 준다.",
+   "신청은 도서관에 직접 가서 한다.",
+   "초등학생이면 누구나 신청할 수 있다.",
+   "수업은 일주일에 한 번 있다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "수업이 매주 토요일에 열리므로 일주일에 한 번입니다. 신청은 홈페이지에서 하고, 대상은 1~3학년 20명으로 제한되며, 책은 참가자가 준비해야 합니다.",
+   "en": "The class is every Saturday, so once a week. Applications are made on the website, only grades 1-3 (20 children) may join, and each child brings a book.",
+   "ja": "授業は毎週土曜日なので週1回です。申し込みはホームページからで、対象は1〜3年生20名に限られ、本は参加者が用意します。",
+   "zh": "课程在每周六，所以一周一次。申请在网站上，对象限1~3年级20名，书要自己准备。",
+   "vi": "Lớp học vào thứ Bảy hàng tuần nên mỗi tuần một lần. Đăng ký trên trang web, chỉ nhận 20 học sinh lớp 1-3, và sách do người tham gia tự chuẩn bị."
+  }
+ }
+]

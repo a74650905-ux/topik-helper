@@ -1,0 +1,326 @@
+[
+ {
+  "id": "i-l-01",
+  "tier": "i",
+  "area": "listen",
+  "no": 1,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "여",
+    "text": "어서 오세요. 무슨 일로 오셨어요?"
+   },
+   {
+    "who": "남",
+    "text": "통장을 새로 만들고 싶은데요. 신분증은 여기 있습니다."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "서점",
+   "약국",
+   "은행",
+   "미용실"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "통장을 만들고 신분증을 낸다는 말에서 은행임을 알 수 있습니다. 약국·서점·미용실에서는 통장을 만들지 않습니다.",
+   "en": "Making a bankbook and showing an ID card point to a bank. Pharmacies, bookstores and hair salons do not open bank accounts.",
+   "ja": "通帳を作り身分証を出すという言葉から銀行だと分かります。薬局・書店・美容室で通帳は作りません。",
+   "zh": "从办存折和出示身份证可知是银行。药店、书店、美容院不办存折。",
+   "vi": "Mở sổ tiết kiệm và đưa giấy tờ tùy thân cho thấy đây là ngân hàng. Hiệu thuốc, hiệu sách hay tiệm tóc không mở sổ."
+  }
+ },
+ {
+  "id": "i-l-02",
+  "tier": "i",
+  "area": "listen",
+  "no": 2,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 코트를 맡기고 싶어요. 소매에 얼룩이 묻었어요."
+   },
+   {
+    "who": "남",
+    "text": "네, 사흘 뒤에 찾으러 오세요. 값은 만 원입니다."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "옷 가게",
+   "신발 가게",
+   "세탁소",
+   "사진관"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "옷의 얼룩을 맡기고 며칠 뒤에 찾는다는 말은 세탁소에서 하는 이야기입니다. 옷 가게에서는 새 옷을 팔고, 얼룩을 빼 주지 않습니다.",
+   "en": "Leaving a stained coat and picking it up a few days later happens at a dry cleaner. A clothing shop sells new clothes and does not remove stains.",
+   "ja": "服のしみを預けて数日後に受け取るのはクリーニング店での話です。洋服店は新しい服を売り、しみを落としません。",
+   "zh": "把有污渍的外套送去、几天后取回，是洗衣店的事。服装店卖新衣服，不去污渍。",
+   "vi": "Gửi áo có vết bẩn và vài ngày sau lấy lại là việc ở tiệm giặt. Cửa hàng quần áo bán đồ mới, không tẩy vết bẩn."
+  }
+ },
+ {
+  "id": "i-l-03",
+  "tier": "i",
+  "area": "listen",
+  "no": 3,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "남",
+    "text": "머리를 자르고 싶은데요. 너무 짧지 않게 해 주세요."
+   },
+   {
+    "who": "여",
+    "text": "네, 앞머리도 같이 정리해 드릴까요?"
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "병원",
+   "화장품 가게",
+   "미용실",
+   "안경점"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "머리를 자르고 앞머리를 정리한다는 말에서 미용실임을 알 수 있습니다. 병원·화장품 가게·안경점에서는 머리를 잘라 주지 않습니다.",
+   "en": "Cutting hair and trimming the fringe show a hair salon. Hospitals, cosmetics shops and opticians do not cut hair.",
+   "ja": "髪を切り前髪を整えるという言葉から美容室だと分かります。病院・化粧品店・眼鏡店では髪を切りません。",
+   "zh": "从剪头发、整理刘海可知是美发店。医院、化妆品店、眼镜店不剪头发。",
+   "vi": "Cắt tóc và tỉa tóc mái cho thấy đây là tiệm làm tóc. Bệnh viện, cửa hàng mỹ phẩm hay cửa hàng kính không cắt tóc."
+  }
+ },
+ {
+  "id": "i-l-04",
+  "tier": "i",
+  "area": "listen",
+  "no": 4,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 근처에 월세가 싼 원룸이 있을까요?"
+   },
+   {
+    "who": "남",
+    "text": "네, 보증금이 조금 있는 곳이 하나 있습니다. 지금 바로 보러 가실래요?"
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "호텔",
+   "우체국",
+   "부동산",
+   "은행"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "월세, 원룸, 보증금은 집을 구할 때 쓰는 말이라 부동산에서의 대화입니다. 호텔·우체국·은행에서는 집을 소개해 주지 않습니다.",
+   "en": "Monthly rent, a studio flat and a deposit are words used when looking for a home, so this is a real-estate office. Hotels, post offices and banks do not show flats.",
+   "ja": "月謝・ワンルーム・保証金は家を探すときの言葉なので不動産屋での会話です。ホテル・郵便局・銀行では部屋を紹介しません。",
+   "zh": "月租、单间、保证金是找房时用的词，所以是房产中介。酒店、邮局、银行不介绍房子。",
+   "vi": "Tiền thuê tháng, phòng đơn, tiền đặt cọc là từ khi tìm nhà nên đây là văn phòng bất động sản. Khách sạn, bưu điện hay ngân hàng không giới thiệu nhà."
+  }
+ },
+ {
+  "id": "i-l-05",
+  "tier": "i",
+  "area": "listen",
+  "no": 5,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "남",
+    "text": "어디가 불편해서 오셨나요?"
+   },
+   {
+    "who": "여",
+    "text": "어제부터 목이 아프고 열이 나요. 기침도 조금 해요."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "약국",
+   "헬스장",
+   "병원",
+   "식당"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "의사가 증상을 묻고 여자가 아픈 곳을 말하고 있으므로 병원입니다. 약국에서는 약을 사고, 증상을 자세히 진찰하지는 않습니다.",
+   "en": "A doctor asks about symptoms and the woman describes her illness, so this is a hospital. At a pharmacy you buy medicine; there is no examination like this.",
+   "ja": "医者が症状を聞き、女性が具合の悪い所を話しているので病院です。薬局では薬を買い、診察はしません。",
+   "zh": "医生问症状、女人说哪里不舒服，所以是医院。药店是买药的地方，不做这样的诊察。",
+   "vi": "Bác sĩ hỏi triệu chứng và người phụ nữ nói chỗ đau nên đây là bệnh viện. Ở hiệu thuốc chỉ mua thuốc, không khám như vậy."
+  }
+ },
+ {
+  "id": "i-l-06",
+  "tier": "i",
+  "area": "listen",
+  "no": 6,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "여",
+    "text": "여권을 보여 주세요. 부치실 짐은 몇 개입니까?"
+   },
+   {
+    "who": "남",
+    "text": "한 개만 부칠게요. 창가 자리로 주시면 좋겠습니다."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "호텔",
+   "기차역",
+   "공항",
+   "우체국"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "여권을 확인하고 짐을 부치며 창가 자리를 정하는 곳은 공항입니다. 기차역에서는 여권을 확인하지 않고, 여행사와 호텔에서는 짐을 부치지 않습니다.",
+   "en": "Checking a passport, checking in luggage and choosing a window seat happen at an airport. Train stations do not check passports, and travel agencies or hotels do not check in bags.",
+   "ja": "パスポートを確認し荷物を預けて窓側の席を決めるのは空港です。駅ではパスポートを確認せず、旅行会社やホテルでは荷物を預けません。",
+   "zh": "检查护照、托运行李、选靠窗座位，是机场。火车站不查护照，旅行社和酒店不托运行李。",
+   "vi": "Kiểm tra hộ chiếu, gửi hành lý và chọn ghế cạnh cửa sổ là ở sân bay. Ga tàu không kiểm hộ chiếu, công ty du lịch hay khách sạn không gửi hành lý."
+  }
+ },
+ {
+  "id": "i-l-07",
+  "tier": "i",
+  "area": "listen",
+  "no": 7,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "오늘 저녁에 시간 있어요? 같이 영화 볼까요?"
+   },
+   {
+    "who": "남",
+    "text": "미안해요. 오늘은 야근을 해야 해요."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "영화는 재미없어요.",
+   "저도 야근을 좋아해요.",
+   "그럼 내일은 어때요?",
+   "네, 어제 봤어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 오늘은 야근 때문에 만날 수 없다고 했으므로 다른 날을 물어보는 '그럼 내일은 어때요?'가 자연스럽습니다. 나머지는 거절에 이어지는 말로 맞지 않습니다.",
+   "en": "The man cannot meet today because of overtime, so asking about another day ('그럼 내일은 어때요?') is natural. The other lines do not follow his refusal.",
+   "ja": "男性が今日は残業で会えないと言ったので、別の日を聞く「그럼 내일은 어때요?」が自然です。他は断りに続く言葉として合いません。",
+   "zh": "男人说今天要加班不能见面，所以问别的日子“그럼 내일은 어때요?”最自然。其他选项接在拒绝后面都不合适。",
+   "vi": "Người đàn ông nói hôm nay phải làm thêm nên không gặp được, vì vậy hỏi ngày khác '그럼 내일은 어때요?' là tự nhiên. Các câu còn lại không hợp sau lời từ chối."
+  }
+ },
+ {
+  "id": "i-l-08",
+  "tier": "i",
+  "area": "listen",
+  "no": 8,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 주말에 같이 등산 갈래요?"
+   },
+   {
+    "who": "여",
+    "text": "좋아요. 몇 시에 만날까요?"
+   },
+   {
+    "who": "남",
+    "text": "일찍 출발해야 하니까 여덟 시쯤 어때요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "등산은 처음이에요.",
+   "주말에도 회사에 가요.",
+   "좋아요. 그럼 역 앞에서 만나요.",
+   "지하철이 고장 났어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 여덟 시에 만나자고 제안했으므로 약속 시간과 장소를 정하는 '좋아요. 그럼 역 앞에서 만나요'가 알맞습니다. 나머지는 시간을 정한 뒤에 이어질 말이 아닙니다.",
+   "en": "The man suggested eight o'clock, so agreeing and fixing the place ('좋아요. 그럼 역 앞에서 만나요') fits. The others do not follow a decided meeting time.",
+   "ja": "男性が8時に会おうと提案したので、時間と場所を決める「좋아요. 그럼 역 앞에서 만나요」が合います。他は時間を決めた後に続く言葉ではありません。",
+   "zh": "男人提议八点见面，所以答应并定地点的“좋아요. 그럼 역 앞에서 만나요”合适。其他选项不是定好时间后该说的话。",
+   "vi": "Người đàn ông đề nghị gặp lúc 8 giờ, nên đồng ý và chốt địa điểm '좋아요. 그럼 역 앞에서 만나요' là đúng. Các câu khác không nối sau khi đã định giờ."
+  }
+ },
+ {
+  "id": "i-l-09",
+  "tier": "i",
+  "area": "listen",
+  "no": 9,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "사장님, 이 바지가 길어서 그런데 조금 줄여 주실 수 있어요?"
+   },
+   {
+    "who": "남",
+    "text": "네, 어느 정도로 줄여 드릴까요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "그럼 환불해 주세요.",
+   "이 바지는 제 것이 아니에요.",
+   "발목이 보일 정도로 해 주세요.",
+   "네, 지난주에 샀어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 어느 정도로 줄일지 물었으므로 길이를 말하는 '발목이 보일 정도로 해 주세요'가 알맞습니다. 나머지는 길이를 묻는 말에 대한 대답이 아닙니다.",
+   "en": "The man asked how much to shorten the trousers, so giving a length ('발목이 보일 정도로') fits. The others do not answer the question about length.",
+   "ja": "男性がどれくらい短くするか聞いたので、長さを答える「발목이 보일 정도로 해 주세요」が合います。他は長さの質問への答えではありません。",
+   "zh": "男人问要改短多少，所以说长度的“발목이 보일 정도로 해 주세요”合适。其他选项不是对长度问题的回答。",
+   "vi": "Người đàn ông hỏi cắt ngắn bao nhiêu, nên nói độ dài '발목이 보일 정도로 해 주세요' là đúng. Các câu khác không trả lời câu hỏi về độ dài."
+  }
+ },
+ {
+  "id": "i-l-10",
+  "tier": "i",
+  "area": "listen",
+  "no": 10,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 학기부터 수업이 몇 시에 끝나요?"
+   },
+   {
+    "who": "여",
+    "text": "목요일만 세 시에 끝나고 다른 날은 다섯 시예요."
+   }
+  ],
+  "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "저는 아침 수업만 들어요.",
+   "목요일에는 수업이 없어요.",
+   "그럼 목요일에는 같이 저녁을 먹을 수 있겠네요.",
+   "수업이 다섯 시에 끝나서 좋아요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "목요일에는 세 시에 끝난다는 말을 들었으므로 그날 저녁 약속을 제안하는 말이 자연스럽습니다. 목요일에 수업이 없다는 말은 대화 내용과 다르고, 나머지는 남자의 말로 이어지기 어렵습니다.",
+   "en": "Since Thursday classes end at three, suggesting dinner that evening fits. Saying there is no Thursday class contradicts her words, and the other lines do not follow naturally.",
+   "ja": "木曜日は3時に終わると聞いたので、その日の夕食を誘う言葉が自然です。木曜日に授業がないというのは内容と違い、他も自然につながりません。",
+   "zh": "听说周四三点结束，所以提议那天吃晚饭最自然。“周四没有课”与对话内容不符，其他选项也不自然。",
+   "vi": "Nghe nói thứ Năm kết thúc lúc 3 giờ nên rủ ăn tối hôm đó là tự nhiên. Nói thứ Năm không có lớp là trái nội dung, các câu khác cũng không nối tự nhiên."
+  }
+ }
+]

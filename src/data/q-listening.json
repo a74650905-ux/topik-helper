@@ -1,10 +1,9 @@
 [
  {
   "type": "place_infer",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 1,
   "lines": [
    {
     "who": "여",
@@ -18,11 +17,11 @@
   "stem": "두 사람은 어디에서 이야기하고 있습니까?",
   "opts": [
    "은행",
-   "카페",
    "약국",
+   "카페",
    "서점"
   ],
-  "ans": 1,
+  "ans": 2,
   "ex": {
    "ko": "\"주문하시겠어요?\", \"따뜻한 커피 두 잔 주세요\"라는 말에서 커피를 파는 곳임을 알 수 있습니다. 은행, 약국, 서점에서는 \"여기에서 마시고 갈 거예요\"라고 말하지 않습니다.",
    "en": "The phrases \"주문하시겠어요?\" (Would you like to order?) and \"따뜻한 커피 두 잔 주세요\" (Two hot coffees, please) show this is a place that serves coffee. Nobody says \"여기에서 마시고 갈 거예요\" (I'll drink it here) at a bank, pharmacy or bookstore.",
@@ -33,10 +32,9 @@
  },
  {
   "type": "place_infer",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 2,
   "lines": [
    {
     "who": "남",
@@ -51,10 +49,10 @@
   "opts": [
    "시장",
    "미용실",
-   "은행",
-   "병원"
+   "병원",
+   "은행"
   ],
-  "ans": 3,
+  "ans": 2,
   "ex": {
    "ko": "\"누우세요\", \"배를 좀 눌러 볼게요\", \"여기가 많이 아파요\"는 의사가 환자를 진찰하는 말입니다. 미용실, 은행, 시장에서는 누워서 배를 눌러 보는 일이 없습니다.",
    "en": "\"누우세요\" (Please lie down), \"배를 좀 눌러 볼게요\" (I'll press your stomach) and \"여기가 많이 아파요\" (It hurts a lot here) are what a doctor and patient say during an examination. You would not lie down and have your stomach pressed at a hair salon, bank or market.",
@@ -65,10 +63,9 @@
  },
  {
   "type": "place_infer",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 3,
   "lines": [
    {
     "who": "여",
@@ -82,11 +79,11 @@
   "stem": "두 사람은 어디에서 이야기하고 있습니까?",
   "opts": [
    "호텔",
-   "여행사",
    "공항",
+   "여행사",
    "기차역"
   ],
-  "ans": 2,
+  "ans": 1,
   "ex": {
    "ko": "\"여권과 비행기 표를 보여 주세요\", \"가방은 부치고 싶어요\"는 비행기를 타기 전에 하는 말입니다. 호텔, 여행사, 기차역에서는 비행기 표를 확인하고 가방을 부치지 않습니다.",
    "en": "\"여권과 비행기 표를 보여 주세요\" (Please show your passport and plane ticket) and \"가방은 부치고 싶어요\" (I want to check this bag) are said before boarding a plane. Plane tickets are not checked and bags are not checked in at a hotel, travel agency or train station.",
@@ -97,10 +94,9 @@
  },
  {
   "type": "place_infer",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 4,
   "lines": [
    {
     "who": "여",
@@ -118,11 +114,11 @@
   "stem": "두 사람은 어디에서 이야기하고 있습니까?",
   "opts": [
    "약국",
-   "도서관",
+   "은행",
    "옷 가게",
-   "은행"
+   "도서관"
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "\"통장을 새로 만들고 싶어요\", \"신분증을 주시고 이 종이에 이름을 써 주세요\"는 돈을 맡기고 찾는 곳에서 하는 말입니다. 약국, 도서관, 옷 가게에서는 통장을 만들지 않습니다.",
    "en": "\"통장을 새로 만들고 싶어요\" (I want to open a new passbook) and \"신분증을 주시고 이 종이에 이름을 써 주세요\" (Give me your ID and write your name on this paper) are said where people deposit and withdraw money. You cannot open an account at a pharmacy, library or clothing store.",
@@ -133,10 +129,9 @@
  },
  {
   "type": "place_infer",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 5,
   "lines": [
    {
     "who": "남",
@@ -165,10 +160,9 @@
  },
  {
   "type": "next_line",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 6,
   "lines": [
    {
     "who": "여",
@@ -182,11 +176,11 @@
   "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
   "opts": [
    "저는 한국 사람이에요.",
-   "학교 앞 식당이에요.",
+   "열두 시 반이 좋겠어요.",
    "어제 먹었어요.",
-   "열두 시 반이 좋겠어요."
+   "학교 앞 식당이에요."
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"몇 시에 만날까요?\"라고 물었으므로 시간을 말하는 \"열두 시 반이 좋겠어요\"가 알맞은 대답입니다. 다른 보기는 장소, 지난 일, 국적을 말해서 질문과 맞지 않습니다.",
    "en": "The man asked \"몇 시에 만날까요?\" (What time shall we meet?), so \"열두 시 반이 좋겠어요\" (Twelve thirty would be good), which gives a time, is the fitting reply. The others talk about a place, a past event or nationality, so they do not answer the question.",
@@ -197,10 +191,9 @@
  },
  {
   "type": "next_line",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 7,
   "lines": [
    {
     "who": "여",
@@ -218,11 +211,11 @@
   "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
   "opts": [
    "내일 오후에 갈 거예요.",
-   "우표를 사고 싶어요.",
+   "저기 사거리에서 오른쪽으로 가세요.",
    "삼십 분쯤 걸려요.",
-   "저기 사거리에서 오른쪽으로 가세요."
+   "우표를 사고 싶어요."
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "여자가 \"어떻게 가야 해요?\"라고 길을 물었으므로 \"사거리에서 오른쪽으로 가세요\"처럼 가는 방법을 알려 주어야 합니다. 갈 시간, 사고 싶은 물건, 걸리는 시간은 길을 묻는 질문의 대답이 아닙니다.",
    "en": "The woman asked the way with \"어떻게 가야 해요?\" (How do I get there?), so the man should give directions like \"사거리에서 오른쪽으로 가세요\" (Turn right at the intersection). When she is asking for directions, a future time, something to buy, or a duration is not a proper answer.",
@@ -233,10 +226,9 @@
  },
  {
   "type": "next_line",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 8,
   "lines": [
    {
     "who": "남",
@@ -269,10 +261,9 @@
  },
  {
   "type": "next_line",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 9,
   "lines": [
    {
     "who": "남",
@@ -286,11 +277,11 @@
   "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
   "opts": [
    "아니요, 저는 파란색을 좋아해요.",
-   "네, 어제 샀어요.",
    "네, 저쪽 탈의실에서 입어 보세요.",
+   "네, 어제 샀어요.",
    "아니요, 지금 입고 있어요."
   ],
-  "ans": 2,
+  "ans": 1,
   "ex": {
    "ko": "여자가 \"입어 봐도 돼요?\"라고 허락을 구했으므로 \"저쪽 탈의실에서 입어 보세요\"라고 허락하고 안내하는 말이 알맞습니다. 다른 보기는 좋아하는 색, 산 시간, 지금 입은 상태를 말해서 질문과 맞지 않습니다.",
    "en": "The woman asked permission with \"입어 봐도 돼요?\" (May I try it on?), so \"저쪽 탈의실에서 입어 보세요\" (Please try it on in the fitting room over there) is the natural reply that gives permission and directs her. The others talk about a favorite color, a purchase time or what she is wearing now, so they do not match the question.",
@@ -301,10 +292,9 @@
  },
  {
   "type": "next_line",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 10,
   "lines": [
    {
     "who": "여",
@@ -318,11 +308,11 @@
   "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
   "opts": [
    "저는 열 시에 일어나요.",
-   "지난주에 받았어요.",
+   "따뜻한 장갑이 갖고 싶어요.",
    "우리 집에서 해요.",
-   "따뜻한 장갑이 갖고 싶어요."
+   "지난주에 받았어요."
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"선물로 뭘 받고 싶어요?\"라고 물었으므로 갖고 싶은 물건을 말하는 \"따뜻한 장갑이 갖고 싶어요\"가 알맞습니다. 다른 보기는 지난 일, 장소, 일어나는 시간을 말해서 질문과 맞지 않습니다.",
    "en": "The man asked \"선물로 뭘 받고 싶어요?\" (What would you like as a present?), so \"따뜻한 장갑이 갖고 싶어요\" (I'd like warm gloves), which names a wanted item, is the right answer. The others speak about a past event, a place or a wake-up time and do not fit.",
@@ -333,10 +323,9 @@
  },
  {
   "type": "next_action",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 11,
   "lines": [
    {
     "who": "여",
@@ -350,11 +339,11 @@
   "stem": "남자는 이제 무엇을 하겠습니까?",
   "opts": [
    "회의실에 간다.",
-   "커피를 산다.",
    "자료를 인쇄한다.",
+   "커피를 산다.",
    "집에 간다."
   ],
-  "ans": 2,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"인쇄를 아직 못 했어요. 지금 바로 해 올게요\"라고 했으므로 먼저 자료를 인쇄할 것입니다. 회의실에 가는 것은 그 다음이고, 커피를 사거나 집에 간다는 말은 없습니다.",
    "en": "The man said \"인쇄를 아직 못 했어요. 지금 바로 해 올게요\" (I haven't printed yet. I'll go do it right now), so he will print the materials first. Going to the meeting room comes after that, and nothing is said about buying coffee or going home.",
@@ -365,10 +354,9 @@
  },
  {
   "type": "next_action",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 12,
   "lines": [
    {
     "who": "남",
@@ -401,10 +389,9 @@
  },
  {
   "type": "next_action",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 13,
   "lines": [
    {
     "who": "해설",
@@ -414,11 +401,11 @@
   "stem": "이 방송을 들은 사람은 이제 무엇을 해야 합니까?",
   "opts": [
    "표를 산다.",
-   "공연장 밖으로 나간다.",
+   "자기 자리에 앉는다.",
    "사진을 찍는다.",
-   "자기 자리에 앉는다."
+   "공연장 밖으로 나간다."
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "방송에서 \"불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다\"라고 했으므로 자기 자리에 앉아야 합니다. 공연이 곧 시작되므로 표를 사거나 밖으로 나가거나 사진을 찍으라는 말은 없습니다.",
    "en": "The announcement says \"불이 꺼지기 전에 자리를 찾아서 앉으시기 바랍니다\" (Please find your seat and sit before the lights go out), so people must sit in their own seats. The show is about to start, and nothing is said about buying tickets, going outside or taking photos.",
@@ -429,10 +416,9 @@
  },
  {
   "type": "next_action",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 14,
   "lines": [
    {
     "who": "남",
@@ -449,12 +435,12 @@
   ],
   "stem": "남자는 이제 무엇을 하겠습니까?",
   "opts": [
-   "자리를 찾는다.",
    "팝콘을 산다.",
+   "자리를 찾는다.",
    "표를 산다.",
    "영화를 본다."
   ],
-  "ans": 0,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"저는 자리를 찾아 놓을게요\"라고 했으므로 자리를 찾을 것입니다. 팝콘은 \"제가 줄 설게요\"라고 한 여자가 사고, 영화는 십 분 뒤에 시작하므로 아직 보지 않습니다.",
    "en": "The man said \"저는 자리를 찾아 놓을게요\" (I'll find our seats), so he will look for seats. The woman who said \"제가 줄 설게요\" (I'll stand in line) will buy the popcorn, and the movie starts in ten minutes so he is not watching it yet.",
@@ -465,10 +451,9 @@
  },
  {
   "type": "next_action",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 15,
   "lines": [
    {
     "who": "여",
@@ -486,11 +471,11 @@
   "stem": "남자는 이제 무엇을 하겠습니까?",
   "opts": [
    "택배를 받는다.",
-   "집에 간다.",
    "경비실에 전화한다.",
+   "집에 간다.",
    "택배를 보낸다."
   ],
-  "ans": 2,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"경비실에 맡겨 달라고 전화할까요?\"라고 물었고 여자가 \"네, 부탁해요\"라고 했으므로 경비실에 전화할 것입니다. 집에 아무도 없어서 택배를 직접 받을 수 없고, 보내는 이야기도 아닙니다.",
    "en": "The man asked \"경비실에 맡겨 달라고 전화할까요?\" (Shall I call the guard office and ask them to keep it?) and the woman answered \"네, 부탁해요\" (Yes, please), so he will call the guard office. No one is home to receive the parcel directly, and nobody is sending one.",
@@ -501,10 +486,9 @@
  },
  {
   "type": "detail_match",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 16,
   "lines": [
    {
     "who": "여",
@@ -522,11 +506,11 @@
   "stem": "대화의 내용과 같은 것을 고르십시오.",
   "opts": [
    "남자는 혼자 이사합니다.",
-   "여자는 토요일에 도울 수 있습니다.",
+   "남자는 토요일 아침에 이사합니다.",
    "친구가 일요일에 이사합니다.",
-   "남자는 토요일 아침에 이사합니다."
+   "여자는 토요일에 도울 수 있습니다."
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"토요일 아침에 해요\"라고 했으므로 토요일 아침에 이사하는 것이 맞습니다. \"친구 두 명이 도와주기로 했어요\"라서 혼자가 아니고, 여자는 \"일요일에는\" 도울 수 있다고 했습니다.",
    "en": "The man said \"토요일 아침에 해요\" (I'm doing it Saturday morning), so he moves on Saturday morning. Since \"친구 두 명이 도와주기로 했어요\" (two friends will help), he is not alone, and the woman said she can help \"일요일에는\" (on Sunday).",
@@ -537,10 +521,9 @@
  },
  {
   "type": "detail_match",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 17,
   "lines": [
    {
     "who": "해설",
@@ -550,11 +533,11 @@
   "stem": "들은 내용과 같은 것을 고르십시오.",
   "opts": [
    "일요일에도 문을 엽니다.",
-   "토요일에는 문을 열지 않습니다.",
    "토요일에는 다섯 시에 문을 닫습니다.",
+   "토요일에는 문을 열지 않습니다.",
    "평일에는 오후 다섯 시에 문을 닫습니다."
   ],
-  "ans": 2,
+  "ans": 1,
   "ex": {
    "ko": "\"토요일에는 오후 다섯 시에 문을 닫고\"라고 했으므로 토요일 다섯 시에 닫는 것이 맞습니다. \"일요일은 쉽니다\"이고 평일에는 \"저녁 여덟 시까지\" 엽니다.",
    "en": "The announcement says \"토요일에는 오후 다섯 시에 문을 닫고\" (on Saturday it closes at five p.m.), so closing at five on Saturday is correct. It says \"일요일은 쉽니다\" (closed on Sunday) and on weekdays it is open \"저녁 여덟 시까지\" (until eight in the evening).",
@@ -565,10 +548,9 @@
  },
  {
   "type": "detail_match",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 18,
   "lines": [
    {
     "who": "남",
@@ -585,12 +567,12 @@
   ],
   "stem": "대화의 내용과 같은 것을 고르십시오.",
   "opts": [
-   "여자는 어제 모자를 샀습니다.",
    "여자는 모자를 만 원에 샀습니다.",
+   "여자는 어제 모자를 샀습니다.",
    "여자는 모자를 선물로 받았습니다.",
    "여자는 백화점에서 모자를 샀습니다."
   ],
-  "ans": 0,
+  "ans": 1,
   "ex": {
    "ko": "여자가 \"어제 시장에서 샀어요\"라고 했으므로 어제 모자를 산 것이 맞습니다. \"팔천 원에 샀어요\"라서 만 원이 아니고, 선물이 아니라 시장에서 샀습니다.",
    "en": "The woman said \"어제 시장에서 샀어요\" (I bought it yesterday at the market), so buying the hat yesterday is correct. She paid \"팔천 원\" (eight thousand won), not ten thousand, and she bought it herself at a market, not at a department store or as a gift.",
@@ -601,10 +583,9 @@
  },
  {
   "type": "detail_match",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 19,
   "lines": [
    {
     "who": "여",
@@ -637,10 +618,9 @@
  },
  {
   "type": "detail_match",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 20,
   "lines": [
    {
     "who": "남",
@@ -654,11 +634,11 @@
   "stem": "대화의 내용과 같은 것을 고르십시오.",
   "opts": [
    "여자는 저녁에 수업을 듣습니다.",
-   "남자는 월요일에 수업을 듣습니다.",
+   "남자는 일주일에 두 번 수업을 듣습니다.",
    "두 사람은 같은 시간에 수업을 듣습니다.",
-   "남자는 일주일에 두 번 수업을 듣습니다."
+   "남자는 월요일에 수업을 듣습니다."
   ],
-  "ans": 3,
+  "ans": 1,
   "ex": {
    "ko": "남자가 \"화요일과 목요일에 들어요\"라고 했으므로 일주일에 두 번 수업을 듣는 것이 맞습니다. 여자는 \"아침 열 시\"에 월요일에 듣고, 남자는 \"저녁 일곱 시\"라서 두 사람의 시간은 다릅니다.",
    "en": "The man said \"화요일과 목요일에 들어요\" (I take it on Tuesday and Thursday), so he has class twice a week. The woman's class is on Monday at \"아침 열 시\" (ten in the morning) and his is at \"저녁 일곱 시\" (seven in the evening), so their times differ.",
@@ -669,10 +649,9 @@
  },
  {
   "type": "main_idea",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 21,
   "lines": [
    {
     "who": "여",
@@ -690,11 +669,11 @@
   "stem": "여자의 중심 생각으로 알맞은 것을 고르십시오.",
   "opts": [
    "운동은 시간이 많을 때 해야 합니다.",
-   "짧게라도 꾸준히 운동하는 것이 중요합니다.",
+   "걷기보다 달리기가 더 좋습니다.",
    "아침에는 운동을 하면 안 됩니다.",
-   "걷기보다 달리기가 더 좋습니다."
+   "짧게라도 꾸준히 운동하는 것이 중요합니다."
   ],
-  "ans": 1,
+  "ans": 3,
   "ex": {
    "ko": "여자는 \"짧게라도 꾸준히 하는 게 중요해요\"라고 말했으므로 짧게라도 꾸준히 운동하는 것이 중심 생각입니다. 시간이 많을 때만 하라거나 달리기가 더 좋다는 말은 없고, 아침에 걷는 것을 권하고 있습니다.",
    "en": "The woman said \"짧게라도 꾸준히 하는 게 중요해요\" (Even if it's short, doing it steadily is important), so her main idea is to exercise steadily even briefly. She never says to exercise only when there is plenty of time or that running is better, and she in fact recommends walking in the morning.",
@@ -705,10 +684,9 @@
  },
  {
   "type": "main_idea",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 22,
   "lines": [
    {
     "who": "남",
@@ -725,12 +703,12 @@
   ],
   "stem": "남자의 중심 생각으로 알맞은 것을 고르십시오.",
   "opts": [
-   "물건을 사기 전에 후기를 확인하는 것이 좋습니다.",
+   "물건은 직접 만들어야 합니다.",
    "물건은 비싼 것을 사야 합니다.",
    "후기는 믿으면 안 됩니다.",
-   "물건은 직접 만들어야 합니다."
+   "물건을 사기 전에 후기를 확인하는 것이 좋습니다."
   ],
-  "ans": 0,
+  "ans": 3,
   "ex": {
    "ko": "남자는 \"물건을 사기 전에 꼭 후기를 읽어요\", \"읽어 보면 도움이 돼요\"라고 했으므로 사기 전에 후기를 확인하는 것이 좋다는 것이 중심 생각입니다. 비싼 물건이나 직접 만들기에 대한 말은 없고, 후기를 믿지 말라는 것은 남자가 아니라 반대 의견입니다.",
    "en": "The man said \"물건을 사기 전에 꼭 후기를 읽어요\" (I always read reviews before buying) and \"읽어 보면 도움이 돼요\" (reading them helps), so his main idea is that checking reviews before buying is good. He says nothing about expensive goods or making things yourself, and not trusting reviews is the opposite of his view.",
@@ -741,10 +719,9 @@
  },
  {
   "type": "main_idea",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 23,
   "lines": [
    {
     "who": "해설",
@@ -769,10 +746,9 @@
  },
  {
   "type": "main_idea",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 24,
   "lines": [
    {
     "who": "남",
@@ -791,10 +767,10 @@
   "opts": [
    "발표는 하지 않는 것이 좋습니다.",
    "발표 자료는 짧을수록 좋습니다.",
-   "충분히 연습하면 자신감이 생깁니다.",
-   "발표는 거울 앞에서 해야 합니다."
+   "발표는 거울 앞에서 해야 합니다.",
+   "충분히 연습하면 자신감이 생깁니다."
   ],
-  "ans": 2,
+  "ans": 3,
   "ex": {
    "ko": "여자는 \"많이 연습하면 자신감이 생겨요\"라고 했으므로 충분히 연습하면 자신감이 생긴다는 것이 중심 생각입니다. 발표를 하지 말라거나 자료가 짧을수록 좋다는 말은 없고, 거울 앞은 연습 방법의 하나일 뿐입니다.",
    "en": "The woman said \"많이 연습하면 자신감이 생겨요\" (If you practice a lot, you gain confidence), so her main idea is that enough practice builds confidence. She never says to avoid presenting or that shorter materials are better, and the mirror is only one way to practice.",
@@ -805,10 +781,9 @@
  },
  {
   "type": "main_idea",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 25,
   "lines": [
    {
     "who": "해설",
@@ -817,12 +792,12 @@
   ],
   "stem": "이 이야기의 중심 생각으로 알맞은 것을 고르십시오.",
   "opts": [
-   "작은 실천도 모두가 하면 환경에 도움이 됩니다.",
+   "환경 문제는 해결할 수 없습니다.",
    "장바구니는 값이 비쌉니다.",
    "쓰레기는 집에서 버려야 합니다.",
-   "환경 문제는 해결할 수 없습니다."
+   "작은 실천도 모두가 하면 환경에 도움이 됩니다."
   ],
-  "ans": 0,
+  "ans": 3,
   "ex": {
    "ko": "\"작은 일이지만 모두가 하면 환경에 큰 도움이 돼요\"라는 말이 중심 생각입니다. 장바구니 가격, 쓰레기를 버리는 장소, 해결할 수 없다는 내용은 나오지 않습니다.",
    "en": "The line \"작은 일이지만 모두가 하면 환경에 큰 도움이 돼요\" (It is a small thing, but if everyone does it, it greatly helps the environment) is the main idea. The price of shopping bags, where to throw trash, and the claim that the problem cannot be solved are never mentioned.",
@@ -833,10 +808,9 @@
  },
  {
   "type": "situation",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 26,
   "lines": [
    {
     "who": "여",
@@ -853,12 +827,12 @@
   ],
   "stem": "남자는 왜 전화했습니까?",
   "opts": [
-   "식당 자리를 예약하려고",
+   "일자리를 구하려고",
    "길을 물어보려고",
    "메뉴를 바꾸려고",
-   "일자리를 구하려고"
+   "식당 자리를 예약하려고"
   ],
-  "ans": 0,
+  "ans": 3,
   "ex": {
    "ko": "남자가 \"내일 저녁 일곱 시에 네 명 자리가 있어요?\"라고 물었고 여자가 \"성함을 말씀해 주세요\"라고 했으므로 자리를 예약하려는 전화입니다. 길, 메뉴, 일자리에 대한 말은 나오지 않습니다.",
    "en": "The man asked \"내일 저녁 일곱 시에 네 명 자리가 있어요?\" (Do you have a table for four tomorrow at seven?) and the woman said \"성함을 말씀해 주세요\" (Please tell me your name), so he is calling to reserve a table. Directions, the menu and a job are never mentioned.",
@@ -869,10 +843,9 @@
  },
  {
   "type": "situation",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 27,
   "lines": [
    {
     "who": "해설",
@@ -882,11 +855,11 @@
   "stem": "이 방송을 하는 이유는 무엇입니까?",
   "opts": [
    "주차 요금을 알리려고",
-   "차 주인에게 차를 살펴보라고 부탁하려고",
+   "주차장 문을 닫는다고 알리려고",
    "새 차를 소개하려고",
-   "주차장 문을 닫는다고 알리려고"
+   "차 주인에게 차를 살펴보라고 부탁하려고"
   ],
-  "ans": 1,
+  "ans": 3,
   "ex": {
    "ko": "\"하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다\"라고 했으므로 차 주인에게 차를 살펴보라고 부탁하는 방송입니다. 요금, 새 차, 주차장 문 닫는 시간은 말하지 않았습니다.",
    "en": "The announcement says \"하얀색 차 한 대의 불이 켜져 있습니다. 차 주인께서는 확인해 주시기 바랍니다\" (The lights of one white car are on. Will the owner please check), so it asks the owner to look at the car. Fees, a new car and closing time are not mentioned.",
@@ -897,10 +870,9 @@
  },
  {
   "type": "situation",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 28,
   "lines": [
    {
     "who": "남",
@@ -914,11 +886,11 @@
   "stem": "남자는 무엇을 하고 있습니까?",
   "opts": [
    "칭찬하고 있습니다.",
-   "사과하고 있습니다.",
+   "부탁하고 있습니다.",
    "거절하고 있습니다.",
-   "부탁하고 있습니다."
+   "사과하고 있습니다."
   ],
-  "ans": 1,
+  "ans": 3,
   "ex": {
    "ko": "남자가 \"미안해요. 많이 기다렸지요?\"라고 하며 늦은 이유를 설명하고 있으므로 사과하는 상황입니다. 칭찬, 거절, 부탁하는 말은 없고 여자도 \"괜찮아요\"라고 받아 줍니다.",
    "en": "The man says \"미안해요. 많이 기다렸지요?\" (I'm sorry. Did you wait long?) and explains why he was late, so he is apologizing. There is no praise, refusal or request, and the woman accepts it with \"괜찮아요\" (It's okay).",
@@ -929,10 +901,9 @@
  },
  {
   "type": "situation",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 29,
   "lines": [
    {
     "who": "여",
@@ -947,10 +918,10 @@
   "opts": [
    "신발을 수리하러 왔습니다.",
    "신발 값을 깎으러 왔습니다.",
-   "신발을 교환하러 왔습니다.",
-   "신발을 선물하러 왔습니다."
+   "신발을 선물하러 왔습니다.",
+   "신발을 교환하러 왔습니다."
   ],
-  "ans": 2,
+  "ans": 3,
   "ex": {
    "ko": "여자가 \"어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?\"라고 했고 남자가 영수증을 물으므로 신발을 교환하러 온 것입니다. 수리, 값 깎기, 선물에 대한 말은 없습니다.",
    "en": "The woman said \"어제 산 신발인데 발이 아파요. 한 치수 큰 걸로 다시 받을 수 있어요?\" (I bought these shoes yesterday and they hurt. Can I get one size bigger?) and the man asks for the receipt, so she came to exchange the shoes. Repair, bargaining and gifts are not mentioned.",
@@ -961,10 +932,9 @@
  },
  {
   "type": "situation",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "listen",
+  "no": 30,
   "lines": [
    {
     "who": "해설",

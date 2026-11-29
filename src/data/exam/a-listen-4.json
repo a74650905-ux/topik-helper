@@ -1,0 +1,358 @@
+[
+ {
+  "id": "a-l-31",
+  "tier": "a",
+  "area": "listen",
+  "no": 31,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "지난해 미술관 관람객은 32만 명이었는데, 올해는 8월까지 이미 30만 명을 넘었습니다. 다만 20대 관람객은 오히려 줄었습니다."
+   },
+   {
+    "who": "여",
+    "text": "그럼 전체적으로는 늘었다고 볼 수 있겠네요?"
+   },
+   {
+    "who": "남",
+    "text": "그렇습니다. 하지만 젊은 층을 위한 프로그램이 필요해 보입니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "20대 관람객이 늘었다.",
+   "지난해 관람객은 30만 명이었다.",
+   "올해는 8월까지 30만 명을 넘었다.",
+   "미술관은 프로그램을 줄일 계획이다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "올해는 8월까지 30만 명을 넘었다고 했으므로 그 내용이 맞습니다. 20대는 줄었고 지난해는 32만 명이었으며, 젊은 층을 위한 프로그램이 필요하다고 했습니다.",
+   "en": "This year passed 300,000 by August, so that is correct. Visitors in their twenties fell, last year was 320,000, and new programmes for young visitors are needed.",
+   "ja": "今年は8月までに30万人を超えたのでその内容が合います。20代は減り、昨年は32万人で、若い層向けのプログラムが必要だと述べています。",
+   "zh": "今年到八月已超过三十万人，所以该项正确。二十多岁观众减少，去年是三十二万人，需要为年轻观众增加项目。",
+   "vi": "Năm nay đến tháng 8 đã vượt 300 nghìn nên ý đó đúng. Khách 20-30 tuổi giảm, năm ngoái là 320 nghìn, và cần chương trình cho người trẻ."
+  }
+ },
+ {
+  "id": "a-l-32",
+  "tier": "a",
+  "area": "listen",
+  "no": 32,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "주문하신 의자가 파손되어 도착한 것 같습니다. 사진을 보내 주시면 바로 교환해 드리겠습니다."
+   },
+   {
+    "who": "남",
+    "text": "교환하면 언제쯤 받을 수 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "재고가 있어서 사흘 안에 보내 드립니다. 파손된 제품은 기사님이 가져갑니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "파손된 제품은 고객이 버려야 한다.",
+   "교환에는 일주일이 걸린다.",
+   "교환을 위해서는 사진이 필요하다.",
+   "교환은 불가능하다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "사진을 보내면 교환해 준다고 했으므로 그 내용이 맞습니다. 재고가 있어 사흘 안에 보내고, 파손된 제품은 기사님이 가져갑니다.",
+   "en": "Sending a photo enables the exchange, so that is correct. Stock is available and it ships within three days; the courier takes the damaged chair.",
+   "ja": "写真を送れば交換すると言ったのでその内容が合います。在庫があり3日以内に発送、壊れた製品は配達員が引き取ります。",
+   "zh": "发送照片就能换货，所以该项正确。有库存三天内发货，破损产品由配送员带走。",
+   "vi": "Gửi ảnh là có thể đổi nên ý đó đúng. Có hàng sẵn nên gửi trong ba ngày, hàng hỏng do nhân viên giao nhận mang đi."
+  }
+ },
+ {
+  "id": "a-l-33",
+  "tier": "a",
+  "area": "listen",
+  "no": 33,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "어제 경기에서 우리 팀은 전반에 두 점을 앞섰지만 후반에 세 점을 내줘서 졌습니다."
+   },
+   {
+    "who": "여",
+    "text": "주요 선수가 빠진 영향이 큰 것 같아요."
+   },
+   {
+    "who": "남",
+    "text": "맞습니다. 다음 경기에는 그 선수가 돌아온다고 합니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "우리 팀이 이겼다.",
+   "전반에 한 점을 앞섰다.",
+   "후반에 세 점을 내줬다.",
+   "주요 선수는 당분간 나오지 못한다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "후반에 세 점을 내줘서 졌다고 했으므로 그 내용이 맞습니다. 전반에는 두 점을 앞섰고, 그 선수는 다음 경기에 돌아옵니다.",
+   "en": "They conceded three goals in the second half and lost, so that is correct. They led by two at half-time, and the key player returns next match.",
+   "ja": "後半に3点を取られて負けたのでその内容が合います。前半は2点リードで、その選手は次の試合に戻ります。",
+   "zh": "下半场丢了三球而输，所以该项正确。上半场领先两球，那名球员下场比赛会回来。",
+   "vi": "Hiệp hai để thua ba bàn nên ý đó đúng. Hiệp một dẫn hai bàn, cầu thủ đó sẽ trở lại trận sau."
+  }
+ },
+ {
+  "id": "a-l-34",
+  "tier": "a",
+  "area": "listen",
+  "no": 34,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 집은 예약을 받지 않고, 오전 열한 시부터 대기 명단을 받습니다. 재료가 떨어지면 일찍 문을 닫기도 합니다."
+   },
+   {
+    "who": "남",
+    "text": "주차는 되나요?"
+   },
+   {
+    "who": "여",
+    "text": "가게 앞에 두 대만 댈 수 있습니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "예약을 미리 받는다.",
+   "재료가 떨어져도 문을 닫지 않는다.",
+   "오전 열한 시부터 대기 명단을 받는다.",
+   "주차장이 넓다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "오전 열한 시부터 대기 명단을 받는다고 했으므로 그 내용이 맞습니다. 예약은 받지 않고, 재료가 떨어지면 일찍 닫으며, 주차는 두 대만 가능합니다.",
+   "en": "A waiting list opens at eleven, so that is correct. No reservations, early closing when ingredients run out, and parking for only two cars.",
+   "ja": "午前11時から待ちリストを受け付けるのでその内容が合います。予約は不可、材料がなくなれば早く閉め、駐車は2台のみです。",
+   "zh": "上午十一点开始登记等位，所以该项正确。不接受预订，材料用完会提前关门，只能停两辆车。",
+   "vi": "Từ 11 giờ nhận danh sách chờ nên ý đó đúng. Không nhận đặt bàn, hết nguyên liệu thì đóng sớm, chỉ đỗ được hai xe."
+  }
+ },
+ {
+  "id": "a-l-35",
+  "tier": "a",
+  "area": "listen",
+  "no": 35,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이 보험은 병원비를 보장하지만 건강 검진은 포함되지 않습니다. 가입 후 90일이 지나야 보장이 시작됩니다."
+   },
+   {
+    "who": "여",
+    "text": "그전에 아프면 어떻게 됩니까?"
+   },
+   {
+    "who": "남",
+    "text": "그 기간에는 보장이 되지 않습니다. 이 점을 꼭 확인하세요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "건강 검진도 보장된다.",
+   "가입하면 바로 보장된다.",
+   "가입 후 90일이 지나야 보장이 시작된다.",
+   "병원비는 보장되지 않는다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "가입 후 90일이 지나야 보장이 시작된다고 했으므로 그 내용이 맞습니다. 병원비는 보장되지만 건강 검진은 포함되지 않습니다.",
+   "en": "Coverage starts 90 days after joining, so that is correct. Hospital costs are covered, but health check-ups are not.",
+   "ja": "加入後90日が過ぎてから保障が始まるのでその内容が合います。病院費は保障されますが健康診断は含まれません。",
+   "zh": "加入后满90天保障才开始，所以该项正确。住院费有保障，但不包括健康体检。",
+   "vi": "Sau 90 ngày kể từ khi tham gia mới bắt đầu bảo hiểm nên ý đó đúng. Chi phí bệnh viện được bảo hiểm nhưng không gồm khám sức khỏe."
+  }
+ },
+ {
+  "id": "a-l-36",
+  "tier": "a",
+  "area": "listen",
+  "no": 36,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "해설",
+    "text": "인공지능이 많은 일을 대신하게 되면서 일자리가 줄 것이라는 걱정이 큽니다."
+   },
+   {
+    "who": "해설",
+    "text": "그러나 역사를 보면 새로운 기술은 없앤 일만큼 새로운 일을 만들어 왔습니다."
+   },
+   {
+    "who": "해설",
+    "text": "중요한 것은 기술을 두려워하는 것이 아니라, 변화에 맞춰 배우고 적응하는 태도입니다."
+   }
+  ],
+  "stem": "중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "인공지능은 일자리를 없애기만 한다.",
+   "새로운 기술은 위험하므로 규제해야 한다.",
+   "기술 변화에 맞춰 배우고 적응하는 태도가 중요하다.",
+   "일자리 문제는 개인이 해결할 수 없다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "기술이 일자리를 없애는 것만이 아니라 새 일도 만든다며, 두려워하기보다 배우고 적응하는 태도가 중요하다고 했습니다. 규제나 개인의 무력함을 말하지 않았습니다.",
+   "en": "Technology both removes and creates jobs, and what matters is learning and adapting rather than fearing it. He neither calls for regulation nor says individuals are powerless.",
+   "ja": "技術は仕事をなくすだけでなく新たに作り、恐れるより学び適応する姿勢が大事だと言っています。規制や個人の無力さは述べていません。",
+   "zh": "技术不仅取代工作也创造新工作，重要的是学习并适应，而不是恐惧。没有说要管制，也没说个人无能为力。",
+   "vi": "Công nghệ vừa thay thế vừa tạo việc làm, quan trọng là học và thích nghi chứ không phải sợ hãi. Không nói cần quản lý hay cá nhân bất lực."
+  }
+ },
+ {
+  "id": "a-l-37",
+  "tier": "a",
+  "area": "listen",
+  "no": 37,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "해설",
+    "text": "도시의 기온이 주변 지역보다 높아지는 현상을 열섬 현상이라고 합니다."
+   },
+   {
+    "who": "해설",
+    "text": "콘크리트가 많고 녹지가 적은 탓이 큽니다. 낮 동안 데워진 건물과 도로가 밤에도 열을 내보내기 때문입니다."
+   },
+   {
+    "who": "해설",
+    "text": "나무를 심고 건물 옥상에 정원을 만드는 것만으로도 기온을 낮추는 데 도움이 됩니다."
+   }
+  ],
+  "stem": "무엇에 대한 이야기입니까?",
+  "opts": [
+   "건물을 짓는 순서",
+   "농촌 인구가 줄어드는 이유",
+   "도시의 열섬 현상과 해결 방법",
+   "여름철 에어컨 사용법"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "열섬 현상의 뜻과 원인, 나무와 옥상 정원 같은 해결 방법을 설명하고 있습니다. 인구 이동이나 건축 순서, 에어컨 사용법이 아닙니다.",
+   "en": "It explains what the urban heat island is, why it happens, and remedies such as trees and rooftop gardens. It is not about migration, building order or air conditioners.",
+   "ja": "ヒートアイランド現象の意味と原因、木や屋上庭園といった対策を説明しています。人口移動・建築順序・エアコンの使い方ではありません。",
+   "zh": "说明城市热岛现象的含义、原因，以及植树、屋顶花园等解决办法。不是人口流动、施工顺序或空调使用法。",
+   "vi": "Nội dung giải thích hiện tượng đảo nhiệt đô thị, nguyên nhân và cách khắc phục như trồng cây, vườn trên mái. Không phải di cư, thứ tự xây dựng hay cách dùng điều hòa."
+  }
+ },
+ {
+  "id": "a-l-38",
+  "tier": "a",
+  "area": "listen",
+  "no": 38,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "해설",
+    "text": "우리는 종종 필요하지 않은 물건을 사고 나서 후회합니다. 광고가 만든 이미지에 끌리기 때문입니다."
+   },
+   {
+    "who": "해설",
+    "text": "물건을 사기 전에 일주일만 기다려 보면 정말 필요한지 판단하기 쉬워집니다."
+   }
+  ],
+  "stem": "중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "광고는 항상 정확한 정보를 준다.",
+   "물건을 살 때는 값을 비교하지 않는 것이 좋다.",
+   "충동구매를 줄이려면 시간을 두고 판단해야 한다.",
+   "후회하지 않으려면 물건을 빨리 사야 한다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "사기 전에 일주일을 기다려 정말 필요한지 판단하자고 했으므로 시간을 두고 판단해야 한다는 것이 중심 생각입니다. 광고를 신뢰하거나 빨리 사라는 말은 없습니다.",
+   "en": "Waiting a week before buying helps you judge whether you need it, so judging with time is the main idea. He does not trust ads or advise buying fast.",
+   "ja": "買う前に1週間待って本当に必要か判断しようと言っているので、時間を置いて判断することが中心です。広告を信頼する・早く買うとは言っていません。",
+   "zh": "他建议买之前等一周，判断是否真的需要，所以中心是花时间判断。没有说信任广告或快点买。",
+   "vi": "Chờ một tuần trước khi mua giúp đánh giá có thật cần không, nên ý chính là cần thời gian để quyết định. Không nói tin quảng cáo hay mua nhanh."
+  }
+ },
+ {
+  "id": "a-l-39",
+  "tier": "a",
+  "area": "listen",
+  "no": 39,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "해설",
+    "text": "이주 배경 학생들이 학교에서 한국어를 배우는 데 어려움을 겪는 경우가 많습니다."
+   },
+   {
+    "who": "해설",
+    "text": "그런데 또래 친구들과 어울리면서 자연스럽게 익히는 경우도 많습니다."
+   },
+   {
+    "who": "해설",
+    "text": "교실에서의 수업만큼 친구 관계도 언어 학습에 중요하다는 뜻입니다."
+   }
+  ],
+  "stem": "중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "이주 배경 학생은 한국어를 배울 필요가 없다.",
+   "교실 수업만으로 충분하다.",
+   "친구 관계도 언어 학습에 중요하다.",
+   "또래 친구와 어울리지 않는 것이 좋다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "친구들과 어울리며 자연스럽게 익히는 경우가 많다며 교실 수업만큼 친구 관계도 중요하다고 했습니다. 한국어가 필요 없다거나 교실 수업만으로 충분하다는 말은 없습니다.",
+   "en": "Many learn naturally by mixing with friends, so friendships matter as much as class. He never says Korean is unnecessary or class alone is enough.",
+   "ja": "友達と過ごしながら自然に身につく場合も多く、授業と同じくらい友人関係も大事だと言っています。韓国語が不要・授業だけで十分とは言っていません。",
+   "zh": "很多人在和同龄朋友相处中自然学会，所以朋友关系和课堂一样重要。没有说不需要学韩语或只靠课堂就够。",
+   "vi": "Nhiều em học tự nhiên khi chơi với bạn, nên quan hệ bạn bè quan trọng như lớp học. Không nói không cần học tiếng Hàn hay chỉ lớp học là đủ."
+  }
+ },
+ {
+  "id": "a-l-40",
+  "tier": "a",
+  "area": "listen",
+  "no": 40,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "해설",
+    "text": "일을 오래 하는 것이 항상 좋은 결과를 만드는 것은 아닙니다."
+   },
+   {
+    "who": "해설",
+    "text": "짧게라도 쉬는 시간을 가지면 집중력이 오히려 높아집니다."
+   },
+   {
+    "who": "해설",
+    "text": "최근 연구에서는 하루에 몇 번 짧은 휴식을 취한 사람들이 업무를 더 빨리 끝냈다고 합니다."
+   }
+  ],
+  "stem": "중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "일은 오래 할수록 좋다.",
+   "휴식은 시간 낭비이다.",
+   "짧은 휴식이 집중력과 업무 효율을 높인다.",
+   "연구 결과는 믿을 수 없다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "짧게라도 쉬면 집중력이 높아지고 업무를 더 빨리 끝냈다는 연구 결과를 들며 휴식의 효과를 말하고 있습니다. 오래 일할수록 좋다거나 휴식이 낭비라는 말은 없습니다.",
+   "en": "Short breaks raise concentration and helped people finish faster in the cited study, so breaks help performance. He does not say long hours are better or breaks are wasted time.",
+   "ja": "短い休憩でも集中力が上がり仕事が早く終わったという研究を挙げ、休憩の効果を述べています。長く働くほど良い・休憩は無駄とは言っていません。",
+   "zh": "他引用短休能提高专注、更快完成工作的研究，说明休息的效果。没有说工作越久越好或休息是浪费。",
+   "vi": "Nghỉ ngắn giúp tăng tập trung và hoàn thành nhanh hơn theo nghiên cứu, nên nghỉ ngơi có ích. Không nói làm lâu tốt hơn hay nghỉ là lãng phí."
+  }
+ }
+]

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "a-l-11",
+  "tier": "a",
+  "area": "listen",
+  "no": 11,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 주 금요일까지 제출해야 하는데 자료가 아직 덜 모였어요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 제가 지난해 자료를 찾아서 정리해 둘게요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "지난해 자료를 찾아 정리한다.",
+   "보고서를 제출한다.",
+   "회의를 취소한다.",
+   "남자에게 자료를 부탁한다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 지난해 자료를 찾아 정리하겠다고 했으므로 그 일을 할 것입니다. 보고서 제출은 자료가 모인 뒤의 일이고, 회의 취소나 부탁에 대한 말은 없습니다.",
+   "en": "She said she would find and organize last year's data, so she will do that. Submission comes after the data is gathered; nothing is said about cancelling or asking him.",
+   "ja": "昨年の資料を探して整理すると言ったのでそうします。提出は資料がそろった後のことで、中止や依頼の話はありません。",
+   "zh": "她说会找出并整理去年的资料，所以会做这件事。提交是资料齐了以后的事，没有说取消或拜托他。",
+   "vi": "Cô ấy nói sẽ tìm và sắp xếp tài liệu năm ngoái nên sẽ làm việc đó. Nộp là việc sau khi có tài liệu, không nói hủy hay nhờ anh ấy."
+  }
+ },
+ {
+  "id": "a-l-12",
+  "tier": "a",
+  "area": "listen",
+  "no": 12,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "여",
+    "text": "고객이 제품 설명이 너무 어렵다고 하셨어요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 쉬운 말로 바꿔서 다시 보내 드릴게요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "제품 설명을 쉬운 말로 고친다.",
+   "고객을 만나러 간다.",
+   "제품 값을 올린다.",
+   "설명서를 없앤다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 쉬운 말로 바꿔 다시 보내겠다고 했으므로 제품 설명을 고칠 것입니다. 고객을 만나거나 값을 올린다는 말은 없습니다.",
+   "en": "He said he would rewrite it in plain words and resend, so he will revise the product description. Nothing is said about visiting the customer or raising prices.",
+   "ja": "簡単な言葉に変えて送り直すと言ったので、製品説明を直します。客に会う・値上げの話はありません。",
+   "zh": "他说会改成简单的说法再发过去，所以会修改产品说明。没有说去见客户或涨价。",
+   "vi": "Anh ấy nói sẽ đổi sang lời đơn giản và gửi lại, nên sẽ sửa mô tả sản phẩm. Không nói gặp khách hay tăng giá."
+  }
+ },
+ {
+  "id": "a-l-13",
+  "tier": "a",
+  "area": "listen",
+  "no": 13,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "회의실이 갑자기 공사 중이라 오늘 회의를 쓸 수 없대요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 온라인으로 진행하는 게 어떨까요? 제가 링크를 만들게요."
+   },
+   {
+    "who": "남",
+    "text": "좋습니다. 참석자들에게도 미리 알려 주세요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "온라인 회의 링크를 만든다.",
+   "회의를 다음 달로 미룬다.",
+   "회의실 공사를 알아본다.",
+   "참석자를 줄인다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 링크를 만들겠다고 했으므로 온라인 회의 링크를 만들 것입니다. 공사를 알아보거나 회의를 미룬다는 말은 없습니다.",
+   "en": "She said she would create the link, so she will set up the online meeting. Nothing is said about checking the construction or postponing.",
+   "ja": "リンクを作ると言ったので、オンライン会議のリンクを作ります。工事の確認や延期の話はありません。",
+   "zh": "她说会创建链接，所以会建线上会议链接。没有说了解施工或推迟会议。",
+   "vi": "Cô ấy nói sẽ tạo link nên sẽ lập link họp trực tuyến. Không nói tìm hiểu thi công hay hoãn họp."
+  }
+ },
+ {
+  "id": "a-l-14",
+  "tier": "a",
+  "area": "listen",
+  "no": 14,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "다음 주에 학회 발표를 해야 하는데 논문 심사 결과가 아직 안 나왔어요."
+   },
+   {
+    "who": "여",
+    "text": "결과와 상관없이 발표 자료는 미리 만들어 두는 게 좋아요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "발표 자료를 만든다.",
+   "학회에 가지 않는다.",
+   "심사 결과를 기다리기만 한다.",
+   "논문을 다시 쓴다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 발표 자료를 미리 만들어 두라고 했으므로 남자는 발표 자료를 만들 것입니다. 논문을 다시 쓰거나 학회에 가지 않는다는 말은 없습니다.",
+   "en": "She advises preparing the presentation materials in advance, so he will make them. Nothing is said about rewriting the paper or skipping the conference.",
+   "ja": "発表資料を先に作っておくよう言われたので、男性は発表資料を作ります。論文を書き直す・学会に行かない話はありません。",
+   "zh": "她建议先把发表资料做好，所以男人会去做发表资料。没有说重写论文或不参加会议。",
+   "vi": "Cô ấy khuyên chuẩn bị tài liệu trình bày trước, nên anh ấy sẽ làm tài liệu. Không nói viết lại bài hay không dự hội thảo."
+  }
+ },
+ {
+  "id": "a-l-15",
+  "tier": "a",
+  "area": "listen",
+  "no": 15,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 달 예산이 거의 다 써서 다음 주 행사 준비가 어렵습니다."
+   },
+   {
+    "who": "여",
+    "text": "그럼 작년에 쓴 물품 중에 다시 쓸 수 있는 게 있는지 확인해 볼게요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "재사용할 수 있는 물품을 확인한다.",
+   "행사를 취소한다.",
+   "예산을 더 요청한다.",
+   "물품을 새로 산다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 작년 물품 중 다시 쓸 수 있는 것을 확인하겠다고 했으므로 그 일을 할 것입니다. 행사 취소나 예산 요청, 새 물품 구입에 대한 말은 없습니다.",
+   "en": "She said she would check last year's supplies for reusable items, so she will do that. Nothing is said about cancelling, requesting budget or buying new items.",
+   "ja": "昨年の物品で再利用できるものを確認すると言ったのでそうします。中止・予算要求・新規購入の話はありません。",
+   "zh": "她说会确认去年物品中能再利用的，所以会去做。没有说取消活动、申请预算或买新物品。",
+   "vi": "Cô ấy nói sẽ kiểm tra đồ năm ngoái xem có thể dùng lại, nên sẽ làm. Không nói hủy sự kiện, xin ngân sách hay mua mới."
+  }
+ },
+ {
+  "id": "a-l-16",
+  "tier": "a",
+  "area": "listen",
+  "no": 16,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "여",
+    "text": "번역을 맡긴 업체에서 마감을 못 맞춘다고 연락이 왔어요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 다른 업체에 견적을 문의해 보고, 일정도 다시 조정하죠."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "다른 업체에 견적을 문의한다.",
+   "여자에게 일을 맡긴다.",
+   "번역 업체를 고소한다.",
+   "번역을 직접 한다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 다른 업체에 견적을 문의하겠다고 했으므로 그 일을 할 것입니다. 번역을 직접 하거나 업체를 고소한다는 말은 없습니다.",
+   "en": "He said he would ask other companies for quotes, so he will do that. Nothing is said about translating himself or suing the agency.",
+   "ja": "他の業者に見積もりを問い合わせると言ったのでそうします。自分で翻訳する・訴える話はありません。",
+   "zh": "他说会向其他公司询价，所以会去做。没有说自己翻译或起诉公司。",
+   "vi": "Anh ấy nói sẽ hỏi báo giá công ty khác nên sẽ làm. Không nói tự dịch hay kiện công ty."
+  }
+ },
+ {
+  "id": "a-l-17",
+  "tier": "a",
+  "area": "listen",
+  "no": 17,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 주말 행사에 참석하지 못하게 되었습니다. 표는 다른 분께 드려도 될까요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 괜찮습니다. 대신 표를 받으실 분의 이름을 알려 주세요."
+   }
+  ],
+  "stem": "남자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "참석이 어렵다고 알리려고",
+   "행사 표를 사려고",
+   "행사를 취소해 달라고 하려고",
+   "다른 사람을 소개하려고"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "행사에 참석하지 못하게 되었다고 말하고 있으므로 참석이 어렵다고 알리려는 것입니다. 표를 사려거나 행사를 취소해 달라는 말은 없습니다.",
+   "en": "He says he cannot attend the event, so he is informing them of that. He is not buying a ticket or asking to cancel the event.",
+   "ja": "行事に参加できなくなったと言っているので、参加が難しいと伝えるためです。票を買う・行事中止を頼む話はありません。",
+   "zh": "他说不能参加活动，是在告知自己难以参加。不是买票或要求取消活动。",
+   "vi": "Anh ấy nói không thể tham dự sự kiện, tức là báo việc khó tham dự. Không phải mua vé hay xin hủy sự kiện."
+  }
+ },
+ {
+  "id": "a-l-18",
+  "tier": "a",
+  "area": "listen",
+  "no": 18,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 프로젝트에서 저희 팀이 맡은 부분이 너무 많습니다. 업무를 좀 나눠 주실 수 있을까요?"
+   },
+   {
+    "who": "남",
+    "text": "그 부분은 검토해 보겠습니다. 다음 회의에서 결론을 말씀드리죠."
+   }
+  ],
+  "stem": "여자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "업무 조정을 요청하려고",
+   "프로젝트를 그만두려고",
+   "회의 일정을 바꾸려고",
+   "팀원을 칭찬하려고"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "팀이 맡은 일이 너무 많다며 업무를 나눠 달라고 요청하고 있으므로 업무 조정을 요청하려는 것입니다. 프로젝트를 그만두거나 회의 일정을 바꾸려는 말은 없습니다.",
+   "en": "She says her team has too much work and asks to divide it, so she is requesting an adjustment. She is not quitting or changing the meeting schedule.",
+   "ja": "チームの仕事が多すぎるので分担してほしいと頼んでいるので、業務調整を要請するためです。辞める・会議日程変更の話はありません。",
+   "zh": "她说团队承担太多，请求分担工作，是在要求调整业务。没有说退出项目或改会议日程。",
+   "vi": "Cô ấy nói nhóm nhận quá nhiều việc và xin chia bớt, tức là yêu cầu điều chỉnh công việc. Không nói bỏ dự án hay đổi lịch họp."
+  }
+ },
+ {
+  "id": "a-l-19",
+  "tier": "a",
+  "area": "listen",
+  "no": 19,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "남",
+    "text": "지난번에 주신 자료를 보고서에 인용하고 싶은데 출처를 어떻게 밝혀야 하는지 알려 주시겠습니까?"
+   },
+   {
+    "who": "여",
+    "text": "각주에 저자와 발행 연도를 적으시면 됩니다."
+   }
+  ],
+  "stem": "남자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "자료 인용 방법을 묻으려고",
+   "보고서를 대신 써 달라고 하려고",
+   "자료를 달라고 부탁하려고",
+   "출처를 숨기려고"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "자료를 인용할 때 출처를 어떻게 밝히는지 묻고 있으므로 인용 방법을 묻으려는 것입니다. 자료를 달라거나 출처를 숨기려는 말은 없습니다.",
+   "en": "He asks how to state the source when citing the material, so he is asking about citation practice. He is not requesting the data or hiding the source.",
+   "ja": "資料を引用するとき出典をどう示すか尋ねているので、引用方法を聞くためです。資料を求める・出典を隠す話はありません。",
+   "zh": "他问引用资料时如何标明出处，是在问引用方法。不是要资料或隐瞒出处。",
+   "vi": "Anh ấy hỏi cách ghi nguồn khi trích dẫn tài liệu, tức là hỏi cách trích dẫn. Không phải xin tài liệu hay giấu nguồn."
+  }
+ },
+ {
+  "id": "a-l-20",
+  "tier": "a",
+  "area": "listen",
+  "no": 20,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 달부터 주차비가 인상된다는 안내를 어제 받았습니다. 공지가 너무 늦은 것 같습니다."
+   },
+   {
+    "who": "남",
+    "text": "불편을 드려 죄송합니다. 다음부터는 미리 안내드리겠습니다."
+   }
+  ],
+  "stem": "여자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "안내가 늦은 점에 문제를 제기하려고",
+   "주차비를 깎아 달라고 하려고",
+   "주차장을 새로 만들려고",
+   "주차장 이용을 그만두려고"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "안내를 너무 늦게 받았다며 공지가 늦은 점을 지적하고 있으므로 문제를 제기하려는 것입니다. 값을 깎아 달라거나 이용을 그만두겠다는 말은 없습니다.",
+   "en": "She complains that notice came too late, so she is raising the issue. She is not asking for a discount or saying she will stop using the car park.",
+   "ja": "案内が遅すぎると指摘しているので、問題を提起するためです。値引きや利用中止の話はありません。",
+   "zh": "她说通知太晚，指出告知不及时，是在提出问题。没有要求降价或停止使用。",
+   "vi": "Cô ấy nói thông báo quá muộn, tức là nêu vấn đề. Không yêu cầu giảm giá hay ngừng sử dụng."
+  }
+ }
+]

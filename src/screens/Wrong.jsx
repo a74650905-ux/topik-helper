@@ -16,7 +16,7 @@ export default function WrongNotes() {
     .map((e) => ({ e, q: QUESTION_BY_ID[e.qid] }))
     .filter((x) => x.q);
   const types = Array.from(new Set(all.map((x) => x.q.type)));
-  let items = all.filter((x) => (lvl === 'all' ? true : x.e.level === Number(lvl)) && (type === 'all' ? true : x.q.type === type));
+  let items = all.filter((x) => (lvl === 'all' ? true : x.q.tier === lvl) && (type === 'all' ? true : x.q.type === type));
   items = items.sort((a, b) => (sort === 'recent' ? b.e.at - a.e.at : a.e.at - b.e.at));
 
   const startRetry = (list) => {
@@ -54,8 +54,9 @@ export default function WrongNotes() {
         <div className="seg" role="group" aria-label={t('filterLevel')}>
           {[
             ['all', t('filterAll')],
-            ['1', 'TOPIK I'],
-            ['2', 'TOPIK II'],
+            ['b', t('tier_b')],
+            ['i', t('tier_i')],
+            ['a', t('tier_a')],
           ].map(([v, label]) => (
             <button key={v} type="button" className="seg-btn" aria-pressed={lvl === v} onClick={() => setLvl(v)}>
               {label}

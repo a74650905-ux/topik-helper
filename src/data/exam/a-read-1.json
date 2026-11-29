@@ -1,0 +1,222 @@
+[
+ {
+  "id": "a-r-51",
+  "tier": "a",
+  "area": "read",
+  "no": 51,
+  "type": "vocab_blank",
+  "body": "정부의 규제가 시장의 자율성을 ( ) 않는다는 비판이 제기되었다.",
+  "opts": [
+   "참여하지",
+   "침해하지",
+   "유지하지",
+   "대체하지"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'자율성을 침해한다'는 자유를 제한한다는 뜻으로 비판의 내용에 맞습니다. '참여하다', '유지하다', '대체하다'는 자율성과 함께 쓰여 제한의 뜻을 만들지 못합니다.",
+   "en": "'침해하다' (infringe) fits the criticism that regulation limits freedom. The other verbs do not combine with '자율성' to mean restriction.",
+   "ja": "「자율성을侵害する」は自由を制限するという意味で批判の内容に合います。他の動詞は「자율성」と結びついて制限の意味になりません。",
+   "zh": "“침해하다”（侵害）表示限制自由，符合批评的内容。其他动词与“자율성”搭配不能表示限制。",
+   "vi": "'침해하다' (xâm phạm) hợp với lời chỉ trích rằng quy định hạn chế tự do. Các động từ còn lại không kết hợp với '자율성' để chỉ sự hạn chế."
+  }
+ },
+ {
+  "id": "a-r-52",
+  "tier": "a",
+  "area": "read",
+  "no": 52,
+  "type": "vocab_blank",
+  "body": "그 연구는 기존 이론의 한계를 ( ) 새로운 관점을 제시했다.",
+  "opts": [
+   "회피하며",
+   "보완하며",
+   "배제하며",
+   "단정하며"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "기존 이론의 부족한 부분을 채우고 새 관점을 제시했다는 뜻이므로 '보완하며'가 알맞습니다. '회피하며'와 '배제하며'는 한계를 다루지 않는다는 뜻이고, '단정하며'는 확정한다는 뜻입니다.",
+   "en": "'보완하며' (complementing) fits: the study fills gaps in the old theory and offers a new view. '회피' and '배제' mean avoiding or excluding the limits, and '단정' means asserting.",
+   "ja": "既存理論の不足部分を補い新しい観点を示したという意味なので「보완하며」（補完しながら）が合います。「회피」「배제」は限界を扱わない、「단정」は断定するという意味です。",
+   "zh": "意思是弥补既有理论的不足并提出新观点，所以“보완하며”（补充）合适。“회피”“배제”是不处理局限，“단정”是断定。",
+   "vi": "'보완하며' (bổ sung) là đúng: nghiên cứu lấp phần thiếu của lý thuyết cũ và đưa góc nhìn mới. '회피' và '배제' là né tránh hay loại trừ, '단정' là khẳng định."
+  }
+ },
+ {
+  "id": "a-r-53",
+  "tier": "a",
+  "area": "read",
+  "no": 53,
+  "type": "vocab_blank",
+  "body": "여러 부서의 ( ) 없는 결정은 현장에서 받아들여지기 어렵다.",
+  "opts": [
+   "반발",
+   "합의",
+   "추측",
+   "명령"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여러 부서가 의견을 모은 동의가 없으면 현장에서 받아들이기 어렵다는 뜻이므로 '합의'가 알맞습니다. '반발', '추측', '명령'은 부서 간 동의를 뜻하지 않습니다.",
+   "en": "'합의' (agreement) fits: a decision without agreement among departments is hard to accept in the field. The other nouns do not mean shared consent.",
+   "ja": "複数の部署の意見がまとまった同意がなければ現場で受け入れられないという意味なので「합의」（合意）が合います。他の名詞は部署間の同意を意味しません。",
+   "zh": "没有各部门达成的同意，决定就难以被现场接受，所以“합의”（合意）合适。其他名词不表示部门间的同意。",
+   "vi": "'합의' (đồng thuận) là đúng: quyết định không có sự đồng thuận giữa các phòng ban khó được chấp nhận. Các danh từ còn lại không chỉ sự đồng thuận."
+  }
+ },
+ {
+  "id": "a-r-54",
+  "tier": "a",
+  "area": "read",
+  "no": 54,
+  "type": "vocab_blank",
+  "body": "그는 실패를 ( ) 오히려 더 큰 성과를 이루었다.",
+  "opts": [
+   "탓하며",
+   "교훈 삼아",
+   "감추고",
+   "피하려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "실패에서 배워 더 큰 성과를 이루었다는 흐름이므로 '교훈 삼아'가 알맞습니다. '탓하며', '감추고', '피하려고'는 실패를 통해 발전했다는 의미를 만들지 못합니다.",
+   "en": "'교훈 삼아' (taking it as a lesson) fits the flow of learning from failure to achieve more. The others cannot express growth through failure.",
+   "ja": "失敗から学んで大きな成果を得た流れなので「교훈 삼아」（教訓にして）が合います。他の表現は失敗を通じた成長を表せません。",
+   "zh": "从失败中学习并取得更大成果，所以“교훈 삼아”（当作教训）合适。其他选项不能表达通过失败成长。",
+   "vi": "'교훈 삼아' (coi là bài học) hợp với mạch học từ thất bại để đạt thành tựu lớn hơn. Các cụm khác không diễn tả sự phát triển nhờ thất bại."
+  }
+ },
+ {
+  "id": "a-r-55",
+  "tier": "a",
+  "area": "read",
+  "no": 55,
+  "type": "vocab_blank",
+  "body": "이번 조사는 표본의 대표성이 ( ) 결과를 신뢰하기 어렵다.",
+  "opts": [
+   "확보되어",
+   "결여되어",
+   "증가하여",
+   "유지되어"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "대표성이 없어서 결과를 믿기 어렵다는 뜻이므로 '결여되어'가 알맞습니다. '확보되어', '유지되어'는 대표성이 갖추어졌다는 뜻이라 뒤의 내용과 모순됩니다.",
+   "en": "'결여되어' (lacking) fits because without representativeness the result is unreliable. '확보' and '유지' mean the sample is representative, contradicting the sentence.",
+   "ja": "代表性がなく結果を信頼しにくいという意味なので「결여되어」（欠けて）が合います。「확보」「유지」は代表性があるという意味で後半と矛盾します。",
+   "zh": "缺乏代表性所以结果难以相信，所以“결여되어”（缺乏）合适。“확보”“유지”表示具备代表性，与后半句矛盾。",
+   "vi": "'결여되어' (thiếu) là đúng vì thiếu tính đại diện thì kết quả khó tin. '확보' và '유지' nghĩa là có tính đại diện, trái với câu."
+  }
+ },
+ {
+  "id": "a-r-56",
+  "tier": "a",
+  "area": "read",
+  "no": 56,
+  "type": "vocab_blank",
+  "body": "환경 보호와 개발은 서로 ( ) 관계가 아니라는 주장도 있다.",
+  "opts": [
+   "동의하는",
+   "상충하는",
+   "유사한",
+   "무관한"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "환경 보호와 개발이 반드시 맞서는 것은 아니라는 주장이므로 '상충하는'이 알맞습니다. '동의하는', '유사한', '무관한'은 두 목표가 부딪친다는 뜻을 나타내지 못합니다.",
+   "en": "The claim is that conservation and development need not clash, so '상충하는' (conflicting) fits. The others do not express that the two goals collide.",
+   "ja": "環境保護と開発が必ずしも対立するわけではないという主張なので「상충하는」（相反する）が合います。他の語は二つの目標がぶつかる意味になりません。",
+   "zh": "主张环境保护与开发未必对立，所以“상충하는”（冲突的）合适。其他词不表示两个目标相撞。",
+   "vi": "Ý kiến cho rằng bảo vệ môi trường và phát triển không nhất thiết đối lập, nên '상충하는' (xung đột) là đúng. Các từ khác không chỉ sự va chạm giữa hai mục tiêu."
+  }
+ },
+ {
+  "id": "a-r-57",
+  "tier": "a",
+  "area": "read",
+  "no": 57,
+  "type": "vocab_blank",
+  "body": "그 회사는 위기를 ( ) 오히려 새로운 시장을 개척했다.",
+  "opts": [
+   "피해 가며",
+   "기회로 삼아",
+   "책임지며",
+   "예상하며"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "위기를 이용해 새 시장을 열었다는 뜻이므로 '기회로 삼아'가 알맞습니다. '피해 가며', '책임지며', '예상하며'는 위기를 발전의 계기로 만들었다는 의미를 나타내지 못합니다.",
+   "en": "'기회로 삼아' (turning it into an opportunity) fits: the crisis led to a new market. The others do not express using a crisis as a chance.",
+   "ja": "危機を活かして新市場を開いたという意味なので「기회로 삼아」（機会にして）が合います。他の表現は危機を発展の契機にした意味になりません。",
+   "zh": "把危机转为新市场的机会，所以“기회로 삼아”（当作机会）合适。其他选项不表示把危机变成契机。",
+   "vi": "'기회로 삼아' (biến thành cơ hội) là đúng: khủng hoảng dẫn đến thị trường mới. Các cụm khác không diễn tả việc lấy khủng hoảng làm cơ hội."
+  }
+ },
+ {
+  "id": "a-r-58",
+  "tier": "a",
+  "area": "read",
+  "no": 58,
+  "type": "vocab_blank",
+  "body": "이 제도의 ( ) 취지는 좋지만 시행 과정에서 문제가 드러났다.",
+  "opts": [
+   "철회",
+   "도입",
+   "보류",
+   "축소"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "제도를 새로 시작한 목적은 좋았지만 시행에 문제가 있었다는 뜻이므로 '도입'이 알맞습니다. '철회', '보류', '축소'는 제도를 없애거나 미루거나 줄인다는 뜻이라 취지와 어울리지 않습니다.",
+   "en": "'도입' (introduction) fits: the purpose of starting the system was good, but implementation had problems. Withdrawal, postponement or reduction do not match '취지' here.",
+   "ja": "制度を新しく始めた目的は良かったが施行に問題があったという意味なので「도입」（導入）が合います。「철회」「보류」「축소」は廃止・延期・縮小で趣旨と合いません。",
+   "zh": "新制度的目的虽好，但实施中出现问题，所以“도입”（引入）合适。“철회”“보류”“축소”是撤回、保留、缩小，与“취지”不搭。",
+   "vi": "'도입' (đưa vào) là đúng: mục đích ban hành tốt nhưng thực thi có vấn đề. '철회', '보류', '축소' là rút, hoãn hay thu hẹp, không hợp với '취지'."
+  }
+ },
+ {
+  "id": "a-r-59",
+  "tier": "a",
+  "area": "read",
+  "no": 59,
+  "type": "grammar_blank",
+  "body": "준비가 부족하면 실수가 생기( ) 마련이다.",
+  "opts": [
+   "게",
+   "기",
+   "도록",
+   "지만"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'-기 마련이다'는 당연히 그렇게 된다는 뜻을 나타냅니다. '-게 마련이다', '-도록 마련이다', '-지만 마련이다'는 이런 관용 표현으로 쓰이지 않습니다.",
+   "en": "'-기 마련이다' means something naturally happens. The other endings do not form this fixed expression.",
+   "ja": "「-기 마련이다」は当然そうなるという意味です。他の語尾はこの慣用表現を作りません。",
+   "zh": "“-기 마련이다”表示必然如此。其他词尾不能构成这个惯用表达。",
+   "vi": "'-기 마련이다' nghĩa là đương nhiên như vậy. Các đuôi khác không tạo thành cụm cố định này."
+  }
+ },
+ {
+  "id": "a-r-60",
+  "tier": "a",
+  "area": "read",
+  "no": 60,
+  "type": "grammar_blank",
+  "body": "그 식당은 값도 비싼 ( ) 맛도 없다.",
+  "opts": [
+   "대신에",
+   "데다가",
+   "만큼",
+   "바람에"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "값이 비싼 것에 맛없다는 점을 더하는 '-는 데다가'가 알맞습니다. '-는 대신에'는 대체, '-을 만큼'은 정도, '-는 바람에'는 원인을 나타내서 앞뒤에 나쁜 점을 더하는 의미가 없습니다.",
+   "en": "'-는 데다가' adds a second negative point (expensive and tasteless). The others express replacement, degree or cause, not addition.",
+   "ja": "値段が高いことにまずい点を加える「-는 데다가」が合います。他は代替・程度・原因を表し、悪い点の追加になりません。",
+   "zh": "“-는 데다가”在贵之上再加不好吃，正合适。其他表示代替、程度或原因，不能追加缺点。",
+   "vi": "'-는 데다가' thêm điểm tiêu cực thứ hai (đắt và không ngon). Các đuôi khác chỉ thay thế, mức độ hay nguyên nhân."
+  }
+ }
+]

@@ -1,0 +1,346 @@
+[
+ {
+  "id": "a-l-01",
+  "tier": "a",
+  "area": "listen",
+  "no": 1,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "여",
+    "text": "발표자 등록은 저쪽 창구에서 하시면 됩니다. 명찰은 꼭 착용해 주세요."
+   },
+   {
+    "who": "남",
+    "text": "네, 알겠습니다. 오후 세션은 몇 시에 시작합니까?"
+   },
+   {
+    "who": "여",
+    "text": "삼십 분 뒤에 2층 대회의실에서 시작합니다."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "학술대회 접수처",
+   "호텔 프런트",
+   "공항 안내 데스크",
+   "서점 계산대"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "발표자 등록, 명찰, 오후 세션, 대회의실이라는 말에서 학술대회 접수처임을 알 수 있습니다. 호텔이나 공항, 서점에서는 발표자 등록을 받지 않습니다.",
+   "en": "Speaker registration, name badges, afternoon sessions and a conference hall point to a conference desk. Hotels, airports and bookshops do not register speakers.",
+   "ja": "発表者の登録・名札・午後のセッション・大会議室という言葉から学会の受付だと分かります。ホテル・空港・書店では発表者登録をしません。",
+   "zh": "发表者登记、胸牌、下午场次、大会议室，说明这是学术会议的报到处。酒店、机场、书店不办理发表者登记。",
+   "vi": "Đăng ký người trình bày, thẻ tên, phiên buổi chiều và hội trường cho thấy đây là quầy đăng ký hội thảo. Khách sạn, sân bay hay hiệu sách không nhận đăng ký người trình bày."
+  }
+ },
+ {
+  "id": "a-l-02",
+  "tier": "a",
+  "area": "listen",
+  "no": 2,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "남",
+    "text": "연말정산 서류를 제출하러 오셨죠? 대기 번호표를 뽑고 이쪽에 앉아 계세요."
+   },
+   {
+    "who": "여",
+    "text": "네, 소득 공제 증명서도 같이 내야 하나요?"
+   },
+   {
+    "who": "남",
+    "text": "네, 작년 것까지 함께 준비해 오시면 됩니다."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "세무서",
+   "은행",
+   "우체국",
+   "법원"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "연말정산, 소득 공제 증명서를 제출한다는 말은 세무서에서 하는 일입니다. 은행·우체국·법원에서는 연말정산 서류를 접수하지 않습니다.",
+   "en": "Year-end tax settlement and income-deduction certificates are handled at a tax office. Banks, post offices and courts do not accept these filings.",
+   "ja": "年末調整・所得控除証明書の提出は税務署での仕事です。銀行・郵便局・裁判所では年末調整の書類を受け付けません。",
+   "zh": "年末结算、提交所得扣除证明，是税务署的业务。银行、邮局、法院不受理年末结算文件。",
+   "vi": "Quyết toán thuế cuối năm và nộp giấy chứng nhận khấu trừ thu nhập là việc ở cơ quan thuế. Ngân hàng, bưu điện hay tòa án không nhận hồ sơ này."
+  }
+ },
+ {
+  "id": "a-l-03",
+  "tier": "a",
+  "area": "listen",
+  "no": 3,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "여",
+    "text": "오늘은 이 시약을 희석해서 반응을 관찰할 겁니다. 보호 장갑과 안경은 꼭 착용하세요."
+   },
+   {
+    "who": "남",
+    "text": "네, 폐기물은 어디에 버리면 됩니까?"
+   },
+   {
+    "who": "여",
+    "text": "노란 통에만 버려 주세요. 일반 쓰레기통에 버리면 안 됩니다."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "실험실",
+   "주방",
+   "약국",
+   "공장 회의실"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "시약을 희석해 반응을 관찰하고 폐기물을 따로 버린다는 말은 실험실 상황입니다. 주방이나 약국, 회의실에서는 시약을 다루지 않습니다.",
+   "en": "Diluting a reagent, watching a reaction and separating waste describe a laboratory. Kitchens, pharmacies and meeting rooms do not handle reagents this way.",
+   "ja": "試薬を薄めて反応を観察し、廃棄物を分けて捨てるのは実験室の状況です。台所・薬局・会議室では試薬を扱いません。",
+   "zh": "稀释试剂、观察反应、单独处理废弃物，是实验室的情形。厨房、药店、会议室不会这样处理试剂。",
+   "vi": "Pha loãng thuốc thử, quan sát phản ứng và xử lý chất thải riêng là bối cảnh phòng thí nghiệm. Bếp, hiệu thuốc hay phòng họp không dùng thuốc thử như vậy."
+  }
+ },
+ {
+  "id": "a-l-04",
+  "tier": "a",
+  "area": "listen",
+  "no": 4,
+  "type": "place_infer",
+  "lines": [
+   {
+    "who": "남",
+    "text": "무대 장치 점검이 아직 끝나지 않았어요. 조명 신호가 들어오면 대기하세요."
+   },
+   {
+    "who": "여",
+    "text": "네, 의상은 어디에 두면 됩니까?"
+   },
+   {
+    "who": "남",
+    "text": "분장실 옆에 걸어 두세요. 공연 시작 전에는 무대에 올라가지 마세요."
+   }
+  ],
+  "stem": "두 사람은 어디에서 이야기하고 있습니까?",
+  "opts": [
+   "공연장 무대 뒤",
+   "미술관 전시실",
+   "영화관 상영관",
+   "도서관 열람실"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "무대 장치, 조명 신호, 의상, 분장실, 공연 시작이라는 말에서 공연장 무대 뒤임을 알 수 있습니다. 영화관·미술관·도서관에는 이런 공간이 없습니다.",
+   "en": "Stage equipment, lighting cues, costumes, a dressing room and a performance starting point to backstage at a theatre.",
+   "ja": "舞台装置・照明の合図・衣装・楽屋・開演という言葉から劇場の舞台裏だと分かります。映画館・美術館・図書館にはそのような空間がありません。",
+   "zh": "舞台装置、灯光信号、服装、化妆间、开演，说明是剧场后台。电影院、美术馆、图书馆没有这样的空间。",
+   "vi": "Thiết bị sân khấu, tín hiệu ánh sáng, trang phục, phòng hóa trang và giờ biểu diễn cho thấy đây là sau sân khấu nhà hát."
+  }
+ },
+ {
+  "id": "a-l-05",
+  "tier": "a",
+  "area": "listen",
+  "no": 5,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 사업이 성공할 가능성이 있을까요?"
+   },
+   {
+    "who": "여",
+    "text": "가능성이 없지는 않지만 시장 상황을 좀 더 지켜봐야 할 것 같아요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 투자 결정은 잠시 미루는 게 좋겠네요."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "네, 서두르다가 손해를 볼 수 있으니 신중하게 결정합시다.",
+   "아니요, 지금 바로 투자해야 합니다.",
+   "시장 상황은 전혀 중요하지 않습니다.",
+   "이 사업은 이미 실패했습니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 시장 상황을 더 지켜보자고 했으므로 투자를 미루자는 말에 동의하며 신중하게 결정하자는 말이 자연스럽습니다. 나머지는 여자의 앞선 발언과 모순됩니다.",
+   "en": "She asked to watch the market longer, so agreeing to delay and decide carefully fits. The others contradict what she just said.",
+   "ja": "市場をよく見てからと言ったので、投資を延ばすことに同意し慎重に決めようという言葉が自然です。他は彼女の発言と矛盾します。",
+   "zh": "她说要再观察市场，所以同意推迟投资、慎重决定最自然。其他选项与她刚才的话矛盾。",
+   "vi": "Cô ấy nói cần theo dõi thị trường thêm, nên đồng ý hoãn đầu tư và quyết định thận trọng là tự nhiên. Các câu khác mâu thuẫn với lời cô ấy."
+  }
+ },
+ {
+  "id": "a-l-06",
+  "tier": "a",
+  "area": "listen",
+  "no": 6,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "보고서에 쓴 수치가 앞부분과 뒤부분이 서로 맞지 않는 것 같아요."
+   },
+   {
+    "who": "남",
+    "text": "아, 제가 검토할 때 놓친 것 같습니다. 바로 고치겠습니다."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "고친 부분만 표시해 주시면 확인하기 편할 것 같아요.",
+   "수치는 원래 맞지 않는 것이 당연합니다.",
+   "보고서를 처음부터 다시 쓰세요.",
+   "이 보고서는 제가 쓴 것이 아닙니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 바로 고치겠다고 했으므로 수정한 부분을 알려 달라는 실무적인 요청이 자연스럽습니다. 나머지는 업무 대화의 흐름에 맞지 않습니다.",
+   "en": "He will fix it right away, so asking him to mark the changes is the practical next line. The others do not fit a work conversation.",
+   "ja": "すぐ直すと言ったので、修正部分を示してほしいという実務的な依頼が自然です。他は業務の流れに合いません。",
+   "zh": "他说马上修改，所以请标出修改部分最自然。其他选项不符合工作对话的流程。",
+   "vi": "Anh ấy nói sẽ sửa ngay, nên đề nghị đánh dấu phần đã sửa là hợp lý. Các câu khác không hợp với trao đổi công việc."
+  }
+ },
+ {
+  "id": "a-l-07",
+  "tier": "a",
+  "area": "listen",
+  "no": 7,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 전시회 준비가 예상보다 오래 걸리네요."
+   },
+   {
+    "who": "여",
+    "text": "작품 수가 많아서 그런 것 같아요. 인력을 더 구해 볼까요?"
+   },
+   {
+    "who": "남",
+    "text": "예산이 넉넉하지 않아서 사람을 더 쓰기는 쉽지 않을 것 같습니다."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "그럼 지금 있는 인원으로 일정을 다시 짜 볼게요.",
+   "그럼 예산을 두 배로 늘리면 되겠네요.",
+   "인력을 구하는 일은 포기합시다.",
+   "전시회를 취소하는 수밖에 없습니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 예산 때문에 인력을 늘리기 어렵다고 했으므로 현재 인원으로 일정을 조정하자는 대안이 자연스럽습니다. 예산을 늘리자는 말은 남자의 말과 맞지 않고, 취소나 포기는 앞뒤 흐름에 어긋납니다.",
+   "en": "He said the budget makes extra staff hard, so adjusting the schedule with the current team fits. Doubling the budget ignores his point, and giving up or cancelling does not follow.",
+   "ja": "予算のため人員を増やすのは難しいと言ったので、今の人数で日程を組み直す案が自然です。予算を倍にする・あきらめる・中止は流れに合いません。",
+   "zh": "他说因为预算难以增加人手，所以用现有人力调整日程最自然。把预算加倍与他的话不符，放弃或取消也不合逻辑。",
+   "vi": "Anh ấy nói vì ngân sách nên khó thêm người, vậy điều chỉnh lịch với nhân lực hiện có là hợp lý. Tăng gấp đôi ngân sách không hợp, bỏ hay hủy cũng không theo mạch."
+  }
+ },
+ {
+  "id": "a-l-08",
+  "tier": "a",
+  "area": "listen",
+  "no": 8,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 제안서는 자료는 충분한데 결론이 좀 약한 것 같아요."
+   },
+   {
+    "who": "남",
+    "text": "그러면 결론 부분을 보강해서 다시 드릴까요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "네, 가능하면 사례를 하나 더 넣어 주세요.",
+   "결론은 원래 짧아야 합니다.",
+   "아니요, 자료를 모두 빼 주세요.",
+   "제안서를 다른 사람에게 넘기세요."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 결론을 보강하겠다고 했으므로 구체적인 요청을 더하는 '사례를 하나 더 넣어 주세요'가 자연스럽습니다. 나머지는 결론을 보강하자는 제안에 이어지지 않습니다.",
+   "en": "He offered to strengthen the conclusion, so adding a specific request such as one more example fits. The others do not follow his offer.",
+   "ja": "結論を補強すると言ったので、事例をもう一つ入れてほしいという具体的な依頼が自然です。他は提案に続きません。",
+   "zh": "他说会加强结论，所以再补充一个案例这样的具体要求最自然。其他选项接不上。",
+   "vi": "Anh ấy đề nghị bổ sung phần kết luận, nên yêu cầu cụ thể thêm một ví dụ là hợp lý. Các câu khác không nối tiếp."
+  }
+ },
+ {
+  "id": "a-l-09",
+  "tier": "a",
+  "area": "listen",
+  "no": 9,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "요즘 신입 직원들이 업무 적응에 어려움을 겪는다고 하던데요."
+   },
+   {
+    "who": "여",
+    "text": "교육 기간이 짧아서 그런 것 같아요. 기간을 늘리는 방안을 검토해 봐야겠습니다."
+   }
+  ],
+  "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "그 방안을 다음 회의에서 함께 논의해 봅시다.",
+   "교육은 필요 없다고 생각합니다.",
+   "신입 직원은 뽑지 않는 게 좋겠습니다.",
+   "저는 교육을 받은 적이 없습니다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "여자가 교육 기간을 늘리는 방안을 검토하겠다고 했으므로 함께 논의하자는 말이 자연스럽습니다. 교육이 필요 없다거나 신입 사원을 뽑지 말자는 말은 흐름에 맞지 않습니다.",
+   "en": "She will review extending the training, so proposing to discuss it at the next meeting fits. Saying training is unnecessary or not hiring does not follow.",
+   "ja": "研修期間を延ばす案を検討すると言ったので、次の会議で話し合おうという言葉が自然です。研修不要・採用しないは流れに合いません。",
+   "zh": "她说要研究延长培训期，所以提议下次会议讨论最自然。说培训没必要或不招新人都不合逻辑。",
+   "vi": "Cô ấy sẽ xem xét kéo dài thời gian đào tạo, nên đề nghị bàn ở cuộc họp tới là hợp lý. Nói không cần đào tạo hay không tuyển người không theo mạch."
+  }
+ },
+ {
+  "id": "a-l-10",
+  "tier": "a",
+  "area": "listen",
+  "no": 10,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 조사 결과가 예상과 많이 다르네요."
+   },
+   {
+    "who": "남",
+    "text": "표본이 한쪽 지역에 치우친 탓도 있을 겁니다."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "그럼 조사 대상을 넓혀서 다시 해 봐야겠네요.",
+   "조사 결과는 원래 믿을 수 없습니다.",
+   "표본은 많을수록 나쁩니다.",
+   "이 조사는 이미 끝났으니 그대로 두죠."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "남자가 표본이 한 지역에 치우쳤다고 지적했으므로 대상을 넓혀 다시 조사하자는 말이 자연스럽습니다. 나머지는 문제를 해결하려는 흐름과 맞지 않습니다.",
+   "en": "He points out the sample is biased to one region, so widening the sample and redoing the survey fits. The others do not address the problem.",
+   "ja": "標本が一地域に偏ったと指摘したので、対象を広げて再調査しようという言葉が自然です。他は問題解決の流れに合いません。",
+   "zh": "他指出样本偏重一个地区，所以扩大调查对象重新调查最自然。其他选项与解决问题的思路不符。",
+   "vi": "Anh ấy chỉ ra mẫu bị lệch về một vùng, nên mở rộng đối tượng và khảo sát lại là hợp lý. Các câu khác không giải quyết vấn đề."
+  }
+ }
+]

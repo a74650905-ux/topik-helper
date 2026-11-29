@@ -1,0 +1,222 @@
+[
+ {
+  "id": "a-r-61",
+  "tier": "a",
+  "area": "read",
+  "no": 61,
+  "type": "grammar_blank",
+  "body": "이렇게 비가 오( ) 경기에 나갈 수 없다.",
+  "opts": [
+   "고자",
+   "고서는",
+   "더라도",
+   "는데도"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "비가 오는 상황에서는 나갈 수 없다는 뜻을 만드는 '-고서는'이 알맞습니다. '-고자'는 목적, '-더라도'는 양보, '-는데도'는 반대되는 상황을 나타내서 문장이 성립하지 않습니다.",
+   "en": "'-고서는' means 'given that it is raining, one cannot go'. '-고자' marks intention, '-더라도' concession, '-는데도' contrast, so none fits.",
+   "ja": "雨が降る状況では出られないという意味を作る「-고서는」が合います。「-고자」は目的、「-더라도」は譲歩、「-는데도」は相反する状況で文が成立しません。",
+   "zh": "表示下着雨就不能出去，用“-고서는”合适。“-고자”表目的，“-더라도”表让步，“-는데도”表相反情况，都不成立。",
+   "vi": "'-고서는' nghĩa là trong tình huống mưa thì không thể đi. '-고자' chỉ mục đích, '-더라도' nhượng bộ, '-는데도' tương phản, nên không hợp."
+  }
+ },
+ {
+  "id": "a-r-62",
+  "tier": "a",
+  "area": "read",
+  "no": 62,
+  "type": "grammar_blank",
+  "body": "아침에는 맑( ) 오후에는 비가 쏟아졌다.",
+  "opts": [
+   "는데",
+   "더니",
+   "어서",
+   "으려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "앞의 상황이 변해 뒤의 결과가 생겼음을 나타내는 '-더니'가 알맞습니다. '-는데'는 뒤에 이어지는 말과 자연스럽지 않고, '-어서'와 '-으려고'는 원인이나 의도를 나타내서 날씨 변화를 말할 수 없습니다.",
+   "en": "'-더니' shows a change from an earlier state to a later result. '-는데' does not connect naturally, and '-어서'/'-으려고' express cause or intention, not a weather change.",
+   "ja": "前の状況が変わって後の結果になったことを表す「-더니」が合います。「-는데」は自然につながらず、「-어서」「-으려고」は原因や意図で天気の変化を表せません。",
+   "zh": "表示前面的情况变化导致后面的结果，用“-더니”合适。“-는데”连接不自然，“-어서”“-으려고”表原因或意图，不能描述天气变化。",
+   "vi": "'-더니' thể hiện tình trạng trước thay đổi dẫn đến kết quả sau. '-는데' không nối tự nhiên, '-어서'/'-으려고' chỉ nguyên nhân hay ý định."
+  }
+ },
+ {
+  "id": "a-r-63",
+  "tier": "a",
+  "area": "read",
+  "no": 63,
+  "type": "grammar_blank",
+  "body": "그는 영어 ( ) 중국어도 유창하다.",
+  "opts": [
+   "에 비해",
+   "뿐만 아니라",
+   "에 따라",
+   "는커녕"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "영어에 중국어까지 더한다는 뜻을 만드는 '뿐만 아니라'가 알맞습니다. '에 비해'는 비교, '에 따라'는 조건, '는커녕'은 앞의 것을 부정하며 뒤를 강조하므로 문장과 맞지 않습니다.",
+   "en": "'뿐만 아니라' adds Chinese to English. '에 비해' compares, '에 따라' marks condition, and '는커녕' denies the first item, so none fit.",
+   "ja": "英語に中国語まで加える「뿐만 아니라」が合います。「에 비해」は比較、「에 따라」は条件、「는커녕」は前者を否定して後者を強調するので合いません。",
+   "zh": "在英语之外加上汉语，用“뿐만 아니라”合适。“에 비해”表比较，“에 따라”表条件，“는커녕”否定前者强调后者，都不符。",
+   "vi": "'뿐만 아니라' thêm tiếng Trung vào tiếng Anh. '에 비해' so sánh, '에 따라' điều kiện, '는커녕' phủ định vế trước, nên đều không hợp."
+  }
+ },
+ {
+  "id": "a-r-64",
+  "tier": "a",
+  "area": "read",
+  "no": 64,
+  "type": "grammar_blank",
+  "body": "포기하지 않( ) 기회는 계속 찾아올 것이다.",
+  "opts": [
+   "는 대로",
+   "는 한",
+   "는지",
+   "는 셈이다"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'-는 한'은 그 조건이 유지되는 동안이라는 뜻을 나타내므로 '포기하지 않는 한 기회는 온다'가 자연스럽습니다. '-는 대로', '-는지', '-는 셈이다'는 조건의 뜻을 만들지 못합니다.",
+   "en": "'-는 한' means 'as long as', so 'as long as you do not give up, chances keep coming' works. The others cannot express that condition.",
+   "ja": "「-는 한」はその条件が続く間という意味なので「あきらめない限り機会は来る」が自然です。他の語尾は条件の意味になりません。",
+   "zh": "“-는 한”表示只要条件持续，所以“只要不放弃，机会就会来”很自然。其他词尾不能表示条件。",
+   "vi": "'-는 한' nghĩa là 'chừng nào còn', nên 'chừng nào không bỏ cuộc, cơ hội sẽ đến' là tự nhiên. Các đuôi khác không tạo nghĩa điều kiện."
+  }
+ },
+ {
+  "id": "a-r-65",
+  "tier": "a",
+  "area": "read",
+  "no": 65,
+  "type": "synonym",
+  "body": "그의 주장은 [[근거가 빈약하다]].",
+  "opts": [
+   "논리가 정교하다",
+   "타당성이 부족하다",
+   "자료가 풍부하다",
+   "결론이 명확하다"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'근거가 빈약하다'는 뒷받침이 부족하다는 뜻이라 '타당성이 부족하다'와 의미가 가깝습니다. 나머지는 논리나 자료, 결론이 충실하다는 뜻이라 반대에 가깝습니다.",
+   "en": "'근거가 빈약하다' means the support is weak, close to '타당성이 부족하다' (lacking validity). The others describe strong logic, rich data or a clear conclusion.",
+   "ja": "「근거が乏しい」は裏付けが不足する意味で「타당성이 부족하다」（妥当性が足りない）と近いです。他は論理・資料・結論が充実しているという意味です。",
+   "zh": "“근거가 빈약하다”是依据不足，和“타당성이 부족하다”（缺乏妥当性）意思相近。其他是逻辑严密、资料丰富、结论明确。",
+   "vi": "'근거가 빈약하다' nghĩa là thiếu căn cứ, gần với '타당성이 부족하다' (thiếu tính hợp lý). Các ý khác nói lý lẽ, tài liệu hay kết luận vững."
+  }
+ },
+ {
+  "id": "a-r-66",
+  "tier": "a",
+  "area": "read",
+  "no": 66,
+  "type": "synonym",
+  "body": "이번 결정은 [[예상치 못한]] 결과를 낳았다.",
+  "opts": [
+   "바람직한",
+   "뜻밖의",
+   "당연한",
+   "오랜"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'예상치 못한'은 미리 생각하지 못했다는 뜻이라 '뜻밖의'와 같습니다. '바람직한', '당연한', '오랜'은 예측하지 못했다는 의미가 없습니다.",
+   "en": "'예상치 못한' means not foreseen, the same as '뜻밖의' (unexpected). The others do not mean unforeseen.",
+   "ja": "「予想できなかった」は前もって考えられない意味で「뜻밖의」（思いがけない）と同じです。他は意外という意味がありません。",
+   "zh": "“예상치 못한”是没能预料，和“뜻밖의”（意外）相同。其他词没有出乎意料的意思。",
+   "vi": "'예상치 못한' nghĩa là không lường trước, giống '뜻밖의' (bất ngờ). Các từ khác không có nghĩa ngoài dự đoán."
+  }
+ },
+ {
+  "id": "a-r-67",
+  "tier": "a",
+  "area": "read",
+  "no": 67,
+  "type": "synonym",
+  "body": "그 회사는 [[과감하게]] 사업 구조를 바꿨다.",
+  "opts": [
+   "신중하게",
+   "대담하게",
+   "서서히",
+   "소극적으로"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'과감하게'는 망설이지 않고 과단성 있게 한다는 뜻이라 '대담하게'와 가깝습니다. '신중하게', '서서히', '소극적으로'는 조심스럽거나 느리게 한다는 뜻이라 반대에 가깝습니다.",
+   "en": "'과감하게' means acting boldly without hesitation, close to '대담하게'. The others suggest caution, slowness or passivity.",
+   "ja": "「과감하게」はためらわず思い切ってする意味で「대담하게」（大胆に）と近いです。他は慎重・ゆっくり・消極的という意味です。",
+   "zh": "“과감하게”是不犹豫、果断，和“대담하게”（大胆地）相近。其他是谨慎、缓慢、消极。",
+   "vi": "'과감하게' nghĩa là dứt khoát không do dự, gần với '대담하게' (táo bạo). Các từ khác chỉ thận trọng, chậm hay thụ động."
+  }
+ },
+ {
+  "id": "a-r-68",
+  "tier": "a",
+  "area": "read",
+  "no": 68,
+  "type": "synonym",
+  "body": "그의 발언은 [[논란을 불러일으켰다]].",
+  "opts": [
+   "관심을 끊었다",
+   "논쟁을 일으켰다",
+   "동의를 얻었다",
+   "발표를 미뤘다"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'논란을 불러일으키다'는 여러 사람이 서로 다른 주장으로 다툰다는 뜻이라 '논쟁을 일으켰다'와 의미가 같습니다. 동의를 얻거나 발표를 미뤘다는 뜻이 아닙니다.",
+   "en": "'논란을 불러일으키다' means provoking dispute, the same as '논쟁을 일으켰다'. It does not mean gaining agreement or postponing an announcement.",
+   "ja": "「論争を呼び起こした」は賛否が分かれて争う意味で「논쟁을 일으켰다」と同じです。同意を得た・発表を延ばした意味ではありません。",
+   "zh": "“논란을 불러일으키다”是引起争议，和“논쟁을 일으켰다”意思相同。不是获得同意或推迟发布。",
+   "vi": "'논란을 불러일으켰다' là gây tranh cãi, giống '논쟁을 일으켰다'. Không phải được đồng tình hay hoãn công bố."
+  }
+ },
+ {
+  "id": "a-r-69",
+  "tier": "a",
+  "area": "read",
+  "no": 69,
+  "type": "antonym",
+  "body": "이 정책은 [[일시적]]인 효과에 그쳤다.",
+  "opts": [
+   "부분적",
+   "영구적",
+   "긍정적",
+   "소극적"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'일시적'은 잠깐 동안만 이어진다는 뜻이라 반대말은 '영구적'입니다. '부분적', '긍정적', '소극적'은 기간의 지속성과 반대되는 말이 아닙니다.",
+   "en": "'일시적' (temporary) is opposite to '영구적' (permanent). '부분적', '긍정적' and '소극적' do not contrast with duration.",
+   "ja": "「一時的」の反対語は「영구적」（永久的）です。「部分的」「肯定的」「消極的」は期間の持続の反対語ではありません。",
+   "zh": "“일시적”（一时）的反义词是“영구적”（永久）。其他词不是持续时间上的反义。",
+   "vi": "'일시적' (tạm thời) trái nghĩa với '영구적' (vĩnh viễn). Các từ khác không phải phản nghĩa về thời gian."
+  }
+ },
+ {
+  "id": "a-r-70",
+  "tier": "a",
+  "area": "read",
+  "no": 70,
+  "type": "antonym",
+  "body": "그의 설명은 [[구체적]]이어서 이해하기 쉬웠다.",
+  "opts": [
+   "논리적",
+   "추상적",
+   "상세한",
+   "합리적"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'구체적'은 내용이 분명하고 실제로 드러난다는 뜻이라 반대말은 '추상적'입니다. '논리적', '상세한', '합리적'은 구체적과 비슷한 방향의 말입니다.",
+   "en": "'구체적' (concrete) contrasts with '추상적' (abstract). '논리적', '상세한' and '합리적' are similar in direction to concrete.",
+   "ja": "「具体的」の反対語は「추상적」（抽象的）です。「論理的」「詳細な」「合理的」は具体的と同じ方向の語です。",
+   "zh": "“구체적”（具体）的反义词是“추상적”（抽象）。其他词与具体方向相近。",
+   "vi": "'구체적' (cụ thể) trái nghĩa với '추상적' (trừu tượng). Các từ khác cùng hướng nghĩa với cụ thể."
+  }
+ }
+]

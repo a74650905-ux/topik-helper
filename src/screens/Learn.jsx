@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp, Ring, Bar, IconArrow, IconCheck, IconSpeaker, PlayingBars } from '../ui.jsx';
 import { COURSES, STEPS_PER_COURSE, stepWords } from '../data.js';
 import { LANG_NAMES } from '../langs.js';
-import { PASS_SCORE, buildStepQuiz, courseDoneCount, meaningOf, nextStep, resumeIndex, stepKey, stepState } from '../logic.js';
+import { PASS_SCORE, buildStepQuiz, courseDoneCount, makeQueue, meaningOf, nextStep, queueJudge, resumeIndex, stepKey, stepState } from '../logic.js';
 import { speakOnce } from '../speech.js';
 import { recordAnswer } from '../storage.js';
 import { newSeed } from '../util.js';
@@ -138,7 +138,11 @@ export function Learn({ course, step, onlyIds }) {
   }, [course, step, onlyIds]);
   // A step left half-done reopens on the card after the last one judged (e.g. 5 judged -> 6/10).
   const startAt = useMemo(() => (onlyIds ? 0 : resumeIndex(db, course, step)), [onlyIds, db, course, step]);
-  const [idx, setIdx] = useState(() => Math.min(startAt, Math.max(0, words.length - 1)));
+  // Queue of cards for this pass. A card judged "다시" is pushed to the back of the queue once
+  // more (up to MAX_CYCLE appearances) so it comes back before the session ends.
+  const initialQueue = useMemo(() => makeQueue(words), [words]);
+  const [queue, setQueue] = useState(initialQueue);
+  const [pos, setPos] = useState(() => Math.min(startAt, Math.max(0, words.length - 1)));
   const [flipped, setFlipped] = useState(false);
   // Cards judged before this session still count towards the finish summary.
   const [marks, setMarks] = useState(() => {
@@ -152,7 +156,10 @@ export function Learn({ course, step, onlyIds }) {
   const [finished, setFinished] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const speakRef = useRef(null);
-  const w = words[idx];
+  const current = queue[pos] || null;
+  const w = current ? current.word : null;
+  const inReview = Boolean(current && current.cycle > 1);
+  const reviewLeft = current ? queue.slice(pos).filter((x) => x.cycle > 1).length : 0;
   const rate = db.settings.rate;
 
   useEffect(() => () => {
@@ -178,7 +185,7 @@ export function Learn({ course, step, onlyIds }) {
   };
 
   const judge = (known) => {
-    if (!w) return;
+    if (!w || !current) return;
     if (speakRef.current) speakRef.current.cancel();
     setSpeaking(false);
     const prev = db.vocab[w.id] || { seen: 0, known: false, last: 0 };
@@ -188,13 +195,19 @@ export function Learn({ course, step, onlyIds }) {
     const prevStep = db.steps[key] || { seen: 0, quizBest: 0, done: false, at: 0 };
     const steps = { ...db.steps, [key]: { ...prevStep, seen: Math.min(10, seenNow), at: Date.now() } };
     const patch = { vocab, steps };
-    // Remember where this pass stopped so the step reopens here (review runs keep the stored point).
-    if (!onlyIds) patch.learn = { ...(db.learn || {}), [key]: Math.min(words.length, idx + 1) };
+    // Remember where the first pass stopped so the step reopens here. Review cards are not
+    // part of that position: the pass already reached 10, so leaving mid-review reopens at 1.
+    if (!onlyIds && current.cycle === 1) {
+      patch.learn = { ...(db.learn || {}), [key]: Math.min(words.length, pos + 1) };
+    }
     commit(patch);
     setMarks((m) => ({ ...m, [w.id]: known }));
     setFlipped(false);
-    if (idx + 1 >= words.length) setFinished(true);
-    else setIdx(idx + 1);
+
+    const next = queueJudge(queue, pos, known);
+    if (next.queue !== queue) setQueue(next.queue);
+    if (next.done) setFinished(true);
+    else setPos(next.pos);
   };
 
   if (words.length === 0) {
@@ -217,6 +230,7 @@ export function Learn({ course, step, onlyIds }) {
           <p className="muted">
             {againIds.length > 0 ? tp('againCount', againIds.length) : t('learnAllKnown')}
           </p>
+          {queue.some((x) => x.cycle > 1) ? <p className="sm muted">{t('reviewDone')}</p> : null}
         </div>
         <div className="stack">
           {st.kind !== 'new' && st.kind !== 'learning' ? (
@@ -245,11 +259,12 @@ export function Learn({ course, step, onlyIds }) {
     <>
       <main className="page narrow with-bar">
         <div className="session-top">
-          <span className="count tabular">{`${idx + 1}/${words.length}`}</span>
+          <span className="count tabular">{`${pos + 1}/${queue.length}`}</span>
           <span className="chip">{t(`course_${course}`)}</span>
           <span className="chip">{t('stepLabel', { n: step })}</span>
+          {inReview ? <span className="chip chip-review">{t('reviewBadge', { n: reviewLeft })}</span> : null}
         </div>
-        <Bar value={idx} max={words.length} label={t('progress')} />
+        <Bar value={pos} max={queue.length} label={t('progress')} />
         <div
           className={`flip${flipped ? ' is-flipped' : ''}`}
           role="button"

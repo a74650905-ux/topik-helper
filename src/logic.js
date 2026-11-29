@@ -1,15 +1,35 @@
 // Learning-state and session logic (pure functions).
-import { COURSES, STEPS_PER_COURSE, WORDS, stepWords, QUESTIONS, QUESTION_BY_ID, poolFor } from './data.js';
+import { COURSES, STEPS_PER_COURSE, WORDS, stepWords, QUESTIONS, QUESTION_BY_ID, tierPool, typePool, TIERS } from './data.js';
 import { hashStr, rng, shuffle } from './util.js';
 
 export const PASS_SCORE = 8; // Step check quiz: 8/10 or more completes the cell.
 
+/* ---------------- exam tracks ---------------- */
+// quick = 10 random items from the whole track; listen/read = the whole section;
+// all = one full paper in exam order (listening, then reading).
 export const MODES = [
-  { id: 'I-read', level: 1, area: 'read', n: 20, minutes: 30, realQ: 40, realMin: 60 },
-  { id: 'I-listen', level: 1, area: 'listen', n: 10, minutes: 13, realQ: 30, realMin: 40 },
-  { id: 'II-read', level: 2, area: 'read', n: 20, minutes: 28, realQ: 50, realMin: 70 },
-  { id: 'II-listen', level: 2, area: 'listen', n: 10, minutes: 12, realQ: 50, realMin: 60 },
+  { id: 'quick', n: 10 },
+  { id: 'listen' },
+  { id: 'read' },
+  { id: 'all' },
 ];
+
+export function modeCount(tier, mode) {
+  const pool = tierPool(tier);
+  if (mode === 'listen') return pool.filter((q) => q.area === 'listen').length;
+  if (mode === 'read') return pool.filter((q) => q.area === 'read').length;
+  if (mode === 'all') return pool.length;
+  return Math.min(10, pool.length);
+}
+
+export function modeMinutes(tierId, mode) {
+  const t = TIERS.find((x) => x.id === tierId);
+  if (!t) return 0;
+  if (mode === 'listen') return t.listenMin;
+  if (mode === 'read') return t.readMin;
+  if (mode === 'all') return t.listenMin + t.readMin;
+  return 0;
+}
 
 /* ---------------- steps ---------------- */
 export function stepKey(course, step) {
@@ -91,6 +111,24 @@ export function nextStep(db) {
   return null;
 }
 
+/* ---------------- card pass with "다시" review queue ---------------- */
+// A word judged "다시" is appended once more (up to REVIEW_MAX_CYCLE appearances in the pass).
+export const REVIEW_MAX_CYCLE = 3;
+
+export function makeQueue(words) {
+  return words.map((word) => ({ word, cycle: 1 }));
+}
+
+export function queueJudge(queue, pos, known) {
+  const current = queue[pos];
+  let next = queue;
+  if (current && !known && current.cycle < REVIEW_MAX_CYCLE) {
+    next = [...queue, { word: current.word, cycle: current.cycle + 1 }];
+  }
+  const nextPos = pos + 1;
+  return { queue: next, pos: nextPos, done: nextPos >= next.length };
+}
+
 /* ---------------- step check quiz (choose the meaning) ---------------- */
 export function meaningOf(word, lang) {
   return word.mean[lang] || word.mean.ko;
@@ -142,31 +180,38 @@ function toUnits(list) {
   return units;
 }
 
-// kind: 'exam' (mode) | 'type' (single type) | 'wrong' (explicit list)
-export function buildSession({ kind, mode, type, list, wrong, seed }) {
+// kind: 'exam' (tier + mode) | 'type' (single type) | 'wrong' (explicit list)
+export function buildSession({ kind, tier, mode, type, list, wrong, seed, skipListen }) {
   let pool = [];
   let n = 0;
-  let level = 1;
   let area = 'read';
   if (kind === 'exam') {
-    const m = MODES.find((x) => x.id === mode);
-    level = m.level;
-    area = m.area;
-    n = m.n;
-    pool = poolFor(area, level);
+    const t = TIERS.find((x) => x.id === tier) ? tier : 'b';
+    if (mode === 'listen' || mode === 'read') {
+      pool = tierPool(t, mode);
+      area = mode;
+    } else if (mode === 'all') {
+      pool = tierPool(t);
+      area = 'all';
+    } else {
+      pool = tierPool(t, skipListen ? 'read' : null);
+      area = 'mix';
+    }
+    n = mode === 'quick' ? Math.min(10, pool.length) : pool.length;
   } else if (kind === 'type') {
-    pool = QUESTIONS.filter((q) => q.type === type);
+    pool = typePool(type, tier);
     area = pool.length ? pool[0].area : 'read';
-    level = pool.some((q) => q.levels.includes(1)) ? 1 : 2;
     n = Math.min(10, pool.length);
   } else {
     pool = list;
     n = list.length;
-    area = list.length ? list[0].area : 'read';
-    level = list.length && list.every((q) => q.levels.includes(1)) ? 1 : 2;
+    area = list.length && list.every((q) => q.area === 'listen') ? 'listen' : list.length && list.every((q) => q.area === 'read') ? 'read' : 'all';
   }
   let chosen = pool;
-  if (kind !== 'wrong') {
+  if (kind === 'exam' && mode !== 'quick') {
+    // A full run keeps the real exam order; no shuffling.
+    chosen = pool;
+  } else if (kind !== 'wrong') {
     const rand = rng(seed);
     const units = shuffle(toUnits(pool), rand);
     // Questions you missed before come first (stable sort keeps the shuffled order inside each group).
@@ -177,10 +222,10 @@ export function buildSession({ kind, mode, type, list, wrong, seed }) {
   }
   return {
     kind,
+    tier: kind === 'exam' || kind === 'type' ? (TIERS.find((x) => x.id === tier) ? tier : 'b') : (pool[0] ? pool[0].tier : 'b'),
     mode: mode || null,
     type: type || null,
     area,
-    level,
     seed,
     items: chosen.map((q) => ({ qid: q.id, perm: permFor(q, seed) })),
     idx: 0,
@@ -213,6 +258,17 @@ export function typeStats(answers) {
     o.total += 1;
     if (a.ok) o.ok += 1;
     out[q.type] = o;
+  });
+  return out;
+}
+
+export function areaStats(answers) {
+  const out = { listen: { total: 0, ok: 0 }, read: { total: 0, ok: 0 } };
+  answers.forEach((a) => {
+    const q = QUESTION_BY_ID[a.qid];
+    if (!q) return;
+    out[q.area].total += 1;
+    if (a.ok) out[q.area].ok += 1;
   });
   return out;
 }

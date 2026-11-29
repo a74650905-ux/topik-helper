@@ -1,0 +1,322 @@
+[
+ {
+  "id": "i-l-41",
+  "tier": "i",
+  "area": "listen",
+  "no": 41,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "여",
+    "text": "저는 장을 볼 때 장바구니를 꼭 챙깁니다. 처음에는 챙기는 것이 귀찮았지만 이제는 습관이 되었습니다."
+   },
+   {
+    "who": "여",
+    "text": "한 사람이 쓰지 않는 비닐봉지 몇 장이 모이면 큰 차이를 만든다고 믿습니다."
+   }
+  ],
+  "stem": "여자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "환경 문제는 개인이 해결할 수 없다.",
+   "비닐봉지는 꼭 필요한 것이다.",
+   "장바구니는 값이 비싸다.",
+   "작은 습관도 모이면 환경을 지키는 데 도움이 된다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "여자는 비닐봉지를 쓰지 않는 작은 습관이 모이면 큰 차이를 만든다고 했습니다. 비닐봉지가 필요하다거나 환경 문제를 해결할 수 없다는 말은 하지 않았습니다.",
+   "en": "She believes small habits like not using plastic bags add up to a big difference. She does not say plastic bags are necessary or that individuals cannot help.",
+   "ja": "ビニール袋を使わない小さな習慣が集まれば大きな差になると言っています。袋が必要・個人では解決できないとは言っていません。",
+   "zh": "她相信不用塑料袋这样的小习惯汇集起来会有很大不同。没有说塑料袋必需，也没说个人无法解决环境问题。",
+   "vi": "Cô ấy tin rằng thói quen nhỏ như không dùng túi ni lông khi cộng lại sẽ tạo khác biệt lớn. Không nói túi ni lông là cần thiết hay cá nhân không thể giúp."
+  }
+ },
+ {
+  "id": "i-l-42",
+  "tier": "i",
+  "area": "listen",
+  "no": 42,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "남",
+    "text": "요즘은 스마트폰으로 짧은 글을 많이 읽습니다. 하지만 긴 글을 끝까지 읽는 힘은 저절로 생기지 않습니다."
+   },
+   {
+    "who": "남",
+    "text": "하루 십 분이라도 종이책을 읽는 시간을 따로 만들어 두는 것이 좋습니다."
+   }
+  ],
+  "stem": "남자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "스마트폰으로 읽는 것이 더 좋다.",
+   "짧은 글만 읽어도 충분하다.",
+   "긴 글은 읽지 않는 것이 낫다.",
+   "종이책을 읽는 시간을 따로 두는 것이 좋다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자는 긴 글을 읽는 힘을 기르기 위해 하루 십 분이라도 종이책을 읽는 시간을 만들자고 했습니다. 스마트폰 읽기가 더 좋다거나 짧은 글로 충분하다는 말은 없습니다.",
+   "en": "He suggests setting aside even ten minutes a day for a paper book to build the strength to read long texts. He does not say phone reading is better or short texts are enough.",
+   "ja": "長い文章を読む力を育てるため、1日10分でも紙の本を読む時間を作ろうと言っています。スマホの方が良い・短い文章で十分とは言っていません。",
+   "zh": "他说为了培养读长文的能力，哪怕每天十分钟也要留出读纸质书的时间。没有说用手机读更好或短文就够了。",
+   "vi": "Anh ấy đề nghị dành dù chỉ mười phút mỗi ngày để đọc sách giấy nhằm rèn khả năng đọc văn bản dài. Không nói đọc trên điện thoại tốt hơn hay văn ngắn là đủ."
+  }
+ },
+ {
+  "id": "i-l-43",
+  "tier": "i",
+  "area": "listen",
+  "no": 43,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "여",
+    "text": "아파트에서는 층 사이의 소리가 문제가 되곤 합니다. 조금만 조심하면 이웃과 다투지 않아도 됩니다."
+   },
+   {
+    "who": "여",
+    "text": "저는 저녁 열한 시가 넘으면 세탁기를 돌리지 않습니다. 작은 배려가 서로 편한 생활을 만듭니다."
+   }
+  ],
+  "stem": "여자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "아파트보다 단독주택이 좋다.",
+   "층 사이의 소리는 해결할 수 없다.",
+   "세탁기는 낮에만 써야 한다.",
+   "작은 배려로 이웃과의 문제를 줄일 수 있다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "여자는 조금만 조심하면 이웃과 다투지 않아도 된다고 하며 작은 배려를 강조했습니다. 단독주택이 좋다거나 소리 문제를 해결할 수 없다는 말은 없습니다.",
+   "en": "She stresses small consideration, saying a little care avoids conflicts with neighbours. She does not prefer houses or say noise can never be solved.",
+   "ja": "少し気をつければ隣人と争わなくて済むと言い、小さな配慮を強調しています。一戸建てが良い・音の問題は解決できないとは言っていません。",
+   "zh": "她说只要稍微注意就不用和邻居争吵，强调小小的体谅。没有说独栋房更好，也没说噪音问题无法解决。",
+   "vi": "Cô ấy nhấn mạnh sự quan tâm nhỏ, nói chỉ cần để ý một chút là không phải cãi nhau với hàng xóm. Không nói nhà riêng tốt hơn hay không thể giải quyết tiếng ồn."
+  }
+ },
+ {
+  "id": "i-l-44",
+  "tier": "i",
+  "area": "listen",
+  "no": 44,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "남",
+    "text": "발표를 잘하려면 준비가 중요합니다. 저는 발표 전에 큰 소리로 세 번 연습합니다."
+   },
+   {
+    "who": "남",
+    "text": "연습을 하면 긴장이 줄고, 예상하지 못한 질문에도 대답하기가 쉬워집니다."
+   }
+  ],
+  "stem": "남자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "발표는 하지 않는 것이 좋다.",
+   "발표 자료는 짧을수록 좋다.",
+   "질문에는 대답하지 않아도 된다.",
+   "충분히 연습하면 발표를 잘할 수 있다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자는 발표 전에 연습하면 긴장이 줄고 질문에 대답하기 쉬워진다고 했으므로 연습의 중요성을 말하고 있습니다. 발표를 하지 말자거나 자료를 짧게 하라는 말은 없습니다.",
+   "en": "He says practising reduces nerves and makes questions easier, so he stresses practice. He does not say to avoid presenting or to keep slides short.",
+   "ja": "練習すれば緊張が減り質問にも答えやすいと言っているので、練習の大切さを述べています。発表しない・資料を短くとは言っていません。",
+   "zh": "他说练习能减少紧张、更容易回答问题，强调练习的重要性。没有说不发表或资料要短。",
+   "vi": "Anh ấy nói luyện tập giúp bớt hồi hộp và dễ trả lời câu hỏi, tức là nhấn mạnh việc luyện tập. Không nói đừng thuyết trình hay tài liệu ngắn."
+  }
+ },
+ {
+  "id": "i-l-45",
+  "tier": "i",
+  "area": "listen",
+  "no": 45,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "여",
+    "text": "물건을 살 때 저는 후기를 먼저 읽습니다. 광고만 보면 알 수 없는 단점이 후기에 적혀 있기 때문입니다."
+   },
+   {
+    "who": "여",
+    "text": "다만 후기도 사람마다 다르니 한 개만 보지 말고 여러 개를 함께 읽어야 합니다."
+   }
+  ],
+  "stem": "여자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "비싼 물건이 항상 좋다.",
+   "후기는 믿을 필요가 없다.",
+   "광고를 보면 단점을 알 수 있다.",
+   "물건을 살 때 여러 후기를 참고하는 것이 좋다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "여자는 후기를 읽되 여러 개를 함께 읽어야 한다고 했습니다. 후기를 믿지 말라거나 광고로 단점을 알 수 있다는 말은 하지 않았습니다.",
+   "en": "She says to read reviews but several of them together. She does not say reviews are untrustworthy or that ads reveal drawbacks.",
+   "ja": "レビューを読むが複数を一緒に読むべきだと言っています。レビューを信じるな・広告で欠点が分かるとは言っていません。",
+   "zh": "她说要看评价，但要同时看多条。没有说不相信评价或广告能看出缺点。",
+   "vi": "Cô ấy nói nên đọc đánh giá nhưng đọc nhiều cái cùng lúc. Không nói đừng tin đánh giá hay quảng cáo cho thấy nhược điểm."
+  }
+ },
+ {
+  "id": "i-l-46",
+  "tier": "i",
+  "area": "listen",
+  "no": 46,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "남",
+    "text": "잠들기 어려운 분들은 오후에 커피를 마시지 않는 것이 좋습니다. 커피 속 성분이 몸에 오랫동안 남아 잠을 방해하기 때문입니다."
+   },
+   {
+    "who": "남",
+    "text": "저녁에는 따뜻한 물이나 차를 마시고, 잠들기 전에는 휴대 전화를 멀리 두세요."
+   }
+  ],
+  "stem": "무엇에 대한 이야기입니까?",
+  "opts": [
+   "커피의 종류",
+   "차를 만드는 방법",
+   "휴대 전화를 고치는 방법",
+   "잠을 잘 자기 위한 생활 습관"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "오후의 커피, 저녁의 따뜻한 음료, 잠들기 전 휴대 전화 등 잠을 잘 자기 위한 습관을 말하고 있습니다. 커피 종류나 차를 만드는 방법에 대한 이야기가 아닙니다.",
+   "en": "He talks about afternoon coffee, warm drinks in the evening and putting the phone away before bed, all habits for sleeping well. He is not discussing coffee types or how to make tea.",
+   "ja": "午後のコーヒー、夜の温かい飲み物、寝る前の携帯電話など、よく眠るための習慣を話しています。コーヒーの種類やお茶の作り方ではありません。",
+   "zh": "他讲下午的咖啡、晚上的热饮、睡前把手机放远等有助于睡眠的习惯。不是咖啡种类或泡茶方法。",
+   "vi": "Anh ấy nói về cà phê buổi chiều, đồ uống ấm buổi tối, để điện thoại xa trước khi ngủ — những thói quen để ngủ ngon. Không phải loại cà phê hay cách pha trà."
+  }
+ },
+ {
+  "id": "i-l-47",
+  "tier": "i",
+  "area": "listen",
+  "no": 47,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "여",
+    "text": "요즘 출퇴근 시간에 자전거를 타는 사람이 늘었습니다. 자전거는 버스보다 빠를 때도 있고 돈도 거의 들지 않습니다."
+   },
+   {
+    "who": "여",
+    "text": "하지만 안전을 위해 헬멧은 꼭 쓰고, 밤에는 불을 켜야 합니다."
+   }
+  ],
+  "stem": "무엇에 대한 이야기입니까?",
+  "opts": [
+   "자전거를 파는 가게",
+   "버스 요금의 변화",
+   "자전거 여행지 추천",
+   "자전거 출퇴근의 장점과 주의할 점"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "자전거 출퇴근이 늘어난 이유와 장점, 그리고 헬멧과 불을 켜야 한다는 주의점을 말하고 있습니다. 가게나 요금, 여행지 추천에 대한 이야기가 아닙니다.",
+   "en": "She explains why bicycle commuting is growing, its advantages, and safety points like a helmet and lights. It is not about shops, fares or travel spots.",
+   "ja": "自転車通勤が増えた理由と長所、ヘルメットとライトという注意点を述べています。店・運賃・旅行先の話ではありません。",
+   "zh": "她讲骑自行车通勤增加的原因和优点，以及戴头盔、开灯等注意事项。不是商店、票价或旅行地推荐。",
+   "vi": "Cô ấy nói lý do đi làm bằng xe đạp tăng, ưu điểm và lưu ý như đội mũ bảo hiểm, bật đèn. Không phải cửa hàng, giá vé hay điểm du lịch."
+  }
+ },
+ {
+  "id": "i-l-48",
+  "tier": "i",
+  "area": "listen",
+  "no": 48,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "남",
+    "text": "여행을 갈 때 짐을 너무 많이 싸면 오히려 불편합니다. 무거운 가방을 들고 다니면 여행이 힘들어집니다."
+   },
+   {
+    "who": "남",
+    "text": "필요한 것만 골라서 싸면 이동하기도 쉽고 물건을 잃어버릴 걱정도 줄어듭니다."
+   }
+  ],
+  "stem": "남자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "여행에는 큰 가방이 필요하다.",
+   "여행을 자주 가는 것이 좋다.",
+   "여행지에서는 물건을 사지 않는 것이 좋다.",
+   "여행 짐은 필요한 것만 챙기는 것이 좋다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자는 필요한 것만 싸면 이동하기 쉽고 잃어버릴 걱정도 줄어든다고 했습니다. 큰 가방이 필요하다거나 여행지에서 물건을 사지 말라는 말은 없습니다.",
+   "en": "He says packing only what is needed makes travel easier and reduces the risk of losing things. He does not say big bags are needed or that you should not shop.",
+   "ja": "必要な物だけ詰めれば移動が楽でなくす心配も減ると言っています。大きなかばんが必要・現地で買い物をするなとは言っていません。",
+   "zh": "他说只带必要的东西，移动更方便，也不用担心丢东西。没有说需要大包或在当地不要购物。",
+   "vi": "Anh ấy nói chỉ mang đồ cần thiết thì đi lại dễ và ít lo mất đồ. Không nói cần túi lớn hay đừng mua sắm khi du lịch."
+  }
+ },
+ {
+  "id": "i-l-49",
+  "tier": "i",
+  "area": "listen",
+  "no": 49,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "여",
+    "text": "수업을 들을 때 저는 모든 것을 다 적으려고 합니다. 그런데 다 적으려다 보면 선생님의 설명을 놓치기 쉽습니다."
+   },
+   {
+    "who": "여",
+    "text": "중요한 부분만 간단히 메모하고 나중에 정리하는 것이 더 효과적입니다."
+   }
+  ],
+  "stem": "여자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "수업 시간에는 메모를 하지 않는 것이 좋다.",
+   "메모는 나중에 버리는 것이 좋다.",
+   "선생님의 설명은 모두 적어야 한다.",
+   "메모는 중요한 부분만 간단히 하는 것이 좋다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "여자는 모든 것을 적으려다 설명을 놓치기 쉬우므로 중요한 부분만 간단히 메모하자고 했습니다. 메모를 하지 말자거나 설명을 모두 적어야 한다는 말은 아닙니다.",
+   "en": "She says trying to write everything makes you miss the explanation, so note only the key points briefly. She does not say to stop taking notes or to copy everything.",
+   "ja": "すべて書こうとすると説明を聞き逃すので、重要な所だけ簡単にメモしようと言っています。メモをするな・全部書くべきとは言っていません。",
+   "zh": "她说想把所有内容都记下来容易漏听讲解，所以只简要记重点。没有说不做笔记或必须全记。",
+   "vi": "Cô ấy nói cố ghi hết thì dễ bỏ lỡ lời giảng, nên chỉ ghi ngắn gọn phần quan trọng. Không nói đừng ghi chép hay phải chép hết."
+  }
+ },
+ {
+  "id": "i-l-50",
+  "tier": "i",
+  "area": "listen",
+  "no": 50,
+  "type": "main_idea",
+  "lines": [
+   {
+    "who": "남",
+    "text": "저는 해마다 연말에 고마운 사람들에게 짧은 편지를 씁니다. 바쁘다는 이유로 미뤄 두었던 마음을 전할 수 있어서 좋습니다."
+   },
+   {
+    "who": "남",
+    "text": "받는 사람들도 생각보다 많이 기뻐합니다. 한 줄이라도 마음을 표현해 보세요."
+   }
+  ],
+  "stem": "남자의 중심 생각은 무엇입니까?",
+  "opts": [
+   "편지보다 전화가 더 좋다.",
+   "편지는 길게 써야 한다.",
+   "연말에는 일이 많아 바쁘다.",
+   "고마운 마음은 표현하는 것이 좋다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "남자는 짧은 편지로라도 고마운 마음을 전하자고 권하고 있습니다. 편지를 길게 써야 한다거나 전화가 더 좋다는 말은 하지 않았습니다.",
+   "en": "He encourages sending thanks even in a short letter. He does not say letters must be long or that calls are better.",
+   "ja": "短い手紙でも感謝の気持ちを伝えようと勧めています。長く書くべき・電話の方が良いとは言っていません。",
+   "zh": "他劝大家哪怕写短信也要表达感谢。没有说信要写长或打电话更好。",
+   "vi": "Anh ấy khuyên hãy gửi lời cảm ơn dù chỉ bằng lá thư ngắn. Không nói thư phải dài hay gọi điện tốt hơn."
+  }
+ }
+]

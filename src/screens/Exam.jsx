@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useApp, Bar, IconArrow, IconCheck, IconPlay, Marked, PlayingBars } from '../ui.jsx';
-import { QUESTIONS, QUESTION_BY_ID, READ_INSTR, READ_TYPES, LISTEN_TYPES } from '../data.js';
-import { MODES, buildSession, displayAnswer, displayOptions, typeStats } from '../logic.js';
+import { QUESTION_BY_ID, READ_INSTR, READ_TYPES, LISTEN_TYPES, TIER_IDS, TIERS, tierCounts, typePool } from '../data.js';
+import { MODES, buildSession, displayAnswer, displayOptions, modeCount, modeMinutes, typeStats, areaStats } from '../logic.js';
 import { estimateSeconds, speakLines, stopSpeech } from '../speech.js';
 import { recordAnswer } from '../storage.js';
 import { mmss, newSeed } from '../util.js';
@@ -80,7 +80,10 @@ export function Review({ q, picked }) {
 /* ---------------- mode selection ---------------- */
 export function ExamSelect() {
   const { t, tp, db, go, speech, setSession } = useApp();
+  const [tier, setTier] = useState('b');
   const listenBlocked = !speech.supported || speech.hasKo === false;
+  const counts = tierCounts(tier);
+  const tierMeta = TIERS.find((x) => x.id === tier) || TIERS[0];
 
   const start = (cfg) => {
     const s = buildSession({ ...cfg, wrong: db.wrong, seed: newSeed() });
@@ -92,18 +95,53 @@ export function ExamSelect() {
   return (
     <main className="page narrow">
       <p className="lead">{t('examLead')}</p>
+
+      <div className="tier-seg" role="group" aria-label={t('pickTier')}>
+        {TIER_IDS.map((id) => (
+          <button
+            key={id}
+            type="button"
+            className="seg-btn tier-btn"
+            aria-pressed={tier === id}
+            onClick={() => setTier(id)}
+          >
+            <span className="tier-name">{t(`tier_${id}`)}</span>
+            <span className="tier-sub">{t(`tierExam_${id}`)}</span>
+          </button>
+        ))}
+      </div>
+
+      <p className="sm muted exam-range">
+        {t('examRange', { l: counts.listen, r: counts.read, n: counts.total })}
+        {tier === 'b' ? '' : ` · ${t('examNoWriting')}`}
+      </p>
+
       <ul className="mode-list">
         {MODES.map((m) => {
-          const blocked = m.area === 'listen' && listenBlocked;
-          const area = t(`area_${m.area}`);
+          const n = modeCount(tier, m.id);
+          const min = modeMinutes(tier, m.id);
+          const blocked = listenBlocked && (m.id === 'listen' || m.id === 'all');
           return (
             <li key={m.id}>
-              <button type="button" className="mode-row" disabled={blocked} onClick={() => start({ kind: 'exam', mode: m.id })}>
-                <span className="mode-level" aria-hidden="true">{m.level === 1 ? 'I' : 'II'}</span>
+              <button
+                type="button"
+                className="mode-row"
+                disabled={blocked}
+                onClick={() => start({ kind: 'exam', tier, mode: m.id, skipListen: listenBlocked })}
+              >
+                <span className="mode-level tabular" aria-hidden="true">{n}</span>
                 <span className="mode-main">
-                  <span className="mode-title">{`TOPIK ${m.level === 1 ? 'I' : 'II'} · ${area}`}</span>
-                  <span className="mode-sub tabular">{t('modeMeta', { n: m.n, min: m.minutes })}</span>
-                  <span className="mode-real">{t('modeReal', { area, q: m.realQ, min: m.realMin })}</span>
+                  <span className="mode-title">{t(`mode_${m.id}`)}</span>
+                  <span className="mode-sub tabular">
+                    {m.id === 'quick' ? t('modeQuickSub') : t('modeMeta', { n, min })}
+                  </span>
+                  {m.id === 'quick' ? null : m.id === 'all' ? (
+                    <span className="mode-real">
+                      {t('realAll', { l: counts.listen, lm: tierMeta.listenMin, r: counts.read, rm: tierMeta.readMin })}
+                    </span>
+                  ) : (
+                    <span className="mode-real">{t('realExamLine', { n, min })}</span>
+                  )}
                 </span>
                 <IconArrow size={18} />
               </button>
@@ -121,12 +159,17 @@ export function ExamSelect() {
         <summary>{t('typePractice')}</summary>
         <ul className="rows">
           {[...READ_TYPES.map((x) => x.code), ...LISTEN_TYPES].map((code) => {
-            const count = QUESTIONS.filter((q) => q.type === code).length;
+            const count = typePool(code, tier).length;
             const isListen = code.startsWith('l_');
             const blocked = isListen && listenBlocked;
             return (
               <li key={code}>
-                <button type="button" className="row" disabled={blocked || count === 0} onClick={() => start({ kind: 'type', type: code })}>
+                <button
+                  type="button"
+                  className="row"
+                  disabled={blocked || count === 0}
+                  onClick={() => start({ kind: 'type', type: code, tier })}
+                >
                   <span className="row-main">
                     <span className="row-title">{t(`type_${code}`)}</span>
                     <span className="row-sub">
@@ -279,7 +322,7 @@ export function QuestionScreen() {
     const orig = item.perm[session.picked];
     const wrong = { ...db.wrong };
     if (!good) {
-      wrong[q.id] = { qid: q.id, level: session.level, area: q.area, type: q.type, picked: orig, at: Date.now(), reviewAt: null };
+      wrong[q.id] = { qid: q.id, tier: q.tier, level: q.tier === 'b' ? 1 : 2, area: q.area, type: q.type, picked: orig, at: Date.now(), reviewAt: null };
     } else if (wrong[q.id]) {
       delete wrong[q.id]; // answered correctly this time
     }
@@ -300,7 +343,8 @@ export function QuestionScreen() {
       <main className="page narrow with-bar">
         <div className="session-top">
           <span className="count tabular">{`${session.idx + 1}/${total}`}</span>
-          <span className="chip">{`TOPIK ${session.level === 1 ? 'I' : 'II'}`}</span>
+          <span className="chip">{t(`tier_${q.tier}`)}</span>
+          <span className="chip tabular">{t('itemNo', { n: q.no })}</span>
           <span className="chip">{t(`area_${q.area}`)}</span>
           <span className="chip">{t(`type_${q.type}`)}</span>
         </div>
@@ -377,10 +421,25 @@ export function ResultScreen() {
   const correct = session.answers.filter((a) => a.ok).length;
   const rate = total > 0 ? Math.round((correct / total) * 100) : 0;
   const byType = typeStats(session.answers);
+  const byArea = areaStats(session.answers);
   const misses = session.answers.filter((a) => !a.ok);
+  const showAreas = (session.area === 'all' || session.area === 'mix') && byArea.listen.total > 0 && byArea.read.total > 0;
+  const name =
+    session.kind === 'exam'
+      ? `${t(`tier_${session.tier}`)} · ${t(`mode_${session.mode || 'all'}`)}`
+      : session.kind === 'type'
+        ? `${t(`tier_${session.tier}`)} · ${t(`type_${session.type}`)}`
+        : t('wrongNote');
 
   const retry = () => {
-    const s = buildSession({ kind: session.kind, mode: session.mode, type: session.type, wrong: db.wrong, seed: newSeed() });
+    const s = buildSession({
+      kind: session.kind,
+      tier: session.tier,
+      mode: session.mode,
+      type: session.type,
+      wrong: db.wrong,
+      seed: newSeed(),
+    });
     if (s.items.length === 0) return;
     setSession(s);
     go('q');
@@ -389,14 +448,27 @@ export function ResultScreen() {
   return (
     <main className="page narrow">
       <div className="result-head">
-        <p className="sm muted">
-          {t('resultFor', {
-            name: session.mode ? `TOPIK ${session.level === 1 ? 'I' : 'II'} ${t(`area_${session.area}`)}` : t('typePractice'),
-          })}
-        </p>
+        <p className="sm muted">{t('resultFor', { name })}</p>
         <p className="hero tabular result-score">{t('scoreLine', { c: correct, n: total })}</p>
         <p className="lg">{t('rateLine', { r: rate })}</p>
       </div>
+
+      {showAreas ? (
+        <section className="surface">
+          <h2 className="title">{t('byArea')}</h2>
+          <ul className="type-rows">
+            {['listen', 'read'].map((a) => (
+              <li key={a}>
+                <div className="type-row-head">
+                  <span>{t(`area_${a}`)}</span>
+                  <span className="tabular">{`${byArea[a].ok}/${byArea[a].total}`}</span>
+                </div>
+                <Bar value={byArea[a].ok} max={byArea[a].total} label={t(`area_${a}`)} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       {Object.keys(byType).length > 0 ? (
         <section className="surface">

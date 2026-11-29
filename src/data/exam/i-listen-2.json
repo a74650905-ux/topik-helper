@@ -1,0 +1,346 @@
+[
+ {
+  "id": "i-l-11",
+  "tier": "i",
+  "area": "listen",
+  "no": 11,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "주말에 이사한다고 들었어요. 제가 도와드릴까요?"
+   },
+   {
+    "who": "남",
+    "text": "그래 주시면 정말 고맙겠어요. 짐이 많아서 혼자서는 힘들 것 같아요."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "짐을 모두 버렸어요.",
+   "저는 이사를 한 적이 없어요.",
+   "그럼 토요일 아침에 몇 시에 가면 될까요?",
+   "네, 지난달에 이사했어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 도움을 받겠다고 했으므로 언제 가면 되는지 묻는 말이 자연스럽습니다. 다른 보기는 도움을 약속한 뒤에 이어지는 말이 아닙니다.",
+   "en": "The man accepted the offer, so asking what time to come on Saturday fits. The other options do not follow a promise to help.",
+   "ja": "男性が手伝いを受けると言ったので、何時に行けばよいか聞く言葉が自然です。他は手伝いを約束した後に続く言葉ではありません。",
+   "zh": "男人接受了帮助，所以问几点去最自然。其他选项不是答应帮忙后该说的话。",
+   "vi": "Người đàn ông nhận lời giúp nên hỏi mấy giờ đến là tự nhiên. Các câu khác không nối sau lời nhận giúp."
+  }
+ },
+ {
+  "id": "i-l-12",
+  "tier": "i",
+  "area": "listen",
+  "no": 12,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "내일 회의 자료는 다 만들었어요?"
+   },
+   {
+    "who": "여",
+    "text": "아직요. 숫자를 다시 확인해야 해서 오후까지 걸릴 것 같아요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 제가 확인하는 일을 도와드릴까요?"
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "숫자는 제가 다 만들었어요.",
+   "회의는 다음 주에 해요.",
+   "네, 그럼 같이 확인해 주세요.",
+   "자료는 다 버렸어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 확인을 도와주겠다고 했으므로 부탁하는 '같이 확인해 주세요'가 알맞습니다. 다른 보기는 이미 자료를 다 만들었거나 버렸다는 말이라 앞의 내용과 맞지 않습니다.",
+   "en": "The man offered to help check the numbers, so accepting ('같이 확인해 주세요') fits. The others say the work is finished or thrown away, contradicting her.",
+   "ja": "男性が確認を手伝うと言ったので、お願いする「같이 확인해 주세요」が合います。他は資料が完成した・捨てたという内容で前と合いません。",
+   "zh": "男人提出帮忙核对，所以拜托他“같이 확인해 주세요”合适。其他选项说资料已完成或已扔掉，与前面不符。",
+   "vi": "Người đàn ông đề nghị giúp kiểm tra nên nhờ '같이 확인해 주세요' là đúng. Các câu khác nói đã xong hoặc đã bỏ, trái với lời cô ấy."
+  }
+ },
+ {
+  "id": "i-l-13",
+  "tier": "i",
+  "area": "listen",
+  "no": 13,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 주말에 아이들과 어디 가세요?"
+   },
+   {
+    "who": "남",
+    "text": "글쎄요. 비가 온다니까 고민이에요."
+   }
+  ],
+  "stem": "여자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "주말에도 회사에 가요.",
+   "저는 아이가 없어요.",
+   "그럼 실내에서 할 수 있는 곳은 어때요?",
+   "비는 작년에도 왔어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 비 때문에 고민한다고 했으므로 실내 장소를 제안하는 말이 자연스럽습니다. 나머지는 고민에 대한 대답이나 제안이 되지 않습니다.",
+   "en": "The man worries about rain, so suggesting an indoor place fits. The others do not answer his concern with a suggestion.",
+   "ja": "男性が雨で悩んでいると言ったので、室内の場所を提案する言葉が自然です。他は悩みへの答えや提案になりません。",
+   "zh": "男人说因为下雨而烦恼，所以建议室内场所最自然。其他选项不是对他的烦恼的回答或建议。",
+   "vi": "Người đàn ông lo vì mưa nên gợi ý địa điểm trong nhà là tự nhiên. Các câu khác không phải lời đáp hay gợi ý cho nỗi lo đó."
+  }
+ },
+ {
+  "id": "i-l-14",
+  "tier": "i",
+  "area": "listen",
+  "no": 14,
+  "type": "next_line",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이 책을 선물로 드리려고 하는데 포장해 주실 수 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 리본은 어떤 색으로 해 드릴까요?"
+   }
+  ],
+  "stem": "남자는 이어서 무엇이라고 말하겠습니까?",
+  "opts": [
+   "포장은 필요 없어요.",
+   "책은 제 것이 아닙니다.",
+   "파란색으로 해 주세요.",
+   "리본을 샀어요."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "여자가 리본 색을 물었으므로 색을 골라 대답하는 '파란색으로 해 주세요'가 알맞습니다. 나머지는 색을 묻는 질문에 대한 대답이 아닙니다.",
+   "en": "She asked which ribbon colour he wants, so naming a colour ('파란색으로') fits. The others do not answer the question about colour.",
+   "ja": "リボンの色を聞かれたので、色を答える「파란색으로 해 주세요」が合います。他は色の質問への答えではありません。",
+   "zh": "她问缎带要什么颜色，所以回答颜色的“파란색으로 해 주세요”合适。其他选项不是对颜色问题的回答。",
+   "vi": "Cô ấy hỏi màu ruy băng nên trả lời màu '파란색으로 해 주세요' là đúng. Các câu khác không trả lời câu hỏi về màu."
+  }
+ },
+ {
+  "id": "i-l-15",
+  "tier": "i",
+  "area": "listen",
+  "no": 15,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "여",
+    "text": "팀장님, 고객사에서 연락이 왔는데 계약서에 서명이 빠져 있다고 합니다."
+   },
+   {
+    "who": "남",
+    "text": "아, 제가 확인해 볼게요. 고객사에 팩스로 다시 보내 달라고 하세요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "회의실을 예약한다.",
+   "계약서에 서명한다.",
+   "고객사에 다시 보내 달라고 한다.",
+   "팀장님께 커피를 드린다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "남자가 '고객사에 팩스로 다시 보내 달라고 하세요'라고 했으므로 여자는 고객사에 연락해 다시 보내 달라고 할 것입니다. 서명은 계약서를 받은 뒤의 일입니다.",
+   "en": "The manager told her to ask the client to send it again by fax, so she will contact the client. Signing comes after the document arrives.",
+   "ja": "「고객사にファックスで送り直すよう言ってください」と言われたので、女性は顧客に連絡して再送を頼みます。署名は書類が届いた後のことです。",
+   "zh": "经理说“让客户用传真再发一次”，所以女人会联系客户请对方重发。签名是收到合同后的事。",
+   "vi": "Quản lý nói 'hãy bảo khách hàng gửi lại bằng fax', nên cô ấy sẽ liên hệ khách hàng. Ký là việc sau khi nhận được hợp đồng."
+  }
+ },
+ {
+  "id": "i-l-16",
+  "tier": "i",
+  "area": "listen",
+  "no": 16,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "오늘 저녁 모임 장소는 정했어요?"
+   },
+   {
+    "who": "여",
+    "text": "아직요. 사람이 많으니까 예약을 해야 할 것 같아요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 제가 식당에 전화해서 예약할게요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "모임을 취소한다.",
+   "식당을 예약한다.",
+   "장소를 물어본다.",
+   "여자에게 전화를 건다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 직접 식당에 전화해 예약하겠다고 했으므로 식당을 예약할 것입니다. 모임을 취소하거나 장소를 묻는 말은 없습니다.",
+   "en": "He said he would call the restaurant and book, so he will make the reservation. Nothing is said about cancelling or asking for the place.",
+   "ja": "自分が食堂に電話して予約すると言ったので、食堂を予約します。取り消しや場所を聞く話はありません。",
+   "zh": "男人说自己给餐厅打电话预订，所以他会去预订。没有说要取消或问地点。",
+   "vi": "Anh ấy nói sẽ gọi nhà hàng để đặt nên sẽ đặt bàn. Không có chuyện hủy hay hỏi địa điểm."
+  }
+ },
+ {
+  "id": "i-l-17",
+  "tier": "i",
+  "area": "listen",
+  "no": 17,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "여",
+    "text": "출발이 30분밖에 안 남았는데 아직 공항에 도착하지 않았어요?"
+   },
+   {
+    "who": "남",
+    "text": "지금 택시를 타고 가고 있어요. 길이 많이 막혀서요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 제가 탑승 수속을 먼저 할게요. 여권 사진을 보내 주세요."
+   },
+   {
+    "who": "남",
+    "text": "네, 바로 보내 드릴게요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "택시를 부른다.",
+   "탑승 수속을 한다.",
+   "공항으로 출발한다.",
+   "여권을 새로 만든다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 탑승 수속을 먼저 하겠다고 했으므로 수속을 진행할 것입니다. 택시를 타고 가는 사람은 남자이고, 여권을 새로 만든다는 말은 없습니다.",
+   "en": "She said she would check in first, so she will do the check-in. The man is the one in the taxi, and no new passport is mentioned.",
+   "ja": "女性が先に搭乗手続きをすると言ったので手続きをします。タクシーに乗っているのは男性で、旅券を作り直す話はありません。",
+   "zh": "女人说自己先办登机手续，所以她会去办。坐出租车的是男人，也没有说重新办护照。",
+   "vi": "Cô ấy nói sẽ làm thủ tục lên máy bay trước nên sẽ đi làm thủ tục. Người đi taxi là nam, không có chuyện làm hộ chiếu mới."
+  }
+ },
+ {
+  "id": "i-l-18",
+  "tier": "i",
+  "area": "listen",
+  "no": 18,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이 서류를 복사해서 회의 참석자 수만큼 준비해 주세요."
+   },
+   {
+    "who": "여",
+    "text": "네, 몇 장 필요합니까?"
+   },
+   {
+    "who": "남",
+    "text": "여섯 명이 오니까 여섯 장이면 됩니다."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "회의를 취소한다.",
+   "서류를 여섯 장 복사한다.",
+   "참석자에게 전화한다.",
+   "서류를 다시 만든다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "참석자가 여섯 명이라 여섯 장을 복사하면 된다고 했으므로 서류를 여섯 장 복사할 것입니다. 회의 취소나 전화, 새로 만드는 일은 나오지 않았습니다.",
+   "en": "Six people are coming, so six copies are needed; she will copy the document six times. Nothing is said about cancelling, calling or rewriting.",
+   "ja": "参加者が6人なので6枚コピーすればよいと言われたので、6枚コピーします。取り消し・電話・作り直しの話はありません。",
+   "zh": "有六个人参加，所以复印六份即可，因此她会复印六份。没有说取消、打电话或重做。",
+   "vi": "Có sáu người nên chỉ cần sáu bản, vậy cô ấy sẽ photo sáu bản. Không có chuyện hủy, gọi điện hay làm lại."
+  }
+ },
+ {
+  "id": "i-l-19",
+  "tier": "i",
+  "area": "listen",
+  "no": 19,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 주말에 비가 온대요. 야외 촬영은 어떻게 하죠?"
+   },
+   {
+    "who": "남",
+    "text": "그럼 실내 스튜디오를 빌려야겠네요. 제가 알아볼게요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "촬영을 그만둔다.",
+   "실내 스튜디오를 알아본다.",
+   "날씨를 확인한다.",
+   "우산을 산다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 '제가 알아볼게요'라고 했고 앞에서 실내 스튜디오를 빌리자고 했으므로 스튜디오를 알아볼 것입니다. 촬영을 그만두거나 우산을 산다는 말은 없습니다.",
+   "en": "He said he would look into it, after mentioning renting an indoor studio, so he will find a studio. Nothing is said about quitting the shoot or buying an umbrella.",
+   "ja": "「私が調べます」と言い、室内スタジオを借りると話したので、スタジオを探します。撮影をやめる・傘を買う話はありません。",
+   "zh": "男人说“我来查一下”，前面又提到租室内摄影棚，所以他会去找摄影棚。没有说放弃拍摄或买伞。",
+   "vi": "Anh ấy nói 'để tôi tìm hiểu' sau khi nhắc thuê studio trong nhà, nên sẽ tìm studio. Không có chuyện bỏ quay hay mua ô."
+  }
+ },
+ {
+  "id": "i-l-20",
+  "tier": "i",
+  "area": "listen",
+  "no": 20,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "약속 시간이 30분밖에 안 남았는데 아직 준비가 안 됐어요?"
+   },
+   {
+    "who": "여",
+    "text": "금방 끝나요. 옷만 갈아입으면 돼요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 저는 아래에서 차를 대고 기다릴게요."
+   }
+  ],
+  "stem": "남자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "옷을 갈아입는다.",
+   "차를 대고 기다린다.",
+   "약속을 미룬다.",
+   "집으로 돌아간다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 아래에서 차를 대고 기다리겠다고 했으므로 그렇게 할 것입니다. 옷을 갈아입는 사람은 여자이고, 약속을 미루거나 집에 간다는 말은 없습니다.",
+   "en": "He said he would park the car downstairs and wait, so he will do that. The woman is the one changing clothes; there is no talk of postponing or going home.",
+   "ja": "男性が下で車を止めて待つと言ったのでそうします。着替えるのは女性で、約束を延ばす・帰る話はありません。",
+   "zh": "男人说在楼下停车等，所以他会那样做。换衣服的是女人，也没有说推迟约定或回家。",
+   "vi": "Anh ấy nói sẽ đỗ xe ở dưới và chờ nên sẽ làm vậy. Người thay quần áo là nữ, không có chuyện hoãn hẹn hay về nhà."
+  }
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "a-r-91",
+  "tier": "a",
+  "area": "read",
+  "no": 91,
+  "type": "insert",
+  "body": "<주어진 문장> 작은 실천도 여럿이 함께하면 효과가 커진다고 믿기 때문이다.\n환경을 지키는 일은 거창한 실천에서 시작되지 않는다. ① 가까운 거리는 걸어가고, 쓰지 않는 전등을 끄는 것만으로도 충분하다. ② 그러나 이런 실천을 혼자서만 하면 효과가 작다고 느끼기 쉽다. ③ 그래서 지역 주민들이 함께 실천하는 모임이 늘고 있다. ④",
+  "opts": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'믿기 때문이다'는 바로 앞의 내용이 이유임을 나타내므로, 주민 모임이 늘고 있다는 ④ 뒤에 와야 합니다. ③ 앞에서는 '혼자 하면 효과가 작다'는 말과 이유가 서로 맞지 않습니다.",
+   "en": "'믿기 때문이다' gives the reason for what precedes, so it belongs after ④ (groups are growing). Before ③ it would contradict 'alone the effect feels small'.",
+   "ja": "「믿기 때문だ」は直前の内容の理由なので、住民の集まりが増えている④の後に来ます。③の前では「一人では効果が小さい」と理由が合いません。",
+   "zh": "“믿기 때문이다”表示前面内容是理由，所以应放在④（居民团体增加）之后。放在③前与“一个人做效果小”矛盾。",
+   "vi": "'믿기 때문이다' nêu lý do cho câu trước, nên đặt sau ④ (nhóm cư dân tăng). Trước ③ sẽ mâu thuẫn với 'làm một mình thấy ít hiệu quả'."
+  }
+ },
+ {
+  "id": "a-r-92",
+  "tier": "a",
+  "area": "read",
+  "no": 92,
+  "type": "attitude",
+  "body": "오랜 준비 끝에 발표를 마쳤다. 질문이 쏟아졌지만 하나씩 차분히 답했다. 자리로 돌아오자 [[어깨가 가벼워지는 것 같았다.]]",
+  "opts": [
+   "지루하고 무기력한 마음",
+   "불안하고 초조한 마음",
+   "억울하고 분한 마음",
+   "후련하고 뿌듯한 마음"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "어려운 발표를 마치고 어깨가 가벼워졌다고 했으므로 긴장이 풀리고 만족스러운 '후련하고 뿌듯한 마음'입니다. 불안이나 분함, 무기력과는 거리가 있습니다.",
+   "en": "After finishing a hard presentation his shoulders feel light, so he is relieved and satisfied. It is not anxiety, resentment or apathy.",
+   "ja": "難しい発表を終えて肩が軽くなったので、緊張が解けて満足した「후련하고 뿌듯한 마음」です。不安・悔しさ・無気力ではありません。",
+   "zh": "结束艰难的发表后肩膀变轻，说明松了口气并感到满足。不是不安、委屈或无力。",
+   "vi": "Sau khi kết thúc phần trình bày khó, vai thấy nhẹ nên là cảm giác nhẹ nhõm, hài lòng. Không phải lo lắng, uất ức hay vô cảm."
+  }
+ },
+ {
+  "id": "a-r-93",
+  "tier": "a",
+  "area": "read",
+  "no": 93,
+  "type": "attitude",
+  "body": "동료가 내가 만든 자료를 자기 것처럼 발표했다. 나는 아무 말도 하지 못하고 [[웃기만 했다.]]",
+  "opts": [
+   "기쁘고 자랑스러운 마음",
+   "감동하고 고마운 마음",
+   "편안하고 만족스러운 마음",
+   "당황스럽고 언짢은 마음"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "자신의 자료를 동료가 자기 것처럼 발표했는데 아무 말도 못 하고 웃기만 했으므로 당황스럽고 언짢은 마음입니다. 기쁘거나 고마운 상황이 아닙니다.",
+   "en": "A colleague presented her work as his own and she could only smile, so she is embarrassed and displeased. It is not joy or gratitude.",
+   "ja": "自分の資料を同僚が自分のもののように発表し、何も言えず笑うしかなかったので、当惑して不快な気持ちです。喜びや感謝ではありません。",
+   "zh": "同事把自己的资料当成他的发表，自己什么也说不出来只能笑，所以是慌张不快的心情。不是高兴或感激。",
+   "vi": "Đồng nghiệp trình bày tài liệu của cô như của mình, cô không nói được gì chỉ cười, nên thấy bối rối và khó chịu. Không phải vui hay biết ơn."
+  }
+ },
+ {
+  "id": "a-r-94",
+  "tier": "a",
+  "area": "read",
+  "no": 94,
+  "type": "attitude",
+  "body": "오랫동안 고쳐지지 않던 문제를 해결했지만, 나보다 후배가 먼저 답을 찾았다. 축하해 주면서도 [[마음 한쪽이 쓰라렸다.]]",
+  "opts": [
+   "전혀 관심이 없는 마음",
+   "크게 기뻐하고 들뜬 마음",
+   "두렵고 불안한 마음",
+   "축하하면서도 아쉽고 자존심이 상한 마음"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "후배를 축하하면서도 마음 한쪽이 쓰라렸다고 했으므로 아쉬움과 자존심이 상한 마음이 함께 있는 것입니다. 무관심하거나 들뜬 마음, 두려움은 아닙니다.",
+   "en": "She congratulates the junior but feels a sting, so there is both goodwill and wounded pride. It is not indifference, excitement or fear.",
+   "ja": "後輩を祝いながら胸の奥が痛んだので、祝う気持ちと悔しさ・傷ついた自尊心が同居しています。無関心・浮かれた気分・恐怖ではありません。",
+   "zh": "一边祝贺后辈一边心里刺痛，说明既有祝贺也有遗憾和自尊心受伤。不是无所谓、兴奋或恐惧。",
+   "vi": "Cô chúc mừng đàn em nhưng lòng vẫn nhói, nên có cả thiện ý lẫn tiếc nuối và tự ái bị tổn thương. Không phải thờ ơ, phấn khích hay sợ hãi."
+  }
+ },
+ {
+  "id": "a-r-95",
+  "tier": "a",
+  "area": "read",
+  "no": 95,
+  "type": "attitude",
+  "body": "버스가 떠난 뒤에야 지갑을 두고 온 것을 알았다. 다음 버스를 기다리며 [[하늘을 한참 올려다보았다.]]",
+  "opts": [
+   "즐겁고 신나는 마음",
+   "뿌듯하고 만족스러운 마음",
+   "조용히 감사한 마음",
+   "난처하고 답답한 마음"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "지갑을 두고 온 것을 알아차리고 버스를 기다리며 하늘을 올려다보는 상황이므로 난처하고 답답한 마음입니다. 즐겁거나 만족스럽거나 감사한 상황이 아닙니다.",
+   "en": "He realises he left his wallet and stares at the sky while waiting, so he is in an awkward, frustrated mood. It is not joy, satisfaction or gratitude.",
+   "ja": "財布を置いてきたと気づき、次のバスを待ちながら空を見上げているので、困って切ない気持ちです。楽しい・満足・感謝ではありません。",
+   "zh": "发现钱包落在车上，等下一班车时望着天空，所以是尴尬郁闷的心情。不是愉快、满足或感激。",
+   "vi": "Anh ấy phát hiện để quên ví, vừa chờ xe vừa nhìn trời, nên thấy khó xử và bế tắc. Không phải vui, hài lòng hay biết ơn."
+  }
+ },
+ {
+  "id": "a-r-96",
+  "tier": "a",
+  "area": "read",
+  "no": 96,
+  "type": "practical",
+  "body": "[청년 창업 지원 프로그램 안내]\n대상: 만 39세 이하 예비 창업자 15명\n기간: 5월 7일 ~ 7월 25일, 매주 화·목 저녁 7시 (총 24회)\n장소: 시청 별관 3층\n신청: 4월 30일까지 온라인 접수, 서류 심사 후 면접\n지원: 교육비 전액 무료, 우수 수료자에게 사무 공간 6개월 제공\n유의: 전체 교육의 80퍼센트 이상 출석해야 수료증 발급",
+  "opts": [
+   "수료증은 출석과 관계없이 발급된다.",
+   "수업은 일주일에 한 번 있다.",
+   "신청은 방문 접수만 가능하다.",
+   "교육비는 전액 무료다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "교육비가 전액 무료라고 했으므로 그 내용이 맞습니다. 수업은 주 2회이고 신청은 온라인으로 하며, 출석률 80퍼센트 이상이어야 수료증이 나옵니다.",
+   "en": "Tuition is free, so that is correct. Classes run twice a week, applications are online, and a certificate needs 80% attendance.",
+   "ja": "教育費が全額無料なのでその内容が合います。授業は週2回、申し込みはオンライン、出席率80％以上で修了証が出ます。",
+   "zh": "教育费全免，所以该项正确。课程每周两次，网上报名，出勤率80%以上才发结业证。",
+   "vi": "Học phí miễn phí toàn bộ nên ý đó đúng. Lớp hai lần mỗi tuần, đăng ký trực tuyến, phải đạt 80% mới có chứng chỉ."
+  }
+ },
+ {
+  "id": "a-r-97",
+  "tier": "a",
+  "area": "read",
+  "no": 97,
+  "type": "long_set",
+  "setId": "adv-set-a",
+  "body": "최근 도시 안에서 작은 텃밭을 가꾸는 사람들이 늘고 있다. 아파트 옥상이나 공원 한쪽에 마련된 텃밭에서 채소를 기르는 것이다. 직접 기른 채소를 먹을 수 있다는 즐거움도 있지만, 이웃과 정보를 나누며 관계를 맺게 된다는 점이 더 큰 장점으로 꼽힌다. 다만 텃밭은 누구나 원하는 만큼 얻을 수 없어 추첨으로 자리를 정하는 경우가 많다.",
+  "prompt": "윗글의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "아파트 옥상에는 텃밭을 만들 수 없다.",
+   "텃밭은 원하는 사람이면 누구나 얻을 수 있다.",
+   "채소를 기르는 재미가 가장 큰 장점으로 꼽힌다.",
+   "텃밭 자리는 추첨으로 정하는 경우가 많다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "텃밭은 원하는 만큼 얻을 수 없어 추첨으로 정하는 경우가 많다고 했으므로 그 내용이 맞습니다. 가장 큰 장점은 이웃과 관계를 맺는 것이고, 옥상에도 텃밭을 만듭니다.",
+   "en": "Plots are often assigned by lottery, so that is correct. The biggest benefit is building ties with neighbours, and rooftops are used for gardens.",
+   "ja": "菜園は希望どおりに得られず抽選で決まることが多いのでその内容が合います。最大の長所は隣人との関係で、屋上にも菜園を作ります。",
+   "zh": "菜园不能随意获得，多用抽签决定，所以该项正确。最大优点是和邻居建立关系，屋顶也能建菜园。",
+   "vi": "Đất vườn thường được phân bằng bốc thăm nên ý đó đúng. Lợi ích lớn nhất là gắn kết hàng xóm, và trên mái cũng làm được vườn."
+  }
+ },
+ {
+  "id": "a-r-98",
+  "tier": "a",
+  "area": "read",
+  "no": 98,
+  "type": "long_set",
+  "setId": "adv-set-a",
+  "body": "최근 도시 안에서 작은 텃밭을 가꾸는 사람들이 늘고 있다. 아파트 옥상이나 공원 한쪽에 마련된 텃밭에서 채소를 기르는 것이다. 직접 기른 채소를 먹을 수 있다는 즐거움도 있지만, 이웃과 정보를 나누며 관계를 맺게 된다는 점이 더 큰 장점으로 꼽힌다. 다만 텃밭은 누구나 원하는 만큼 얻을 수 없어 추첨으로 자리를 정하는 경우가 많다.",
+  "prompt": "글의 목적으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "텃밭 채소의 가격을 알리려고",
+   "아파트 옥상 공사를 안내하려고",
+   "이웃 간의 갈등을 해결하려고",
+   "도시 텃밭의 장점과 이용 조건을 소개하려고"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "도시 텃밭이 늘어난 배경과 장점, 추첨으로 자리를 정한다는 조건을 설명하고 있으므로 장점과 이용 조건을 소개하려는 글입니다. 가격이나 갈등 해결, 공사 안내가 아닙니다.",
+   "en": "It explains why urban gardens are growing, their benefits and the lottery condition, so it introduces benefits and how to use them.",
+   "ja": "都市菜園が増えた背景と長所、抽選という条件を説明しているので、長所と利用条件の紹介です。価格・対立解決・工事案内ではありません。",
+   "zh": "说明城市菜园增加的背景、优点和抽签条件，所以是介绍优点和使用条件。不是价格、解决矛盾或施工通知。",
+   "vi": "Bài giải thích lý do vườn đô thị tăng, ưu điểm và điều kiện bốc thăm, nên là giới thiệu ưu điểm và cách sử dụng. Không phải giá, giải quyết mâu thuẫn hay thông báo thi công."
+  }
+ },
+ {
+  "id": "a-r-99",
+  "tier": "a",
+  "area": "read",
+  "no": 99,
+  "type": "long_set",
+  "setId": "adv-set-b",
+  "body": "한 기업이 실패한 프로젝트의 사례를 사내에 공유하는 제도를 만들었다. 성공 사례만 공유하면 같은 실수를 반복하게 된다는 판단에서였다. 처음에는 실패를 드러내는 것을 꺼리는 직원이 많았다. 그러나 시간이 지나면서 비슷한 문제를 겪는 팀이 늘었고, 같은 실수가 반복되는 일이 줄었다.",
+  "prompt": "윗글의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "성공 사례만 공유하는 제도를 만들었다.",
+   "직원들은 처음부터 제도에 적극적이었다.",
+   "제도를 도입한 뒤 실수가 늘었다.",
+   "실패한 프로젝트의 사례를 공유하는 제도를 만들었다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "실패한 프로젝트의 사례를 공유하는 제도를 만들었다고 했으므로 그 내용이 맞습니다. 처음에는 꺼리는 직원이 많았고, 제도 뒤에는 같은 실수가 줄었습니다.",
+   "en": "A system to share failed project cases was created, so that is correct. At first many staff were reluctant, and repeated mistakes fell afterwards.",
+   "ja": "失敗したプロジェクトの事例を共有する制度を作ったのでその内容が合います。最初は抵抗する社員が多く、導入後は同じ失敗が減りました。",
+   "zh": "公司建立了共享失败项目案例的制度，所以该项正确。起初很多员工不愿公开，制度实施后同样的失误减少了。",
+   "vi": "Công ty lập chế độ chia sẻ các dự án thất bại nên ý đó đúng. Ban đầu nhiều nhân viên e ngại, sau đó lỗi lặp lại giảm."
+  }
+ },
+ {
+  "id": "a-r-100",
+  "tier": "a",
+  "area": "read",
+  "no": 100,
+  "type": "long_set",
+  "setId": "adv-set-b",
+  "body": "한 기업이 실패한 프로젝트의 사례를 사내에 공유하는 제도를 만들었다. 성공 사례만 공유하면 같은 실수를 반복하게 된다는 판단에서였다. 처음에는 실패를 드러내는 것을 꺼리는 직원이 많았다. 그러나 시간이 지나면서 비슷한 문제를 겪는 팀이 늘었고, 같은 실수가 반복되는 일이 줄었다.",
+  "prompt": "글의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "이 제도는 곧 폐지될 예정이다.",
+   "성공 사례만 공유해야 효과가 있다.",
+   "실패는 가능한 한 숨기는 것이 좋다.",
+   "실패 사례를 공유하면 같은 실수를 줄일 수 있다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "실패 사례를 공유한 뒤 같은 실수가 줄었다는 내용이므로 실패를 공유하면 실수를 줄일 수 있다는 것이 중심 생각입니다. 성공 사례만 공유하거나 실패를 숨기자는 말은 없습니다.",
+   "en": "Sharing failures reduced repeated mistakes, so the main idea is that sharing failures cuts the same errors. It does not argue for sharing only successes or hiding failures.",
+   "ja": "失敗事例を共有した後、同じ失敗が減ったので、失敗の共有が同じ失敗を減らすというのが中心です。成功事例だけ共有・失敗を隠すとは言っていません。",
+   "zh": "共享失败案例后同样的失误减少，所以中心思想是共享失败能减少同样的错误。没有说只共享成功案例或隐藏失败。",
+   "vi": "Chia sẻ thất bại giúp giảm lỗi lặp lại, nên ý chính là chia sẻ thất bại sẽ giảm lỗi. Không nói chỉ chia sẻ thành công hay giấu thất bại."
+  }
+ }
+]

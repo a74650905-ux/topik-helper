@@ -87,6 +87,8 @@ function validWrong(w, isKnownQid) {
       isObj(e) &&
       e.qid === k &&
       isInt(e.level, 1, 2) &&
+      (// v4 adds the track; older records without it stay valid and are read from the bank.
+        e.tier === undefined || e.tier === 'b' || e.tier === 'i' || e.tier === 'a') &&
       (e.area === 'read' || e.area === 'listen') &&
       typeof e.type === 'string' &&
       isInt(e.picked, 0, 3) &&

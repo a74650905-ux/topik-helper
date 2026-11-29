@@ -1,28 +1,600 @@
 [
-{"type":"order","levels":[1,2],"setId":"","body":"(가) 어제 저는 친구와 영화관에 갔습니다.\n(나) 영화가 끝난 후에 근처 식당에서 저녁도 먹었습니다.\n(다) 먼저 표를 사고 팝콘도 샀습니다.","prompt":"","opts":["(가)-(다)-(나)","(가)-(나)-(다)","(나)-(가)-(다)","(다)-(나)-(가)"],"ans":0,"ex":{"ko":"영화관에 갔다는 (가)가 먼저 나오고, 표를 산 (다), 영화가 끝난 뒤의 일인 (나) 순서가 자연스럽습니다. 저녁 식사는 영화가 끝난 후의 일이므로 표를 사는 일보다 앞에 올 수 없습니다.","en":"(가) comes first because it says they went to the cinema, then (다) about buying tickets, and finally (나) about what happened after the movie. Dinner happens after the movie ends, so it cannot come before buying tickets.","ja":"映画館に行ったという(가)が最初で、チケットを買った(다)、映画が終わった後の(나)の順が自然です。夕食は映画が終わった後のことなので、チケットを買うことより前には来られません。","zh":"先说去了电影院的(가),然后是买票的(다),最后是电影结束后的(나),顺序最自然。晚饭是电影结束以后的事,所以不可能排在买票之前。","vi":"(가) nói đã đến rạp phim nên đứng đầu, sau đó là (다) mua vé, cuối cùng là (나) việc sau khi phim kết thúc. Bữa tối diễn ra sau khi phim hết nên không thể đứng trước việc mua vé."}},
-{"type":"order","levels":[1,2],"setId":"","body":"(가) 그래서 오늘은 우산을 가지고 나왔습니다.\n(나) 어제 일기예보에서 오늘 비가 온다고 했습니다.\n(다) 아침에 일어나 보니 정말 비가 오고 있었습니다.","prompt":"","opts":["(가)-(나)-(다)","(나)-(다)-(가)","(다)-(가)-(나)","(나)-(가)-(다)"],"ans":1,"ex":{"ko":"일기예보를 들은 (나), 아침에 비가 오는 것을 본 (다), 그래서 우산을 챙긴 (가) 순서로 이어집니다. (가)의 '그래서'는 비가 오는 것을 확인한 뒤의 결과이므로 (다) 앞에 올 수 없습니다.","en":"The order is (나) hearing the forecast, (다) seeing the rain in the morning, and (가) taking an umbrella as a result. The word 그래서 in (가) shows a result of seeing the rain, so (가) cannot come before (다).","ja":"天気予報を聞いた(나)、朝に雨を見た(다)、そして傘を持った(가)の順につながります。(가)の「그래서」は雨を確認した結果なので、(다)より前には来られません。","zh":"顺序是听了天气预报的(나)、早上看到下雨的(다)、因此带了伞的(가)。(가)中的“그래서”是确认下雨后的结果,所以不能排在(다)之前。","vi":"Thứ tự là (나) nghe dự báo thời tiết, (다) thấy trời mưa vào buổi sáng, rồi (가) mang ô theo. Từ 그래서 trong (가) là kết quả của việc thấy mưa nên (가) không thể đứng trước (다)."}},
-{"type":"order","levels":[1,2],"setId":"","body":"(가) 하지만 요즘은 스마트폰으로 쉽게 길을 찾을 수 있습니다.\n(나) 예전에는 낯선 곳에 가려면 지도를 펴 보아야 했습니다.\n(다) 그래서 지도를 가지고 다니는 사람이 거의 없어졌습니다.","prompt":"","opts":["(가)-(다)-(나)","(나)-(다)-(가)","(나)-(가)-(다)","(다)-(나)-(가)"],"ans":2,"ex":{"ko":"예전의 모습을 말한 (나), 달라진 지금을 말한 (가), 그 결과를 말한 (다) 순서입니다. (다)의 '그래서'는 스마트폰으로 길을 찾는다는 (가)의 결과이므로 (나) 바로 뒤에는 올 수 없습니다.","en":"The order is (나) describing the past, (가) describing how things changed, and (다) giving the result. The word 그래서 in (다) is a result of finding routes by smartphone in (가), so (다) cannot follow (나) directly.","ja":"昔の様子を述べた(나)、変わった今を述べた(가)、その結果を述べた(다)の順です。(다)の「그래서」はスマートフォンで道を探せるという(가)の結果なので、(나)の直後には来られません。","zh":"顺序是讲过去的(나)、讲现在变化的(가)、讲结果的(다)。(다)中的“그래서”是用智能手机找路这一(가)的结果,所以不能紧跟在(나)后面。","vi":"Thứ tự là (나) nói về quá khứ, (가) nói về hiện tại đã thay đổi, và (다) nói về kết quả. Từ 그래서 trong (다) là kết quả của việc tìm đường bằng điện thoại ở (가) nên (다) không thể đứng ngay sau (나)."}},
-{"type":"order","levels":[1,2],"setId":"","body":"(가) 그런데 약속 장소에 도착해 보니 친구가 먼저 와 있었습니다.\n(나) 저는 오늘 친구를 만나기로 해서 일찍 집을 나왔습니다.\n(다) 길이 막혀서 약속 시간에 늦을까 봐 걱정했습니다.","prompt":"","opts":["(가)-(나)-(다)","(나)-(가)-(다)","(다)-(나)-(가)","(나)-(다)-(가)"],"ans":3,"ex":{"ko":"집을 나온 (나), 길이 막혀 걱정한 (다), 도착해서 친구를 본 (가) 순서로 이야기가 이어집니다. 도착한 뒤에 늦을까 봐 걱정하는 것은 맞지 않으므로 (가) 뒤에 (다)가 올 수 없습니다.","en":"The story goes (나) leaving home, (다) worrying because of traffic, and (가) arriving and seeing the friend. Worrying about being late after already arriving does not make sense, so (다) cannot come after (가).","ja":"家を出た(나)、道が混んで心配した(다)、到着して友達に会った(가)の順で話が続きます。到着した後に遅れないか心配するのは不自然なので、(가)の後に(다)は来られません。","zh":"故事按离开家的(나)、因堵车而担心的(다)、到达后看到朋友的(가)的顺序展开。到达之后才担心迟到不合理,所以(다)不能排在(가)之后。","vi":"Câu chuyện đi theo thứ tự (나) rời nhà, (다) lo lắng vì tắc đường, rồi (가) đến nơi và thấy bạn. Đã đến nơi rồi mà còn lo trễ giờ thì không hợp lý nên (다) không thể đứng sau (가)."}},
-{"type":"order","levels":[1,2],"setId":"","body":"(가) 그 후부터는 매일 아침 삼십 분씩 걷기로 했습니다.\n(나) 건강 검진에서 운동이 부족하다는 말을 들었습니다.\n(다) 처음에는 힘들었지만 지금은 걷는 시간이 기다려집니다.","prompt":"","opts":["(가)-(나)-(다)","(다)-(나)-(가)","(나)-(가)-(다)","(가)-(다)-(나)"],"ans":2,"ex":{"ko":"운동이 부족하다는 말을 들은 (나), 걷기로 결심한 (가), 시간이 지난 지금의 모습인 (다) 순서입니다. (가)의 '그 후부터는'은 앞선 일이 있어야 쓸 수 있으므로 (가)가 첫 문장이 될 수 없습니다.","en":"The order is (나) being told to exercise more, (가) deciding to walk, and (다) describing how it feels now. The phrase 그 후부터는 in (가) needs an earlier event, so (가) cannot be the first sentence.","ja":"運動不足だと言われた(나)、歩くと決めた(가)、時間がたった今の様子の(다)の順です。(가)の「그 후부터는」は前の出来事が必要なので、(가)が最初の文にはなれません。","zh":"顺序是被告知运动不足的(나)、决定走路的(가)、时间过去后现在情况的(다)。(가)中的“그 후부터는”需要前面有某件事,所以(가)不能作为第一句。","vi":"Thứ tự là (나) được nói là thiếu vận động, (가) quyết định đi bộ, và (다) tình trạng hiện tại sau một thời gian. Cụm 그 후부터는 trong (가) cần có sự việc trước đó nên (가) không thể là câu đầu tiên."}},
-{"type":"insert","levels":[2],"setId":"","body":"<주어진 문장> 이 때문에 주말에는 가게 앞에 줄이 길게 생깁니다.\n우리 동네 빵집은 값이 싸고 맛도 좋아서 인기가 많습니다. ① 그 가게의 빵은 매일 아침 주인이 직접 만듭니다. ② 가장 인기 있는 빵은 따뜻한 단팥빵입니다. ③ 저는 일요일마다 가족과 함께 그곳에 갑니다. ④ 집에서 걸어서 오 분이면 도착합니다.","prompt":"","opts":["①","②","③","④"],"ans":0,"ex":{"ko":"'이 때문에'는 바로 앞의 원인을 받으므로 빵집이 인기가 많다는 첫 문장 뒤가 알맞습니다. 다른 위치 앞에는 줄이 생기는 원인이 될 만한 내용이 없고 '그 가게'라는 표현도 이어지지 않습니다.","en":"The phrase 이 때문에 refers to the cause right before it, so it fits after the first sentence saying the bakery is popular. The other positions are not preceded by a cause for the long line, and the following mention of 그 가게 would no longer connect well.","ja":"「이 때문에」は直前の原因を受けるので、パン屋が人気だという最初の文の後が適切です。他の位置の前には行列ができる原因になる内容がありません。","zh":"“이 때문에”承接紧挨着的原因,所以放在说面包店很受欢迎的第一句之后最合适。其他位置前面都没有能成为排长队原因的内容。","vi":"Cụm 이 때문에 nhận lấy nguyên nhân ngay trước nó nên hợp nhất sau câu đầu nói tiệm bánh rất được ưa chuộng. Các vị trí khác không có nội dung nào làm nguyên nhân cho việc xếp hàng dài."}},
-{"type":"insert","levels":[2],"setId":"","body":"<주어진 문장> 그래서 저는 일곱 시 전에 지하철을 탑니다.\n저는 매일 지하철로 회사에 갑니다. ① 아침 여덟 시가 넘으면 사람이 너무 많아서 서 있기도 힘듭니다. ② 일곱 시 전에 타면 자리에 앉아서 책을 읽을 수 있습니다. ③ 퇴근할 때는 시간이 정해져 있지 않아서 천천히 갑니다. ④","prompt":"","opts":["①","②","③","④"],"ans":1,"ex":{"ko":"'그래서'는 이유 뒤에 오며, 여덟 시가 넘으면 사람이 너무 많다는 문장이 그 이유가 됩니다. 그 뒤의 '일곱 시 전에 타면 앉아서 읽을 수 있다'는 문장도 주어진 문장 다음에 와야 자연스럽게 이어집니다.","en":"The word 그래서 follows a reason, and the sentence saying it is too crowded after eight o'clock is that reason. The next sentence about sitting and reading when riding before seven also connects naturally right after the given sentence.","ja":"「그래서」は理由の後に来ますが、八時を過ぎると人が多すぎるという文がその理由です。その次の「七時前に乗れば座って読める」という文も、与えられた文の後に来ると自然につながります。","zh":"“그래서”接在理由之后,八点以后人太多这句话就是理由。后面“七点前乘车可以坐着读书”也要接在所给句子之后才自然。","vi":"Từ 그래서 đứng sau lý do, và câu nói sau tám giờ quá đông người chính là lý do đó. Câu sau về việc đi trước bảy giờ thì được ngồi đọc sách cũng nối tự nhiên ngay sau câu cho sẵn."}},
-{"type":"insert","levels":[2],"setId":"","body":"<주어진 문장> 하지만 요즘은 많은 사람이 종이책 대신 전자책을 읽습니다.\n책을 읽는 방법은 시대에 따라 달라졌습니다. ① 예전에는 책을 읽으려면 서점이나 도서관에 가서 종이책을 구해야 했습니다. ② 그래서 책 한 권을 구하는 데도 시간이 많이 걸렸습니다. ③ 전자책은 스마트폰으로 바로 살 수 있고 가방에 넣을 필요도 없습니다. ④ 그래서 여행을 갈 때도 많은 책을 가지고 다닐 수 있습니다.","prompt":"","opts":["①","②","③","④"],"ans":2,"ex":{"ko":"과거의 불편함을 설명한 뒤 '하지만 요즘은'으로 바뀐 현재를 말하고, 이어서 전자책의 장점이 나오는 흐름이 알맞습니다. 앞 위치에 넣으면 시간이 많이 걸렸다는 결과를 말하는 '그래서' 문장이 앞 문장과 끊어집니다.","en":"After explaining the inconvenience of the past, 하지만 요즘은 introduces the present, and then the advantages of e-books follow. If placed earlier, the sentence starting with 그래서 about taking a lot of time would be cut off from the sentence it depends on.","ja":"過去の不便さを説明した後、「하지만 요즘은」で今の変化を述べ、続いて電子書籍の長所が出る流れが適切です。前の位置に入れると、時間がかかったという「그래서」の文が前の文から切れてしまいます。","zh":"先说明过去的不便,再用“하지만 요즘은”引出现在的变化,接着说电子书的优点,这样的顺序合适。放在更前面的话,以“그래서”开头的“花很多时间”一句就与它所依赖的前句断开了。","vi":"Sau khi giải thích sự bất tiện trong quá khứ, 하지만 요즘은 nói về hiện tại đã thay đổi, rồi đến ưu điểm của sách điện tử. Nếu đặt ở vị trí trước đó thì câu bắt đầu bằng 그래서 về việc mất nhiều thời gian sẽ bị tách khỏi câu nó dựa vào."}},
-{"type":"insert","levels":[2],"setId":"","body":"<주어진 문장> 이렇게 꾸준히 노력한 결과 한국어 실력이 많이 좋아졌습니다.\n우리 반은 올해부터 매일 아침 십 분씩 한국어 신문을 읽습니다. ① 처음에는 모르는 단어가 많아서 읽기 힘들었습니다. ② 하지만 친구들과 함께 단어를 찾으면서 점점 익숙해졌습니다. ③ 또 매주 금요일에는 읽은 내용으로 발표도 합니다. ④","prompt":"","opts":["①","②","③","④"],"ans":3,"ex":{"ko":"'이렇게'는 앞에서 말한 여러 노력을 모두 가리키므로 노력의 내용이 다 나온 마지막에 오는 것이 알맞습니다. 앞 위치에 넣으면 '또 매주 금요일에는'으로 시작하는 문장이 앞 문장과 이어지지 않습니다.","en":"The word 이렇게 refers to all the efforts mentioned before, so it fits at the end after every effort has been described. If placed earlier, the following sentence beginning with 또 매주 금요일에는 would no longer connect with the sentence before it.","ja":"「이렇게」は前に述べた様々な努力すべてを指すので、努力の内容がすべて出た最後に来るのが適切です。前の位置に入れると、「또 매주 금요일에는」で始まる文が前の文とつながりません。","zh":"“이렇게”指前面提到的所有努力,所以放在努力内容全部说完的最后才合适。放在更前面的话,以“또 매주 금요일에는”开头的句子就与前句不连贯了。","vi":"Từ 이렇게 chỉ tất cả những nỗ lực đã nói trước đó nên hợp nhất đứng ở cuối, sau khi mọi nỗ lực đã được kể ra. Nếu đặt ở vị trí trước thì câu bắt đầu bằng 또 매주 금요일에는 sẽ không nối được với câu đứng trước."}},
-{"type":"insert","levels":[2],"setId":"","body":"<주어진 문장> 그 이유는 새로 생긴 도서관이 집에서 가깝기 때문입니다.\n저는 예전에 주말마다 집에서 텔레비전만 봤습니다. ① 그런데 요즘은 주말마다 도서관에 갑니다. ② 처음에는 조용한 곳이 어색했지만 지금은 책을 읽는 시간이 즐겁습니다. ③ 다음 달에는 친구도 함께 갈 생각입니다. ④","prompt":"","opts":["①","②","③","④"],"ans":1,"ex":{"ko":"'그 이유는'은 바로 앞에 놀라운 변화가 나온 뒤에 이유를 설명하므로 요즘 주말마다 도서관에 간다는 문장 뒤가 알맞습니다. 텔레비전만 봤다는 문장 뒤에는 설명할 변화가 없고, 뒤쪽 위치에서는 이유가 앞 내용과 맞지 않습니다.","en":"The phrase 그 이유는 explains a reason after a change has been stated, so it fits after the sentence saying the writer now goes to the library every weekend. After the sentence about only watching television there is no change to explain, and in later positions the reason does not match what comes before.","ja":"「그 이유는」は変化が述べられた後にその理由を説明するので、最近は毎週末図書館に行くという文の後が適切です。テレビだけ見ていたという文の後には説明すべき変化がなく、後ろの位置では理由が前の内容に合いません。","zh":"“그 이유는”是在说出变化之后解释原因,所以放在说最近每个周末都去图书馆的句子之后最合适。在只看电视的句子后没有需要解释的变化,放在后面的位置原因又与前面内容不符。","vi":"Cụm 그 이유는 giải thích lý do sau khi một thay đổi đã được nêu, nên hợp nhất sau câu nói dạo này cuối tuần nào cũng đến thư viện. Sau câu chỉ xem tivi thì chưa có thay đổi nào để giải thích, còn ở các vị trí sau thì lý do không khớp với nội dung trước."}},
-{"type":"attitude","levels":[2],"setId":"","body":"시험 결과를 확인하려고 컴퓨터를 켜자 손이 떨렸다. 화면에는 '합격'이라는 글자가 보였다. 나는 [[눈을 의심하며 화면을 한참 바라보았다.]]","prompt":"","opts":["걱정스럽고 불안한 마음","믿기지 않을 만큼 놀랍고 기쁜 마음","실망스럽고 억울한 마음","귀찮고 지루한 마음"],"ans":1,"ex":{"ko":"합격이라는 글자를 보고 눈을 의심하며 한참 바라보았다는 것은 믿기지 않을 정도로 놀랍고 기쁘다는 뜻입니다. 합격 결과를 확인한 상황이므로 걱정, 실망, 지루함은 어울리지 않습니다.","en":"Doubting his or her own eyes and staring at the word for passing means the person is amazed and happy to the point of disbelief. Since the result is a pass, feelings of worry, disappointment, or boredom do not fit.","ja":"合格という文字を見て目を疑い、しばらく見つめたというのは、信じられないほど驚き喜んでいるということです。合格の結果なので、心配や失望、退屈はふさわしくありません。","zh":"看到“合格”二字怀疑自己的眼睛并盯着看了很久,说明惊讶、高兴得难以置信。结果是合格,所以担心、失望、无聊都不合适。","vi":"Nghi ngờ mắt mình và nhìn chằm chằm vào chữ đỗ nghĩa là người đó ngạc nhiên và vui đến mức khó tin. Vì kết quả là đỗ nên sự lo lắng, thất vọng hay chán nản đều không phù hợp."}},
-{"type":"attitude","levels":[2],"setId":"","body":"동생은 내 새 신발을 말도 없이 신고 나갔다. 저녁에 돌아온 동생의 신발에는 흙이 잔뜩 묻어 있었다. 나는 [[한숨을 쉬며 신발을 닦기 시작했다.]]","prompt":"","opts":["뿌듯하고 자랑스러운 마음","쓸쓸하고 외로운 마음","부럽고 샘이 나는 마음","속상하고 못마땅한 마음"],"ans":3,"ex":{"ko":"허락 없이 새 신발을 신고 나가 흙까지 묻혀 온 것에 한숨을 쉬었으므로 속상하고 못마땅한 마음입니다. 자랑스러움이나 부러움, 외로움을 느낄 만한 상황은 아닙니다.","en":"The sigh comes from the younger sibling wearing the new shoes without permission and getting them muddy, so the feeling is upset and displeased. Nothing in the situation suggests pride, envy, or loneliness.","ja":"許可なく新しい靴をはいて出かけ、泥までつけてきたことにため息をついたので、残念で不満な気持ちです。誇らしさや羨ましさ、寂しさを感じる状況ではありません。","zh":"弟弟未经允许穿走新鞋还弄得满是泥土,所以叹气,心情是难过又不满。这个情境并不会让人感到自豪、羡慕或孤单。","vi":"Người kể thở dài vì em lấy giày mới đi mà không xin phép lại còn làm dính đầy bùn, nên tâm trạng là buồn bực và không hài lòng. Tình huống này không khiến người ta tự hào, ghen tị hay cô đơn."}},
-{"type":"attitude","levels":[2],"setId":"","body":"할머니께서 시골로 이사 가신 후 집이 갑자기 조용해졌다. 학교에서 돌아와도 맛있는 냄새가 나지 않았다. 나는 [[텅 빈 부엌에 한참 서 있었다.]]","prompt":"","opts":["허전하고 그리운 마음","당황하고 부끄러운 마음","자랑스럽고 만족스러운 마음","화가 나고 짜증 나는 마음"],"ans":0,"ex":{"ko":"할머니가 떠나 조용해진 집의 텅 빈 부엌에 한참 서 있었다는 것은 할머니가 그립고 허전하다는 뜻입니다. 당황, 자랑스러움, 짜증을 나타내는 내용은 글에 없습니다.","en":"Standing for a long time in the empty kitchen of a quiet house after the grandmother left shows that the person misses her and feels empty. The text contains nothing that shows embarrassment, pride, or irritation.","ja":"おばあさんが去って静かになった家の空っぽの台所にしばらく立っていたのは、おばあさんが恋しく寂しいということです。当惑や誇らしさ、いらだちを表す内容は文にありません。","zh":"奶奶离开后家里变得安静,他在空荡荡的厨房里站了很久,说明想念奶奶、心里空落落的。文中没有表现慌张、自豪或烦躁的内容。","vi":"Đứng lâu trong gian bếp trống trải của ngôi nhà yên ắng sau khi bà đi nghĩa là người đó nhớ bà và thấy trống vắng. Trong bài không có nội dung nào thể hiện sự bối rối, tự hào hay bực bội."}},
-{"type":"attitude","levels":[2],"setId":"","body":"발표 날 아침, 나는 밤새 연습한 대본을 다시 읽었다. 그런데 무대 위에 서자 머릿속이 하얘졌다. 나는 [[떨리는 손으로 마이크를 꼭 잡았다.]]","prompt":"","opts":["기대되고 설레는 마음","미안하고 죄송한 마음","긴장되고 불안한 마음","편안하고 여유로운 마음"],"ans":2,"ex":{"ko":"무대에 서자 머릿속이 하얘지고 손이 떨렸다는 것은 매우 긴장하고 불안하다는 뜻입니다. 편안함이나 설렘, 미안함은 이 상황과 맞지 않습니다.","en":"Having a blank mind and trembling hands on stage shows that the person is very nervous and anxious. Feeling comfortable, excited, or sorry does not match this situation.","ja":"舞台に立つと頭が真っ白になり手が震えたというのは、とても緊張して不安だということです。楽な気持ちやときめき、申し訳なさはこの状況に合いません。","zh":"一站上舞台就脑子一片空白、手也在发抖,说明非常紧张不安。轻松、期待或抱歉都与这个情境不符。","vi":"Đầu óc trống rỗng và tay run khi đứng trên sân khấu cho thấy người đó rất căng thẳng và lo lắng. Cảm giác thoải mái, háo hức hay áy náy đều không hợp với tình huống này."}},
-{"type":"attitude","levels":[2],"setId":"","body":"친구가 내 생일을 기억하고 몰래 케이크를 준비해 놓았다. 불이 켜지자 친구들이 노래를 불러 주었다. 나는 [[코끝이 찡해서 아무 말도 하지 못했다.]]","prompt":"","opts":["감동스럽고 고마운 마음","서운하고 야속한 마음","지루하고 심심한 마음","두렵고 무서운 마음"],"ans":0,"ex":{"ko":"친구들이 몰래 준비한 생일 축하에 코끝이 찡해서 말을 못 했다는 것은 감동하여 고마워한다는 뜻입니다. 친구들이 축하해 주는 상황이라 서운함이나 지루함, 두려움은 어울리지 않습니다.","en":"Being so moved that one's nose tingles and one cannot speak after friends secretly prepared a birthday celebration means the person is touched and grateful. Since friends are celebrating, feeling hurt, bored, or scared does not fit.","ja":"友達がこっそり準備した誕生日のお祝いに鼻がつんとして言葉が出なかったのは、感動して感謝しているということです。友達が祝ってくれる状況なので、寂しさや退屈、恐れはふさわしくありません。","zh":"朋友悄悄准备了生日庆祝,他鼻子一酸说不出话来,说明感动又感谢。因为是朋友们在为他庆祝,所以委屈、无聊或害怕都不合适。","vi":"Mũi cay cay đến mức không nói nên lời trước buổi sinh nhật bạn bè bí mật chuẩn bị nghĩa là người đó cảm động và biết ơn. Vì bạn bè đang chúc mừng nên cảm giác buồn tủi, chán hay sợ đều không hợp."}},
-{"type":"practical","levels":[1,2],"setId":"","body":"[한결 도서관 이용 안내]\n운영 시간: 평일 오전 9시 ~ 오후 8시\n토요일: 오전 9시 ~ 오후 5시\n일요일과 공휴일: 쉽니다\n대출: 한 번에 5권, 14일 동안\n음식물은 가지고 들어갈 수 없습니다.","prompt":"","opts":["일요일에도 도서관을 이용할 수 있다.","책은 한 번에 다섯 권까지 빌릴 수 있다.","토요일에는 저녁 8시까지 문을 연다.","도서관 안에서 음식을 먹어도 된다."],"ans":1,"ex":{"ko":"안내문에 대출은 한 번에 5권이라고 되어 있으므로 다섯 권까지 빌릴 수 있습니다. 일요일은 쉬고, 토요일은 오후 5시까지이며, 음식물은 가지고 들어갈 수 없습니다.","en":"The notice says the loan limit is 5 books at a time, so up to five books can be borrowed. The library is closed on Sunday, closes at 5 p.m. on Saturday, and does not allow food inside.","ja":"案内に貸出は一度に5冊とあるので、五冊まで借りられます。日曜日は休みで、土曜日は午後5時までで、食べ物は持ち込めません。","zh":"通知中写着一次可借5本,所以最多能借五本书。星期日休息,星期六开到下午5点,也不能带食物进入。","vi":"Thông báo ghi mỗi lần mượn 5 cuốn nên có thể mượn tối đa năm cuốn. Chủ nhật nghỉ, thứ Bảy mở đến 5 giờ chiều và không được mang đồ ăn vào."}},
-{"type":"practical","levels":[1,2],"setId":"","body":"[햇살 문화센터 수영 강좌]\n초급반: 월·수·금 오전 7시\n중급반: 화·목 오후 7시\n수강료: 한 달 6만 원\n신청: 매달 25일부터 전화 또는 방문\n수영복과 수영 모자를 가지고 오세요.","prompt":"","opts":["초급반은 일주일에 세 번 수업이 있다.","중급반 수업은 아침에 시작한다.","수강료는 한 달에 10만 원이다.","수영 모자는 센터에서 빌려준다."],"ans":0,"ex":{"ko":"초급반은 월, 수, 금에 수업이 있으므로 일주일에 세 번입니다. 중급반은 오후 7시에 시작하고, 수강료는 6만 원이며, 수영 모자는 가지고 와야 합니다.","en":"The beginner class meets on Monday, Wednesday, and Friday, so it is three times a week. The intermediate class starts at 7 p.m., the fee is 60,000 won, and students must bring their own swimming cap.","ja":"初級クラスは月・水・金に授業があるので、週に三回です。中級クラスは午後7時に始まり、受講料は6万ウォンで、水泳帽は持参しなければなりません。","zh":"初级班在周一、周三、周五上课,所以一周三次。中级班下午7点开始,学费是6万韩元,泳帽要自己带来。","vi":"Lớp sơ cấp học vào thứ Hai, thứ Tư và thứ Sáu nên một tuần có ba buổi. Lớp trung cấp bắt đầu lúc 7 giờ tối, học phí là 60.000 won và phải tự mang mũ bơi."}},
-{"type":"practical","levels":[1,2],"setId":"","body":"[가을맞이 신발 할인]\n기간: 11월 30일 ~ 12월 6일\n운동화 30% 할인, 구두 20% 할인\n5만 원 이상 사면 양말 한 켤레를 드립니다.\n온라인 주문은 배송비가 없습니다.","prompt":"","opts":["할인은 12월 말까지 한다.","구두는 운동화보다 더 많이 할인한다.","온라인으로 사면 배송비를 내야 한다.","5만 원 이상 사면 양말을 받을 수 있다."],"ans":3,"ex":{"ko":"5만 원 이상 사면 양말 한 켤레를 준다고 했으므로 양말을 받을 수 있습니다. 할인은 12월 6일까지이고, 운동화가 30%로 구두보다 더 싸며, 온라인 배송비는 없습니다.","en":"The ad says a pair of socks is given with a purchase of 50,000 won or more, so socks can be received. The sale ends on December 6, sneakers have a bigger discount at 30 percent than dress shoes, and online orders have no shipping fee.","ja":"5万ウォン以上買うと靴下を一足くれるとあるので、靴下がもらえます。割引は12月6日までで、運動靴の30%の方が革靴より大きく、オンライン注文は送料無料です。","zh":"广告说购买满5万韩元赠送一双袜子,所以可以得到袜子。优惠到12月6日为止,运动鞋30%的折扣比皮鞋大,网上订购免运费。","vi":"Quảng cáo nói mua từ 50.000 won trở lên sẽ tặng một đôi tất nên có thể nhận được tất. Khuyến mãi đến hết ngày 6 tháng 12, giày thể thao giảm 30 phần trăm nhiều hơn giày tây và đặt hàng trực tuyến không mất phí vận chuyển."}},
-{"type":"practical","levels":[1,2],"setId":"","body":"[달빛 카페 메뉴]\n아메리카노: 3,000원\n카페라테: 4,000원\n녹차: 3,500원\n치즈케이크: 5,500원\n케이크와 음료를 같이 주문하면 1,000원 할인","prompt":"","opts":["녹차가 카페라테보다 비싸다.","아메리카노는 3,500원이다.","케이크와 음료를 같이 시키면 천 원 싸다.","치즈케이크는 4,000원이다."],"ans":2,"ex":{"ko":"케이크와 음료를 같이 주문하면 1,000원 할인이라고 되어 있으므로 천 원 쌉니다. 녹차(3,500원)는 카페라테(4,000원)보다 싸고, 아메리카노는 3,000원, 치즈케이크는 5,500원입니다.","en":"The menu says ordering a cake and a drink together gives a 1,000 won discount, so it is 1,000 won cheaper. Green tea at 3,500 won is cheaper than a latte at 4,000 won, an Americano is 3,000 won, and the cheesecake is 5,500 won.","ja":"ケーキと飲み物を一緒に注文すると1,000ウォン割引とあるので、千ウォン安くなります。緑茶は3,500ウォンでカフェラテの4,000ウォンより安く、アメリカーノは3,000ウォン、チーズケーキは5,500ウォンです。","zh":"菜单上写着蛋糕和饮料一起点优惠1,000韩元,所以便宜一千韩元。绿茶3,500韩元比拿铁4,000韩元便宜,美式咖啡是3,000韩元,芝士蛋糕是5,500韩元。","vi":"Thực đơn ghi gọi bánh và đồ uống cùng nhau sẽ được giảm 1.000 won nên rẻ hơn một nghìn won. Trà xanh 3.500 won rẻ hơn cà phê sữa 4.000 won, Americano giá 3.000 won và bánh phô mai giá 5.500 won."}},
-{"type":"practical","levels":[1,2],"setId":"","body":"[아파트 주민 여러분께]\n다음 주 화요일 12월 8일 오전 10시부터 오후 3시까지 물이 나오지 않습니다.\n수도 공사 때문입니다.\n미리 물을 받아 두시기 바랍니다.\n불편을 드려 죄송합니다.","prompt":"","opts":["공사는 오전에만 한다.","화요일에는 낮에 물을 쓸 수 없다.","12월 8일은 월요일이다.","공사가 끝나도 물이 나오지 않는다."],"ans":1,"ex":{"ko":"화요일 오전 10시부터 오후 3시까지 물이 나오지 않으므로 낮에는 물을 쓸 수 없습니다. 공사는 오후 3시까지 하고, 12월 8일은 화요일이며, 공사가 끝나면 물이 나옵니다.","en":"Water will be off from 10 a.m. to 3 p.m. on Tuesday, so water cannot be used during the daytime. The work lasts until 3 p.m., December 8 is a Tuesday, and water returns when the work ends.","ja":"火曜日の午前10時から午後3時まで水が出ないので、昼間は水を使えません。工事は午後3時までで、12月8日は火曜日であり、工事が終われば水は出ます。","zh":"星期二上午10点到下午3点停水,所以白天不能用水。施工持续到下午3点,12月8日是星期二,施工结束后就有水了。","vi":"Nước bị cắt từ 10 giờ sáng đến 3 giờ chiều thứ Ba nên ban ngày không dùng được nước. Công việc kéo dài đến 3 giờ chiều, ngày 8 tháng 12 là thứ Ba và khi xong việc thì nước lại có."}},
-{"type":"long_set","levels":[2],"setId":"set-a","body":"다음 달 둘째 주 토요일에 우리 동네 공원에서 '나눔 장터'가 열립니다. 집에서 쓰지 않는 물건을 가지고 나와 필요한 사람과 바꾸거나 싼값에 팔 수 있습니다. 참가를 원하는 사람은 이번 주 금요일까지 주민센터에 신청해야 합니다. 장터에서 번 돈의 일부는 이웃을 돕는 데 쓸 예정이니 많은 관심 바랍니다.","prompt":"윗글의 내용과 같은 것을 고르십시오.","opts":["신청은 장터가 열리는 날에 받는다.","장터에서는 새 물건만 팔 수 있다.","장터에서 번 돈의 일부를 이웃을 돕는 데 쓴다.","장터는 매달 첫째 주 토요일에 열린다."],"ans":2,"ex":{"ko":"글에 번 돈의 일부를 이웃을 돕는 데 쓸 예정이라고 쓰여 있습니다. 신청은 이번 주 금요일까지이고, 쓰지 않는 물건을 팔며, 장터는 다음 달 둘째 주 토요일에 열립니다.","en":"The text says part of the money earned will be used to help neighbors. Applications are due this Friday, the items sold are things no longer used, and the market is held on the second Saturday of next month.","ja":"文に、稼いだお金の一部を隣人を助けるために使う予定だと書かれています。申し込みは今週の金曜日までで、売るのは使わない物であり、市は来月の第二土曜日に開かれます。","zh":"文中写明所得款项的一部分将用于帮助邻居。报名截止到本周五,卖的是不用的物品,集市在下个月第二个星期六举行。","vi":"Bài viết nói một phần số tiền kiếm được sẽ dùng để giúp đỡ hàng xóm. Việc đăng ký đến thứ Sáu tuần này, đồ bán là đồ không dùng đến và phiên chợ diễn ra vào thứ Bảy tuần thứ hai của tháng sau."}},
-{"type":"long_set","levels":[2],"setId":"set-a","body":"다음 달 둘째 주 토요일에 우리 동네 공원에서 '나눔 장터'가 열립니다. 집에서 쓰지 않는 물건을 가지고 나와 필요한 사람과 바꾸거나 싼값에 팔 수 있습니다. 참가를 원하는 사람은 이번 주 금요일까지 주민센터에 신청해야 합니다. 장터에서 번 돈의 일부는 이웃을 돕는 데 쓸 예정이니 많은 관심 바랍니다.","prompt":"윗글을 쓴 목적으로 알맞은 것을 고르십시오.","opts":["물건을 싸게 팔았던 경험을 이야기하려고","주민센터의 달라진 근무 시간을 알리려고","쓰지 않는 물건을 버리는 방법을 가르치려고","행사를 알리고 참가 신청을 안내하려고"],"ans":3,"ex":{"ko":"글은 나눔 장터가 열리는 때와 장소를 알리고 참가 신청 방법을 안내하고 있습니다. 경험담이나 근무 시간, 물건 버리는 방법은 글에 나오지 않습니다.","en":"The text announces when and where the sharing market is held and explains how to apply to take part. It contains no personal story, no office hours, and no way of throwing away items.","ja":"文は分かち合い市が開かれる時と場所を知らせ、参加申し込みの方法を案内しています。体験談や勤務時間、物を捨てる方法は出てきません。","zh":"文章告知了分享集市举行的时间和地点,并说明了报名参加的方法。文中没有个人经历、办公时间或丢弃物品的方法。","vi":"Bài viết thông báo thời gian, địa điểm của phiên chợ chia sẻ và hướng dẫn cách đăng ký tham gia. Trong bài không có câu chuyện kinh nghiệm, giờ làm việc hay cách vứt đồ."}},
-{"type":"long_set","levels":[2],"setId":"set-b","body":"요즘 많은 사람이 식사를 하면서도 스마트폰을 손에서 놓지 않는다. 그러나 밥을 먹을 때 화면만 보면 음식의 맛을 제대로 느끼기 어렵고 같이 먹는 사람과 이야기할 기회도 줄어든다. 또한 너무 빨리 먹게 되어 건강에도 좋지 않다. 하루 세 끼 중 한 끼만이라도 스마트폰을 멀리하고 식사에 집중해 보는 것이 어떨까?","prompt":"윗글의 내용과 같은 것을 고르십시오.","opts":["스마트폰을 보면 음식이 더 맛있게 느껴진다.","식사 중에는 스마트폰으로 대화를 나누는 것이 좋다.","스마트폰을 보면서 먹으면 천천히 먹게 된다.","화면을 보며 먹으면 같이 먹는 사람과 이야기할 기회가 줄어든다."],"ans":3,"ex":{"ko":"글에 밥을 먹을 때 화면만 보면 같이 먹는 사람과 이야기할 기회가 줄어든다고 쓰여 있습니다. 화면을 보면 맛을 느끼기 어렵고 빨리 먹게 된다고 했으므로 나머지 보기는 글과 반대입니다.","en":"The text says that looking only at a screen while eating reduces the chance to talk with the people eating together. It also says taste is harder to notice and people eat too fast, so the other choices are the opposite of the text.","ja":"文に、食事中に画面ばかり見ると一緒に食べる人と話す機会が減ると書かれています。味を感じにくく早く食べてしまうとも述べているので、他の選択肢は文と反対です。","zh":"文中写道吃饭时只看屏幕会减少与一起吃饭的人交谈的机会。文中还说这样难以品尝味道且吃得太快,所以其他选项都与文章相反。","vi":"Bài viết nói khi ăn mà chỉ nhìn màn hình thì cơ hội trò chuyện với người cùng ăn sẽ giảm đi. Bài còn nói khó cảm nhận vị và ăn quá nhanh nên các lựa chọn còn lại đều trái với bài."}},
-{"type":"long_set","levels":[2],"setId":"set-b","body":"요즘 많은 사람이 식사를 하면서도 스마트폰을 손에서 놓지 않는다. 그러나 밥을 먹을 때 화면만 보면 음식의 맛을 제대로 느끼기 어렵고 같이 먹는 사람과 이야기할 기회도 줄어든다. 또한 너무 빨리 먹게 되어 건강에도 좋지 않다. 하루 세 끼 중 한 끼만이라도 스마트폰을 멀리하고 식사에 집중해 보는 것이 어떨까?","prompt":"글쓴이의 중심 생각으로 알맞은 것을 고르십시오.","opts":["식사 시간에는 스마트폰보다 식사에 집중해야 한다.","건강을 위해서는 하루 세 끼를 꼭 챙겨 먹어야 한다.","스마트폰은 사람들의 대화를 늘려 주는 좋은 도구이다.","음식의 맛은 먹는 속도에 따라 크게 달라지게 된다."],"ans":0,"ex":{"ko":"글쓴이는 마지막 문장에서 한 끼만이라도 스마트폰을 멀리하고 식사에 집중해 보자고 제안하고 있습니다. 세 끼를 챙기자는 말이나 스마트폰이 대화를 늘린다는 말은 글과 다르고, 먹는 속도는 일부 이유일 뿐입니다.","en":"In the last sentence the writer suggests keeping the smartphone away for at least one meal and focusing on eating. The text does not urge eating three meals or say phones increase conversation, and eating speed is only one of the reasons given.","ja":"筆者は最後の文で、一食だけでもスマートフォンを遠ざけて食事に集中してみようと提案しています。三食を食べようという話やスマートフォンが会話を増やすという話は文と異なり、食べる速さは理由の一部にすぎません。","zh":"作者在最后一句建议哪怕只有一顿饭也远离手机、专注于吃饭。文中没有提倡吃三餐或说手机增加交谈,吃饭速度也只是理由之一。","vi":"Ở câu cuối, tác giả đề nghị ít nhất một bữa hãy để điện thoại ra xa và tập trung ăn. Bài không nói phải ăn đủ ba bữa hay điện thoại làm tăng trò chuyện, còn tốc độ ăn chỉ là một trong các lý do."}},
-{"type":"long_set","levels":[2],"setId":"set-c","body":"최근 도시의 건물 옥상에 작은 정원을 만드는 곳이 늘고 있다. 옥상 정원은 여름에 건물의 온도를 낮춰 주어 냉방에 드는 전기를 아낄 수 있게 한다. 또 사람들이 쉬면서 식물을 가꿀 수 있는 공간이 되어 이웃과 가까워지는 계기도 된다. 하지만 정원을 만들 때 건물이 무게를 견딜 수 있는지 먼저 확인해야 한다.","prompt":"윗글의 내용과 같은 것을 고르십시오.","opts":["옥상 정원은 겨울에 건물을 따뜻하게 해 준다.","옥상 정원은 만드는 데 아무 조건이 필요 없다.","옥상 정원은 여름에 전기를 아끼는 데 도움이 된다.","옥상 정원은 이웃과 만날 기회를 줄어들게 한다."],"ans":2,"ex":{"ko":"글에 옥상 정원이 여름에 건물의 온도를 낮춰 냉방 전기를 아낄 수 있게 한다고 쓰여 있습니다. 겨울 효과는 언급되지 않았고, 건물이 무게를 견디는지 확인해야 하며, 이웃과 가까워지는 계기가 된다고 했습니다.","en":"The text says a rooftop garden lowers a building's temperature in summer and saves electricity used for cooling. Winter warming is not mentioned, the building must be checked for weight capacity, and the garden is said to bring neighbors closer.","ja":"文に、屋上庭園は夏に建物の温度を下げて冷房の電気を節約できると書かれています。冬の効果は述べられておらず、建物が重さに耐えられるか確認が必要で、隣人と親しくなるきっかけにもなると言っています。","zh":"文中写道屋顶花园在夏天能降低建筑温度,节省制冷用电。文中没有提到冬天的效果,需要确认建筑能否承重,而且还能成为与邻居拉近关系的契机。","vi":"Bài viết nói vườn trên sân thượng làm giảm nhiệt độ tòa nhà vào mùa hè và giúp tiết kiệm điện làm mát. Bài không nhắc đến hiệu quả mùa đông, phải kiểm tra tòa nhà có chịu được trọng lượng không và vườn còn là dịp để gần gũi hàng xóm."}},
-{"type":"long_set","levels":[2],"setId":"set-c","body":"최근 도시의 건물 옥상에 작은 정원을 만드는 곳이 늘고 있다. 옥상 정원은 여름에 건물의 온도를 낮춰 주어 냉방에 드는 전기를 아낄 수 있게 한다. 또 사람들이 쉬면서 식물을 가꿀 수 있는 공간이 되어 이웃과 가까워지는 계기도 된다. 하지만 정원을 만들 때 건물이 무게를 견딜 수 있는지 먼저 확인해야 한다.","prompt":"옥상 정원을 만들기 전에 해야 할 일로 알맞은 것을 고르십시오.","opts":["이웃에게 허락을 받는 일","건물이 정원의 무게를 견딜 수 있는지 확인하는 일","여름에 쓸 전기의 양을 계산하는 일","정원에 심을 식물의 값을 비교하는 일"],"ans":1,"ex":{"ko":"마지막 문장에서 정원을 만들 때 건물이 무게를 견딜 수 있는지 먼저 확인해야 한다고 했습니다. 이웃의 허락, 전기 사용량 계산, 식물 값 비교는 글에서 먼저 해야 할 일로 말하지 않았습니다.","en":"The last sentence says that before making a garden one must first check whether the building can bear the weight. Getting neighbors' permission, calculating electricity use, and comparing plant prices are not mentioned as things to do first.","ja":"最後の文に、庭園を作るときは建物が重さに耐えられるか先に確認しなければならないとあります。隣人の許可や電気使用量の計算、植物の値段の比較は、先にすべきこととして述べられていません。","zh":"最后一句说建造花园时要先确认建筑能否承受重量。征得邻居同意、计算用电量、比较植物价格都没有被说成是首先要做的事。","vi":"Câu cuối nói khi làm vườn phải kiểm tra trước xem tòa nhà có chịu được trọng lượng hay không. Việc xin phép hàng xóm, tính lượng điện hay so sánh giá cây không được nhắc là việc cần làm trước."}}
+ {
+  "type": "order",
+  "tier": "b",
+  "area": "read",
+  "no": 50,
+  "setId": "",
+  "body": "(가) 어제 저는 친구와 영화관에 갔습니다.\n(나) 영화가 끝난 후에 근처 식당에서 저녁도 먹었습니다.\n(다) 먼저 표를 사고 팝콘도 샀습니다.",
+  "prompt": "",
+  "opts": [
+   "(나)-(가)-(다)",
+   "(가)-(나)-(다)",
+   "(가)-(다)-(나)",
+   "(다)-(나)-(가)"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "영화관에 갔다는 (가)가 먼저 나오고, 표를 산 (다), 영화가 끝난 뒤의 일인 (나) 순서가 자연스럽습니다. 저녁 식사는 영화가 끝난 후의 일이므로 표를 사는 일보다 앞에 올 수 없습니다.",
+   "en": "(가) comes first because it says they went to the cinema, then (다) about buying tickets, and finally (나) about what happened after the movie. Dinner happens after the movie ends, so it cannot come before buying tickets.",
+   "ja": "映画館に行ったという(가)が最初で、チケットを買った(다)、映画が終わった後の(나)の順が自然です。夕食は映画が終わった後のことなので、チケットを買うことより前には来られません。",
+   "zh": "先说去了电影院的(가),然后是买票的(다),最后是电影结束后的(나),顺序最自然。晚饭是电影结束以后的事,所以不可能排在买票之前。",
+   "vi": "(가) nói đã đến rạp phim nên đứng đầu, sau đó là (다) mua vé, cuối cùng là (나) việc sau khi phim kết thúc. Bữa tối diễn ra sau khi phim hết nên không thể đứng trước việc mua vé."
+  }
+ },
+ {
+  "type": "order",
+  "tier": "b",
+  "area": "read",
+  "no": 51,
+  "setId": "",
+  "body": "(가) 그래서 오늘은 우산을 가지고 나왔습니다.\n(나) 어제 일기예보에서 오늘 비가 온다고 했습니다.\n(다) 아침에 일어나 보니 정말 비가 오고 있었습니다.",
+  "prompt": "",
+  "opts": [
+   "(가)-(나)-(다)",
+   "(다)-(가)-(나)",
+   "(나)-(다)-(가)",
+   "(나)-(가)-(다)"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "일기예보를 들은 (나), 아침에 비가 오는 것을 본 (다), 그래서 우산을 챙긴 (가) 순서로 이어집니다. (가)의 '그래서'는 비가 오는 것을 확인한 뒤의 결과이므로 (다) 앞에 올 수 없습니다.",
+   "en": "The order is (나) hearing the forecast, (다) seeing the rain in the morning, and (가) taking an umbrella as a result. The word 그래서 in (가) shows a result of seeing the rain, so (가) cannot come before (다).",
+   "ja": "天気予報を聞いた(나)、朝に雨を見た(다)、そして傘を持った(가)の順につながります。(가)の「그래서」は雨を確認した結果なので、(다)より前には来られません。",
+   "zh": "顺序是听了天气预报的(나)、早上看到下雨的(다)、因此带了伞的(가)。(가)中的“그래서”是确认下雨后的结果,所以不能排在(다)之前。",
+   "vi": "Thứ tự là (나) nghe dự báo thời tiết, (다) thấy trời mưa vào buổi sáng, rồi (가) mang ô theo. Từ 그래서 trong (가) là kết quả của việc thấy mưa nên (가) không thể đứng trước (다)."
+  }
+ },
+ {
+  "type": "order",
+  "tier": "b",
+  "area": "read",
+  "no": 52,
+  "setId": "",
+  "body": "(가) 하지만 요즘은 스마트폰으로 쉽게 길을 찾을 수 있습니다.\n(나) 예전에는 낯선 곳에 가려면 지도를 펴 보아야 했습니다.\n(다) 그래서 지도를 가지고 다니는 사람이 거의 없어졌습니다.",
+  "prompt": "",
+  "opts": [
+   "(가)-(다)-(나)",
+   "(나)-(다)-(가)",
+   "(나)-(가)-(다)",
+   "(다)-(나)-(가)"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "예전의 모습을 말한 (나), 달라진 지금을 말한 (가), 그 결과를 말한 (다) 순서입니다. (다)의 '그래서'는 스마트폰으로 길을 찾는다는 (가)의 결과이므로 (나) 바로 뒤에는 올 수 없습니다.",
+   "en": "The order is (나) describing the past, (가) describing how things changed, and (다) giving the result. The word 그래서 in (다) is a result of finding routes by smartphone in (가), so (다) cannot follow (나) directly.",
+   "ja": "昔の様子を述べた(나)、変わった今を述べた(가)、その結果を述べた(다)の順です。(다)の「그래서」はスマートフォンで道を探せるという(가)の結果なので、(나)の直後には来られません。",
+   "zh": "顺序是讲过去的(나)、讲现在变化的(가)、讲结果的(다)。(다)中的“그래서”是用智能手机找路这一(가)的结果,所以不能紧跟在(나)后面。",
+   "vi": "Thứ tự là (나) nói về quá khứ, (가) nói về hiện tại đã thay đổi, và (다) nói về kết quả. Từ 그래서 trong (다) là kết quả của việc tìm đường bằng điện thoại ở (가) nên (다) không thể đứng ngay sau (나)."
+  }
+ },
+ {
+  "type": "order",
+  "tier": "b",
+  "area": "read",
+  "no": 53,
+  "setId": "",
+  "body": "(가) 그런데 약속 장소에 도착해 보니 친구가 먼저 와 있었습니다.\n(나) 저는 오늘 친구를 만나기로 해서 일찍 집을 나왔습니다.\n(다) 길이 막혀서 약속 시간에 늦을까 봐 걱정했습니다.",
+  "prompt": "",
+  "opts": [
+   "(가)-(나)-(다)",
+   "(나)-(가)-(다)",
+   "(나)-(다)-(가)",
+   "(다)-(나)-(가)"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "집을 나온 (나), 길이 막혀 걱정한 (다), 도착해서 친구를 본 (가) 순서로 이야기가 이어집니다. 도착한 뒤에 늦을까 봐 걱정하는 것은 맞지 않으므로 (가) 뒤에 (다)가 올 수 없습니다.",
+   "en": "The story goes (나) leaving home, (다) worrying because of traffic, and (가) arriving and seeing the friend. Worrying about being late after already arriving does not make sense, so (다) cannot come after (가).",
+   "ja": "家を出た(나)、道が混んで心配した(다)、到着して友達に会った(가)の順で話が続きます。到着した後に遅れないか心配するのは不自然なので、(가)の後に(다)は来られません。",
+   "zh": "故事按离开家的(나)、因堵车而担心的(다)、到达后看到朋友的(가)的顺序展开。到达之后才担心迟到不合理,所以(다)不能排在(가)之后。",
+   "vi": "Câu chuyện đi theo thứ tự (나) rời nhà, (다) lo lắng vì tắc đường, rồi (가) đến nơi và thấy bạn. Đã đến nơi rồi mà còn lo trễ giờ thì không hợp lý nên (다) không thể đứng sau (가)."
+  }
+ },
+ {
+  "type": "order",
+  "tier": "b",
+  "area": "read",
+  "no": 54,
+  "setId": "",
+  "body": "(가) 그 후부터는 매일 아침 삼십 분씩 걷기로 했습니다.\n(나) 건강 검진에서 운동이 부족하다는 말을 들었습니다.\n(다) 처음에는 힘들었지만 지금은 걷는 시간이 기다려집니다.",
+  "prompt": "",
+  "opts": [
+   "(가)-(나)-(다)",
+   "(다)-(나)-(가)",
+   "(나)-(가)-(다)",
+   "(가)-(다)-(나)"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "운동이 부족하다는 말을 들은 (나), 걷기로 결심한 (가), 시간이 지난 지금의 모습인 (다) 순서입니다. (가)의 '그 후부터는'은 앞선 일이 있어야 쓸 수 있으므로 (가)가 첫 문장이 될 수 없습니다.",
+   "en": "The order is (나) being told to exercise more, (가) deciding to walk, and (다) describing how it feels now. The phrase 그 후부터는 in (가) needs an earlier event, so (가) cannot be the first sentence.",
+   "ja": "運動不足だと言われた(나)、歩くと決めた(가)、時間がたった今の様子の(다)の順です。(가)の「그 후부터는」は前の出来事が必要なので、(가)が最初の文にはなれません。",
+   "zh": "顺序是被告知运动不足的(나)、决定走路的(가)、时间过去后现在情况的(다)。(가)中的“그 후부터는”需要前面有某件事,所以(가)不能作为第一句。",
+   "vi": "Thứ tự là (나) được nói là thiếu vận động, (가) quyết định đi bộ, và (다) tình trạng hiện tại sau một thời gian. Cụm 그 후부터는 trong (가) cần có sự việc trước đó nên (가) không thể là câu đầu tiên."
+  }
+ },
+ {
+  "type": "insert",
+  "tier": "i",
+  "area": "read",
+  "no": 81,
+  "setId": "",
+  "body": "<주어진 문장> 이 때문에 주말에는 가게 앞에 줄이 길게 생깁니다.\n우리 동네 빵집은 값이 싸고 맛도 좋아서 인기가 많습니다. ① 그 가게의 빵은 매일 아침 주인이 직접 만듭니다. ② 가장 인기 있는 빵은 따뜻한 단팥빵입니다. ③ 저는 일요일마다 가족과 함께 그곳에 갑니다. ④ 집에서 걸어서 오 분이면 도착합니다.",
+  "prompt": "",
+  "opts": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "'이 때문에'는 바로 앞의 원인을 받으므로 빵집이 인기가 많다는 첫 문장 뒤가 알맞습니다. 다른 위치 앞에는 줄이 생기는 원인이 될 만한 내용이 없고 '그 가게'라는 표현도 이어지지 않습니다.",
+   "en": "The phrase 이 때문에 refers to the cause right before it, so it fits after the first sentence saying the bakery is popular. The other positions are not preceded by a cause for the long line, and the following mention of 그 가게 would no longer connect well.",
+   "ja": "「이 때문에」は直前の原因を受けるので、パン屋が人気だという最初の文の後が適切です。他の位置の前には行列ができる原因になる内容がありません。",
+   "zh": "“이 때문에”承接紧挨着的原因,所以放在说面包店很受欢迎的第一句之后最合适。其他位置前面都没有能成为排长队原因的内容。",
+   "vi": "Cụm 이 때문에 nhận lấy nguyên nhân ngay trước nó nên hợp nhất sau câu đầu nói tiệm bánh rất được ưa chuộng. Các vị trí khác không có nội dung nào làm nguyên nhân cho việc xếp hàng dài."
+  }
+ },
+ {
+  "type": "insert",
+  "tier": "i",
+  "area": "read",
+  "no": 82,
+  "setId": "",
+  "body": "<주어진 문장> 그래서 저는 일곱 시 전에 지하철을 탑니다.\n저는 매일 지하철로 회사에 갑니다. ① 아침 여덟 시가 넘으면 사람이 너무 많아서 서 있기도 힘듭니다. ② 일곱 시 전에 타면 자리에 앉아서 책을 읽을 수 있습니다. ③ 퇴근할 때는 시간이 정해져 있지 않아서 천천히 갑니다. ④",
+  "prompt": "",
+  "opts": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'그래서'는 이유 뒤에 오며, 여덟 시가 넘으면 사람이 너무 많다는 문장이 그 이유가 됩니다. 그 뒤의 '일곱 시 전에 타면 앉아서 읽을 수 있다'는 문장도 주어진 문장 다음에 와야 자연스럽게 이어집니다.",
+   "en": "The word 그래서 follows a reason, and the sentence saying it is too crowded after eight o'clock is that reason. The next sentence about sitting and reading when riding before seven also connects naturally right after the given sentence.",
+   "ja": "「그래서」は理由の後に来ますが、八時を過ぎると人が多すぎるという文がその理由です。その次の「七時前に乗れば座って読める」という文も、与えられた文の後に来ると自然につながります。",
+   "zh": "“그래서”接在理由之后,八点以后人太多这句话就是理由。后面“七点前乘车可以坐着读书”也要接在所给句子之后才自然。",
+   "vi": "Từ 그래서 đứng sau lý do, và câu nói sau tám giờ quá đông người chính là lý do đó. Câu sau về việc đi trước bảy giờ thì được ngồi đọc sách cũng nối tự nhiên ngay sau câu cho sẵn."
+  }
+ },
+ {
+  "type": "insert",
+  "tier": "i",
+  "area": "read",
+  "no": 83,
+  "setId": "",
+  "body": "<주어진 문장> 하지만 요즘은 많은 사람이 종이책 대신 전자책을 읽습니다.\n책을 읽는 방법은 시대에 따라 달라졌습니다. ① 예전에는 책을 읽으려면 서점이나 도서관에 가서 종이책을 구해야 했습니다. ② 그래서 책 한 권을 구하는 데도 시간이 많이 걸렸습니다. ③ 전자책은 스마트폰으로 바로 살 수 있고 가방에 넣을 필요도 없습니다. ④ 그래서 여행을 갈 때도 많은 책을 가지고 다닐 수 있습니다.",
+  "prompt": "",
+  "opts": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "과거의 불편함을 설명한 뒤 '하지만 요즘은'으로 바뀐 현재를 말하고, 이어서 전자책의 장점이 나오는 흐름이 알맞습니다. 앞 위치에 넣으면 시간이 많이 걸렸다는 결과를 말하는 '그래서' 문장이 앞 문장과 끊어집니다.",
+   "en": "After explaining the inconvenience of the past, 하지만 요즘은 introduces the present, and then the advantages of e-books follow. If placed earlier, the sentence starting with 그래서 about taking a lot of time would be cut off from the sentence it depends on.",
+   "ja": "過去の不便さを説明した後、「하지만 요즘은」で今の変化を述べ、続いて電子書籍の長所が出る流れが適切です。前の位置に入れると、時間がかかったという「그래서」の文が前の文から切れてしまいます。",
+   "zh": "先说明过去的不便,再用“하지만 요즘은”引出现在的变化,接着说电子书的优点,这样的顺序合适。放在更前面的话,以“그래서”开头的“花很多时间”一句就与它所依赖的前句断开了。",
+   "vi": "Sau khi giải thích sự bất tiện trong quá khứ, 하지만 요즘은 nói về hiện tại đã thay đổi, rồi đến ưu điểm của sách điện tử. Nếu đặt ở vị trí trước đó thì câu bắt đầu bằng 그래서 về việc mất nhiều thời gian sẽ bị tách khỏi câu nó dựa vào."
+  }
+ },
+ {
+  "type": "insert",
+  "tier": "i",
+  "area": "read",
+  "no": 84,
+  "setId": "",
+  "body": "<주어진 문장> 이렇게 꾸준히 노력한 결과 한국어 실력이 많이 좋아졌습니다.\n우리 반은 올해부터 매일 아침 십 분씩 한국어 신문을 읽습니다. ① 처음에는 모르는 단어가 많아서 읽기 힘들었습니다. ② 하지만 친구들과 함께 단어를 찾으면서 점점 익숙해졌습니다. ③ 또 매주 금요일에는 읽은 내용으로 발표도 합니다. ④",
+  "prompt": "",
+  "opts": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'이렇게'는 앞에서 말한 여러 노력을 모두 가리키므로 노력의 내용이 다 나온 마지막에 오는 것이 알맞습니다. 앞 위치에 넣으면 '또 매주 금요일에는'으로 시작하는 문장이 앞 문장과 이어지지 않습니다.",
+   "en": "The word 이렇게 refers to all the efforts mentioned before, so it fits at the end after every effort has been described. If placed earlier, the following sentence beginning with 또 매주 금요일에는 would no longer connect with the sentence before it.",
+   "ja": "「이렇게」は前に述べた様々な努力すべてを指すので、努力の内容がすべて出た最後に来るのが適切です。前の位置に入れると、「또 매주 금요일에는」で始まる文が前の文とつながりません。",
+   "zh": "“이렇게”指前面提到的所有努力,所以放在努力内容全部说完的最后才合适。放在更前面的话,以“또 매주 금요일에는”开头的句子就与前句不连贯了。",
+   "vi": "Từ 이렇게 chỉ tất cả những nỗ lực đã nói trước đó nên hợp nhất đứng ở cuối, sau khi mọi nỗ lực đã được kể ra. Nếu đặt ở vị trí trước thì câu bắt đầu bằng 또 매주 금요일에는 sẽ không nối được với câu đứng trước."
+  }
+ },
+ {
+  "type": "insert",
+  "tier": "i",
+  "area": "read",
+  "no": 85,
+  "setId": "",
+  "body": "<주어진 문장> 그 이유는 새로 생긴 도서관이 집에서 가깝기 때문입니다.\n저는 예전에 주말마다 집에서 텔레비전만 봤습니다. ① 그런데 요즘은 주말마다 도서관에 갑니다. ② 처음에는 조용한 곳이 어색했지만 지금은 책을 읽는 시간이 즐겁습니다. ③ 다음 달에는 친구도 함께 갈 생각입니다. ④",
+  "prompt": "",
+  "opts": [
+   "①",
+   "②",
+   "③",
+   "④"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "'그 이유는'은 바로 앞에 놀라운 변화가 나온 뒤에 이유를 설명하므로 요즘 주말마다 도서관에 간다는 문장 뒤가 알맞습니다. 텔레비전만 봤다는 문장 뒤에는 설명할 변화가 없고, 뒤쪽 위치에서는 이유가 앞 내용과 맞지 않습니다.",
+   "en": "The phrase 그 이유는 explains a reason after a change has been stated, so it fits after the sentence saying the writer now goes to the library every weekend. After the sentence about only watching television there is no change to explain, and in later positions the reason does not match what comes before.",
+   "ja": "「그 이유는」は変化が述べられた後にその理由を説明するので、最近は毎週末図書館に行くという文の後が適切です。テレビだけ見ていたという文の後には説明すべき変化がなく、後ろの位置では理由が前の内容に合いません。",
+   "zh": "“그 이유는”是在说出变化之后解释原因,所以放在说最近每个周末都去图书馆的句子之后最合适。在只看电视的句子后没有需要解释的变化,放在后面的位置原因又与前面内容不符。",
+   "vi": "Cụm 그 이유는 giải thích lý do sau khi một thay đổi đã được nêu, nên hợp nhất sau câu nói dạo này cuối tuần nào cũng đến thư viện. Sau câu chỉ xem tivi thì chưa có thay đổi nào để giải thích, còn ở các vị trí sau thì lý do không khớp với nội dung trước."
+  }
+ },
+ {
+  "type": "attitude",
+  "tier": "i",
+  "area": "read",
+  "no": 86,
+  "setId": "",
+  "body": "시험 결과를 확인하려고 컴퓨터를 켜자 손이 떨렸다. 화면에는 '합격'이라는 글자가 보였다. 나는 [[눈을 의심하며 화면을 한참 바라보았다.]]",
+  "prompt": "",
+  "opts": [
+   "믿기지 않을 만큼 놀랍고 기쁜 마음",
+   "걱정스럽고 불안한 마음",
+   "실망스럽고 억울한 마음",
+   "귀찮고 지루한 마음"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "합격이라는 글자를 보고 눈을 의심하며 한참 바라보았다는 것은 믿기지 않을 정도로 놀랍고 기쁘다는 뜻입니다. 합격 결과를 확인한 상황이므로 걱정, 실망, 지루함은 어울리지 않습니다.",
+   "en": "Doubting his or her own eyes and staring at the word for passing means the person is amazed and happy to the point of disbelief. Since the result is a pass, feelings of worry, disappointment, or boredom do not fit.",
+   "ja": "合格という文字を見て目を疑い、しばらく見つめたというのは、信じられないほど驚き喜んでいるということです。合格の結果なので、心配や失望、退屈はふさわしくありません。",
+   "zh": "看到“合格”二字怀疑自己的眼睛并盯着看了很久,说明惊讶、高兴得难以置信。结果是合格,所以担心、失望、无聊都不合适。",
+   "vi": "Nghi ngờ mắt mình và nhìn chằm chằm vào chữ đỗ nghĩa là người đó ngạc nhiên và vui đến mức khó tin. Vì kết quả là đỗ nên sự lo lắng, thất vọng hay chán nản đều không phù hợp."
+  }
+ },
+ {
+  "type": "attitude",
+  "tier": "i",
+  "area": "read",
+  "no": 87,
+  "setId": "",
+  "body": "동생은 내 새 신발을 말도 없이 신고 나갔다. 저녁에 돌아온 동생의 신발에는 흙이 잔뜩 묻어 있었다. 나는 [[한숨을 쉬며 신발을 닦기 시작했다.]]",
+  "prompt": "",
+  "opts": [
+   "속상하고 못마땅한 마음",
+   "쓸쓸하고 외로운 마음",
+   "부럽고 샘이 나는 마음",
+   "뿌듯하고 자랑스러운 마음"
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "허락 없이 새 신발을 신고 나가 흙까지 묻혀 온 것에 한숨을 쉬었으므로 속상하고 못마땅한 마음입니다. 자랑스러움이나 부러움, 외로움을 느낄 만한 상황은 아닙니다.",
+   "en": "The sigh comes from the younger sibling wearing the new shoes without permission and getting them muddy, so the feeling is upset and displeased. Nothing in the situation suggests pride, envy, or loneliness.",
+   "ja": "許可なく新しい靴をはいて出かけ、泥までつけてきたことにため息をついたので、残念で不満な気持ちです。誇らしさや羨ましさ、寂しさを感じる状況ではありません。",
+   "zh": "弟弟未经允许穿走新鞋还弄得满是泥土,所以叹气,心情是难过又不满。这个情境并不会让人感到自豪、羡慕或孤单。",
+   "vi": "Người kể thở dài vì em lấy giày mới đi mà không xin phép lại còn làm dính đầy bùn, nên tâm trạng là buồn bực và không hài lòng. Tình huống này không khiến người ta tự hào, ghen tị hay cô đơn."
+  }
+ },
+ {
+  "type": "attitude",
+  "tier": "i",
+  "area": "read",
+  "no": 88,
+  "setId": "",
+  "body": "할머니께서 시골로 이사 가신 후 집이 갑자기 조용해졌다. 학교에서 돌아와도 맛있는 냄새가 나지 않았다. 나는 [[텅 빈 부엌에 한참 서 있었다.]]",
+  "prompt": "",
+  "opts": [
+   "자랑스럽고 만족스러운 마음",
+   "당황하고 부끄러운 마음",
+   "허전하고 그리운 마음",
+   "화가 나고 짜증 나는 마음"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "할머니가 떠나 조용해진 집의 텅 빈 부엌에 한참 서 있었다는 것은 할머니가 그립고 허전하다는 뜻입니다. 당황, 자랑스러움, 짜증을 나타내는 내용은 글에 없습니다.",
+   "en": "Standing for a long time in the empty kitchen of a quiet house after the grandmother left shows that the person misses her and feels empty. The text contains nothing that shows embarrassment, pride, or irritation.",
+   "ja": "おばあさんが去って静かになった家の空っぽの台所にしばらく立っていたのは、おばあさんが恋しく寂しいということです。当惑や誇らしさ、いらだちを表す内容は文にありません。",
+   "zh": "奶奶离开后家里变得安静,他在空荡荡的厨房里站了很久,说明想念奶奶、心里空落落的。文中没有表现慌张、自豪或烦躁的内容。",
+   "vi": "Đứng lâu trong gian bếp trống trải của ngôi nhà yên ắng sau khi bà đi nghĩa là người đó nhớ bà và thấy trống vắng. Trong bài không có nội dung nào thể hiện sự bối rối, tự hào hay bực bội."
+  }
+ },
+ {
+  "type": "attitude",
+  "tier": "i",
+  "area": "read",
+  "no": 89,
+  "setId": "",
+  "body": "발표 날 아침, 나는 밤새 연습한 대본을 다시 읽었다. 그런데 무대 위에 서자 머릿속이 하얘졌다. 나는 [[떨리는 손으로 마이크를 꼭 잡았다.]]",
+  "prompt": "",
+  "opts": [
+   "기대되고 설레는 마음",
+   "미안하고 죄송한 마음",
+   "긴장되고 불안한 마음",
+   "편안하고 여유로운 마음"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "무대에 서자 머릿속이 하얘지고 손이 떨렸다는 것은 매우 긴장하고 불안하다는 뜻입니다. 편안함이나 설렘, 미안함은 이 상황과 맞지 않습니다.",
+   "en": "Having a blank mind and trembling hands on stage shows that the person is very nervous and anxious. Feeling comfortable, excited, or sorry does not match this situation.",
+   "ja": "舞台に立つと頭が真っ白になり手が震えたというのは、とても緊張して不安だということです。楽な気持ちやときめき、申し訳なさはこの状況に合いません。",
+   "zh": "一站上舞台就脑子一片空白、手也在发抖,说明非常紧张不安。轻松、期待或抱歉都与这个情境不符。",
+   "vi": "Đầu óc trống rỗng và tay run khi đứng trên sân khấu cho thấy người đó rất căng thẳng và lo lắng. Cảm giác thoải mái, háo hức hay áy náy đều không hợp với tình huống này."
+  }
+ },
+ {
+  "type": "attitude",
+  "tier": "i",
+  "area": "read",
+  "no": 90,
+  "setId": "",
+  "body": "친구가 내 생일을 기억하고 몰래 케이크를 준비해 놓았다. 불이 켜지자 친구들이 노래를 불러 주었다. 나는 [[코끝이 찡해서 아무 말도 하지 못했다.]]",
+  "prompt": "",
+  "opts": [
+   "지루하고 심심한 마음",
+   "서운하고 야속한 마음",
+   "감동스럽고 고마운 마음",
+   "두렵고 무서운 마음"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "친구들이 몰래 준비한 생일 축하에 코끝이 찡해서 말을 못 했다는 것은 감동하여 고마워한다는 뜻입니다. 친구들이 축하해 주는 상황이라 서운함이나 지루함, 두려움은 어울리지 않습니다.",
+   "en": "Being so moved that one's nose tingles and one cannot speak after friends secretly prepared a birthday celebration means the person is touched and grateful. Since friends are celebrating, feeling hurt, bored, or scared does not fit.",
+   "ja": "友達がこっそり準備した誕生日のお祝いに鼻がつんとして言葉が出なかったのは、感動して感謝しているということです。友達が祝ってくれる状況なので、寂しさや退屈、恐れはふさわしくありません。",
+   "zh": "朋友悄悄准备了生日庆祝,他鼻子一酸说不出话来,说明感动又感谢。因为是朋友们在为他庆祝,所以委屈、无聊或害怕都不合适。",
+   "vi": "Mũi cay cay đến mức không nói nên lời trước buổi sinh nhật bạn bè bí mật chuẩn bị nghĩa là người đó cảm động và biết ơn. Vì bạn bè đang chúc mừng nên cảm giác buồn tủi, chán hay sợ đều không hợp."
+  }
+ },
+ {
+  "type": "practical",
+  "tier": "b",
+  "area": "read",
+  "no": 60,
+  "setId": "",
+  "body": "[한결 도서관 이용 안내]\n운영 시간: 평일 오전 9시 ~ 오후 8시\n토요일: 오전 9시 ~ 오후 5시\n일요일과 공휴일: 쉽니다\n대출: 한 번에 5권, 14일 동안\n음식물은 가지고 들어갈 수 없습니다.",
+  "prompt": "",
+  "opts": [
+   "일요일에도 도서관을 이용할 수 있다.",
+   "토요일에는 저녁 8시까지 문을 연다.",
+   "책은 한 번에 다섯 권까지 빌릴 수 있다.",
+   "도서관 안에서 음식을 먹어도 된다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "안내문에 대출은 한 번에 5권이라고 되어 있으므로 다섯 권까지 빌릴 수 있습니다. 일요일은 쉬고, 토요일은 오후 5시까지이며, 음식물은 가지고 들어갈 수 없습니다.",
+   "en": "The notice says the loan limit is 5 books at a time, so up to five books can be borrowed. The library is closed on Sunday, closes at 5 p.m. on Saturday, and does not allow food inside.",
+   "ja": "案内に貸出は一度に5冊とあるので、五冊まで借りられます。日曜日は休みで、土曜日は午後5時までで、食べ物は持ち込めません。",
+   "zh": "通知中写着一次可借5本,所以最多能借五本书。星期日休息,星期六开到下午5点,也不能带食物进入。",
+   "vi": "Thông báo ghi mỗi lần mượn 5 cuốn nên có thể mượn tối đa năm cuốn. Chủ nhật nghỉ, thứ Bảy mở đến 5 giờ chiều và không được mang đồ ăn vào."
+  }
+ },
+ {
+  "type": "practical",
+  "tier": "b",
+  "area": "read",
+  "no": 61,
+  "setId": "",
+  "body": "[햇살 문화센터 수영 강좌]\n초급반: 월·수·금 오전 7시\n중급반: 화·목 오후 7시\n수강료: 한 달 6만 원\n신청: 매달 25일부터 전화 또는 방문\n수영복과 수영 모자를 가지고 오세요.",
+  "prompt": "",
+  "opts": [
+   "수강료는 한 달에 10만 원이다.",
+   "중급반 수업은 아침에 시작한다.",
+   "초급반은 일주일에 세 번 수업이 있다.",
+   "수영 모자는 센터에서 빌려준다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "초급반은 월, 수, 금에 수업이 있으므로 일주일에 세 번입니다. 중급반은 오후 7시에 시작하고, 수강료는 6만 원이며, 수영 모자는 가지고 와야 합니다.",
+   "en": "The beginner class meets on Monday, Wednesday, and Friday, so it is three times a week. The intermediate class starts at 7 p.m., the fee is 60,000 won, and students must bring their own swimming cap.",
+   "ja": "初級クラスは月・水・金に授業があるので、週に三回です。中級クラスは午後7時に始まり、受講料は6万ウォンで、水泳帽は持参しなければなりません。",
+   "zh": "初级班在周一、周三、周五上课,所以一周三次。中级班下午7点开始,学费是6万韩元,泳帽要自己带来。",
+   "vi": "Lớp sơ cấp học vào thứ Hai, thứ Tư và thứ Sáu nên một tuần có ba buổi. Lớp trung cấp bắt đầu lúc 7 giờ tối, học phí là 60.000 won và phải tự mang mũ bơi."
+  }
+ },
+ {
+  "type": "practical",
+  "tier": "b",
+  "area": "read",
+  "no": 62,
+  "setId": "",
+  "body": "[가을맞이 신발 할인]\n기간: 11월 30일 ~ 12월 6일\n운동화 30% 할인, 구두 20% 할인\n5만 원 이상 사면 양말 한 켤레를 드립니다.\n온라인 주문은 배송비가 없습니다.",
+  "prompt": "",
+  "opts": [
+   "할인은 12월 말까지 한다.",
+   "구두는 운동화보다 더 많이 할인한다.",
+   "5만 원 이상 사면 양말을 받을 수 있다.",
+   "온라인으로 사면 배송비를 내야 한다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "5만 원 이상 사면 양말 한 켤레를 준다고 했으므로 양말을 받을 수 있습니다. 할인은 12월 6일까지이고, 운동화가 30%로 구두보다 더 싸며, 온라인 배송비는 없습니다.",
+   "en": "The ad says a pair of socks is given with a purchase of 50,000 won or more, so socks can be received. The sale ends on December 6, sneakers have a bigger discount at 30 percent than dress shoes, and online orders have no shipping fee.",
+   "ja": "5万ウォン以上買うと靴下を一足くれるとあるので、靴下がもらえます。割引は12月6日までで、運動靴の30%の方が革靴より大きく、オンライン注文は送料無料です。",
+   "zh": "广告说购买满5万韩元赠送一双袜子,所以可以得到袜子。优惠到12月6日为止,运动鞋30%的折扣比皮鞋大,网上订购免运费。",
+   "vi": "Quảng cáo nói mua từ 50.000 won trở lên sẽ tặng một đôi tất nên có thể nhận được tất. Khuyến mãi đến hết ngày 6 tháng 12, giày thể thao giảm 30 phần trăm nhiều hơn giày tây và đặt hàng trực tuyến không mất phí vận chuyển."
+  }
+ },
+ {
+  "type": "practical",
+  "tier": "b",
+  "area": "read",
+  "no": 63,
+  "setId": "",
+  "body": "[달빛 카페 메뉴]\n아메리카노: 3,000원\n카페라테: 4,000원\n녹차: 3,500원\n치즈케이크: 5,500원\n케이크와 음료를 같이 주문하면 1,000원 할인",
+  "prompt": "",
+  "opts": [
+   "녹차가 카페라테보다 비싸다.",
+   "아메리카노는 3,500원이다.",
+   "케이크와 음료를 같이 시키면 천 원 싸다.",
+   "치즈케이크는 4,000원이다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "케이크와 음료를 같이 주문하면 1,000원 할인이라고 되어 있으므로 천 원 쌉니다. 녹차(3,500원)는 카페라테(4,000원)보다 싸고, 아메리카노는 3,000원, 치즈케이크는 5,500원입니다.",
+   "en": "The menu says ordering a cake and a drink together gives a 1,000 won discount, so it is 1,000 won cheaper. Green tea at 3,500 won is cheaper than a latte at 4,000 won, an Americano is 3,000 won, and the cheesecake is 5,500 won.",
+   "ja": "ケーキと飲み物を一緒に注文すると1,000ウォン割引とあるので、千ウォン安くなります。緑茶は3,500ウォンでカフェラテの4,000ウォンより安く、アメリカーノは3,000ウォン、チーズケーキは5,500ウォンです。",
+   "zh": "菜单上写着蛋糕和饮料一起点优惠1,000韩元,所以便宜一千韩元。绿茶3,500韩元比拿铁4,000韩元便宜,美式咖啡是3,000韩元,芝士蛋糕是5,500韩元。",
+   "vi": "Thực đơn ghi gọi bánh và đồ uống cùng nhau sẽ được giảm 1.000 won nên rẻ hơn một nghìn won. Trà xanh 3.500 won rẻ hơn cà phê sữa 4.000 won, Americano giá 3.000 won và bánh phô mai giá 5.500 won."
+  }
+ },
+ {
+  "type": "practical",
+  "tier": "b",
+  "area": "read",
+  "no": 64,
+  "setId": "",
+  "body": "[아파트 주민 여러분께]\n다음 주 화요일 12월 8일 오전 10시부터 오후 3시까지 물이 나오지 않습니다.\n수도 공사 때문입니다.\n미리 물을 받아 두시기 바랍니다.\n불편을 드려 죄송합니다.",
+  "prompt": "",
+  "opts": [
+   "공사는 오전에만 한다.",
+   "12월 8일은 월요일이다.",
+   "화요일에는 낮에 물을 쓸 수 없다.",
+   "공사가 끝나도 물이 나오지 않는다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "화요일 오전 10시부터 오후 3시까지 물이 나오지 않으므로 낮에는 물을 쓸 수 없습니다. 공사는 오후 3시까지 하고, 12월 8일은 화요일이며, 공사가 끝나면 물이 나옵니다.",
+   "en": "Water will be off from 10 a.m. to 3 p.m. on Tuesday, so water cannot be used during the daytime. The work lasts until 3 p.m., December 8 is a Tuesday, and water returns when the work ends.",
+   "ja": "火曜日の午前10時から午後3時まで水が出ないので、昼間は水を使えません。工事は午後3時までで、12月8日は火曜日であり、工事が終われば水は出ます。",
+   "zh": "星期二上午10点到下午3点停水,所以白天不能用水。施工持续到下午3点,12月8日是星期二,施工结束后就有水了。",
+   "vi": "Nước bị cắt từ 10 giờ sáng đến 3 giờ chiều thứ Ba nên ban ngày không dùng được nước. Công việc kéo dài đến 3 giờ chiều, ngày 8 tháng 12 là thứ Ba và khi xong việc thì nước lại có."
+  }
+ },
+ {
+  "type": "long_set",
+  "tier": "i",
+  "area": "read",
+  "no": 95,
+  "setId": "set-a",
+  "body": "다음 달 둘째 주 토요일에 우리 동네 공원에서 '나눔 장터'가 열립니다. 집에서 쓰지 않는 물건을 가지고 나와 필요한 사람과 바꾸거나 싼값에 팔 수 있습니다. 참가를 원하는 사람은 이번 주 금요일까지 주민센터에 신청해야 합니다. 장터에서 번 돈의 일부는 이웃을 돕는 데 쓸 예정이니 많은 관심 바랍니다.",
+  "prompt": "윗글의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "신청은 장터가 열리는 날에 받는다.",
+   "장터에서는 새 물건만 팔 수 있다.",
+   "장터에서 번 돈의 일부를 이웃을 돕는 데 쓴다.",
+   "장터는 매달 첫째 주 토요일에 열린다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "글에 번 돈의 일부를 이웃을 돕는 데 쓸 예정이라고 쓰여 있습니다. 신청은 이번 주 금요일까지이고, 쓰지 않는 물건을 팔며, 장터는 다음 달 둘째 주 토요일에 열립니다.",
+   "en": "The text says part of the money earned will be used to help neighbors. Applications are due this Friday, the items sold are things no longer used, and the market is held on the second Saturday of next month.",
+   "ja": "文に、稼いだお金の一部を隣人を助けるために使う予定だと書かれています。申し込みは今週の金曜日までで、売るのは使わない物であり、市は来月の第二土曜日に開かれます。",
+   "zh": "文中写明所得款项的一部分将用于帮助邻居。报名截止到本周五,卖的是不用的物品,集市在下个月第二个星期六举行。",
+   "vi": "Bài viết nói một phần số tiền kiếm được sẽ dùng để giúp đỡ hàng xóm. Việc đăng ký đến thứ Sáu tuần này, đồ bán là đồ không dùng đến và phiên chợ diễn ra vào thứ Bảy tuần thứ hai của tháng sau."
+  }
+ },
+ {
+  "type": "long_set",
+  "tier": "i",
+  "area": "read",
+  "no": 96,
+  "setId": "set-a",
+  "body": "다음 달 둘째 주 토요일에 우리 동네 공원에서 '나눔 장터'가 열립니다. 집에서 쓰지 않는 물건을 가지고 나와 필요한 사람과 바꾸거나 싼값에 팔 수 있습니다. 참가를 원하는 사람은 이번 주 금요일까지 주민센터에 신청해야 합니다. 장터에서 번 돈의 일부는 이웃을 돕는 데 쓸 예정이니 많은 관심 바랍니다.",
+  "prompt": "윗글을 쓴 목적으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "물건을 싸게 팔았던 경험을 이야기하려고",
+   "주민센터의 달라진 근무 시간을 알리려고",
+   "행사를 알리고 참가 신청을 안내하려고",
+   "쓰지 않는 물건을 버리는 방법을 가르치려고"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "글은 나눔 장터가 열리는 때와 장소를 알리고 참가 신청 방법을 안내하고 있습니다. 경험담이나 근무 시간, 물건 버리는 방법은 글에 나오지 않습니다.",
+   "en": "The text announces when and where the sharing market is held and explains how to apply to take part. It contains no personal story, no office hours, and no way of throwing away items.",
+   "ja": "文は分かち合い市が開かれる時と場所を知らせ、参加申し込みの方法を案内しています。体験談や勤務時間、物を捨てる方法は出てきません。",
+   "zh": "文章告知了分享集市举行的时间和地点,并说明了报名参加的方法。文中没有个人经历、办公时间或丢弃物品的方法。",
+   "vi": "Bài viết thông báo thời gian, địa điểm của phiên chợ chia sẻ và hướng dẫn cách đăng ký tham gia. Trong bài không có câu chuyện kinh nghiệm, giờ làm việc hay cách vứt đồ."
+  }
+ },
+ {
+  "type": "long_set",
+  "tier": "i",
+  "area": "read",
+  "no": 97,
+  "setId": "set-b",
+  "body": "요즘 많은 사람이 식사를 하면서도 스마트폰을 손에서 놓지 않는다. 그러나 밥을 먹을 때 화면만 보면 음식의 맛을 제대로 느끼기 어렵고 같이 먹는 사람과 이야기할 기회도 줄어든다. 또한 너무 빨리 먹게 되어 건강에도 좋지 않다. 하루 세 끼 중 한 끼만이라도 스마트폰을 멀리하고 식사에 집중해 보는 것이 어떨까?",
+  "prompt": "윗글의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "스마트폰을 보면 음식이 더 맛있게 느껴진다.",
+   "식사 중에는 스마트폰으로 대화를 나누는 것이 좋다.",
+   "화면을 보며 먹으면 같이 먹는 사람과 이야기할 기회가 줄어든다.",
+   "스마트폰을 보면서 먹으면 천천히 먹게 된다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "글에 밥을 먹을 때 화면만 보면 같이 먹는 사람과 이야기할 기회가 줄어든다고 쓰여 있습니다. 화면을 보면 맛을 느끼기 어렵고 빨리 먹게 된다고 했으므로 나머지 보기는 글과 반대입니다.",
+   "en": "The text says that looking only at a screen while eating reduces the chance to talk with the people eating together. It also says taste is harder to notice and people eat too fast, so the other choices are the opposite of the text.",
+   "ja": "文に、食事中に画面ばかり見ると一緒に食べる人と話す機会が減ると書かれています。味を感じにくく早く食べてしまうとも述べているので、他の選択肢は文と反対です。",
+   "zh": "文中写道吃饭时只看屏幕会减少与一起吃饭的人交谈的机会。文中还说这样难以品尝味道且吃得太快,所以其他选项都与文章相反。",
+   "vi": "Bài viết nói khi ăn mà chỉ nhìn màn hình thì cơ hội trò chuyện với người cùng ăn sẽ giảm đi. Bài còn nói khó cảm nhận vị và ăn quá nhanh nên các lựa chọn còn lại đều trái với bài."
+  }
+ },
+ {
+  "type": "long_set",
+  "tier": "i",
+  "area": "read",
+  "no": 98,
+  "setId": "set-b",
+  "body": "요즘 많은 사람이 식사를 하면서도 스마트폰을 손에서 놓지 않는다. 그러나 밥을 먹을 때 화면만 보면 음식의 맛을 제대로 느끼기 어렵고 같이 먹는 사람과 이야기할 기회도 줄어든다. 또한 너무 빨리 먹게 되어 건강에도 좋지 않다. 하루 세 끼 중 한 끼만이라도 스마트폰을 멀리하고 식사에 집중해 보는 것이 어떨까?",
+  "prompt": "글쓴이의 중심 생각으로 알맞은 것을 고르십시오.",
+  "opts": [
+   "스마트폰은 사람들의 대화를 늘려 주는 좋은 도구이다.",
+   "건강을 위해서는 하루 세 끼를 꼭 챙겨 먹어야 한다.",
+   "식사 시간에는 스마트폰보다 식사에 집중해야 한다.",
+   "음식의 맛은 먹는 속도에 따라 크게 달라지게 된다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "글쓴이는 마지막 문장에서 한 끼만이라도 스마트폰을 멀리하고 식사에 집중해 보자고 제안하고 있습니다. 세 끼를 챙기자는 말이나 스마트폰이 대화를 늘린다는 말은 글과 다르고, 먹는 속도는 일부 이유일 뿐입니다.",
+   "en": "In the last sentence the writer suggests keeping the smartphone away for at least one meal and focusing on eating. The text does not urge eating three meals or say phones increase conversation, and eating speed is only one of the reasons given.",
+   "ja": "筆者は最後の文で、一食だけでもスマートフォンを遠ざけて食事に集中してみようと提案しています。三食を食べようという話やスマートフォンが会話を増やすという話は文と異なり、食べる速さは理由の一部にすぎません。",
+   "zh": "作者在最后一句建议哪怕只有一顿饭也远离手机、专注于吃饭。文中没有提倡吃三餐或说手机增加交谈,吃饭速度也只是理由之一。",
+   "vi": "Ở câu cuối, tác giả đề nghị ít nhất một bữa hãy để điện thoại ra xa và tập trung ăn. Bài không nói phải ăn đủ ba bữa hay điện thoại làm tăng trò chuyện, còn tốc độ ăn chỉ là một trong các lý do."
+  }
+ },
+ {
+  "type": "long_set",
+  "tier": "i",
+  "area": "read",
+  "no": 99,
+  "setId": "set-c",
+  "body": "최근 도시의 건물 옥상에 작은 정원을 만드는 곳이 늘고 있다. 옥상 정원은 여름에 건물의 온도를 낮춰 주어 냉방에 드는 전기를 아낄 수 있게 한다. 또 사람들이 쉬면서 식물을 가꿀 수 있는 공간이 되어 이웃과 가까워지는 계기도 된다. 하지만 정원을 만들 때 건물이 무게를 견딜 수 있는지 먼저 확인해야 한다.",
+  "prompt": "윗글의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "옥상 정원은 겨울에 건물을 따뜻하게 해 준다.",
+   "옥상 정원은 만드는 데 아무 조건이 필요 없다.",
+   "옥상 정원은 여름에 전기를 아끼는 데 도움이 된다.",
+   "옥상 정원은 이웃과 만날 기회를 줄어들게 한다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "글에 옥상 정원이 여름에 건물의 온도를 낮춰 냉방 전기를 아낄 수 있게 한다고 쓰여 있습니다. 겨울 효과는 언급되지 않았고, 건물이 무게를 견디는지 확인해야 하며, 이웃과 가까워지는 계기가 된다고 했습니다.",
+   "en": "The text says a rooftop garden lowers a building's temperature in summer and saves electricity used for cooling. Winter warming is not mentioned, the building must be checked for weight capacity, and the garden is said to bring neighbors closer.",
+   "ja": "文に、屋上庭園は夏に建物の温度を下げて冷房の電気を節約できると書かれています。冬の効果は述べられておらず、建物が重さに耐えられるか確認が必要で、隣人と親しくなるきっかけにもなると言っています。",
+   "zh": "文中写道屋顶花园在夏天能降低建筑温度,节省制冷用电。文中没有提到冬天的效果,需要确认建筑能否承重,而且还能成为与邻居拉近关系的契机。",
+   "vi": "Bài viết nói vườn trên sân thượng làm giảm nhiệt độ tòa nhà vào mùa hè và giúp tiết kiệm điện làm mát. Bài không nhắc đến hiệu quả mùa đông, phải kiểm tra tòa nhà có chịu được trọng lượng không và vườn còn là dịp để gần gũi hàng xóm."
+  }
+ },
+ {
+  "type": "long_set",
+  "tier": "i",
+  "area": "read",
+  "no": 100,
+  "setId": "set-c",
+  "body": "최근 도시의 건물 옥상에 작은 정원을 만드는 곳이 늘고 있다. 옥상 정원은 여름에 건물의 온도를 낮춰 주어 냉방에 드는 전기를 아낄 수 있게 한다. 또 사람들이 쉬면서 식물을 가꿀 수 있는 공간이 되어 이웃과 가까워지는 계기도 된다. 하지만 정원을 만들 때 건물이 무게를 견딜 수 있는지 먼저 확인해야 한다.",
+  "prompt": "옥상 정원을 만들기 전에 해야 할 일로 알맞은 것을 고르십시오.",
+  "opts": [
+   "이웃에게 허락을 받는 일",
+   "여름에 쓸 전기의 양을 계산하는 일",
+   "건물이 정원의 무게를 견딜 수 있는지 확인하는 일",
+   "정원에 심을 식물의 값을 비교하는 일"
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "마지막 문장에서 정원을 만들 때 건물이 무게를 견딜 수 있는지 먼저 확인해야 한다고 했습니다. 이웃의 허락, 전기 사용량 계산, 식물 값 비교는 글에서 먼저 해야 할 일로 말하지 않았습니다.",
+   "en": "The last sentence says that before making a garden one must first check whether the building can bear the weight. Getting neighbors' permission, calculating electricity use, and comparing plant prices are not mentioned as things to do first.",
+   "ja": "最後の文に、庭園を作るときは建物が重さに耐えられるか先に確認しなければならないとあります。隣人の許可や電気使用量の計算、植物の値段の比較は、先にすべきこととして述べられていません。",
+   "zh": "最后一句说建造花园时要先确认建筑能否承受重量。征得邻居同意、计算用电量、比较植物价格都没有被说成是首先要做的事。",
+   "vi": "Câu cuối nói khi làm vườn phải kiểm tra trước xem tòa nhà có chịu được trọng lượng hay không. Việc xin phép hàng xóm, tính lượng điện hay so sánh giá cây không được nhắc là việc cần làm trước."
+  }
+ }
 ]

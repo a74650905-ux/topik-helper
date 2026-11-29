@@ -1,0 +1,156 @@
+[
+ {
+  "id": "b-r-35",
+  "tier": "b",
+  "area": "read",
+  "no": 35,
+  "type": "vocab_blank",
+  "body": "오늘은 날씨가 ( ) 공원에 사람이 많아요.",
+  "opts": [
+   "흐려서",
+   "나빠서",
+   "추워서",
+   "좋아서"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "사람이 많은 이유로 알맞은 말은 '좋아서'입니다. 날씨가 나쁘거나 춥거나 흐리면 공원에 사람이 적습니다.",
+   "en": "'좋아서' (because it is good) is the right word for the reason so many people are in the park. If the weather were bad, cold or cloudy, few people would be there.",
+   "ja": "人が多い理由に合う言葉は「좋아서」（良くて）です。天気が悪い・寒い・曇っていると公園には人が少なくなります。",
+   "zh": "表示人多的原因，合适的词是“좋아서”（因为好）。天气不好、冷或阴的时候，公园里人很少。",
+   "vi": "'좋아서' (vì đẹp) là từ phù hợp với lý do công viên đông người. Nếu thời tiết xấu, lạnh hoặc âm u thì công viên sẽ ít người."
+  }
+ },
+ {
+  "id": "b-r-36",
+  "tier": "b",
+  "area": "read",
+  "no": 36,
+  "type": "vocab_blank",
+  "body": "시험이 끝나서 마음이 ( ).",
+  "opts": [
+   "부족해요",
+   "아파요",
+   "무거워요",
+   "편해요"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "시험이 끝난 뒤의 기분은 걱정이 없어서 '편해요'가 알맞습니다. '아파요', '무거워요', '부족해요'는 기분이 좋아진 상태를 나타내지 않습니다.",
+   "en": "After an exam ends you feel relieved, so '편해요' (comfortable, at ease) fits. The other words describe pain, weight or lack, not a relaxed mood.",
+   "ja": "試験が終わった後の気持ちは安心して「편해요」（楽だ）が合います。「아파요」「무거워요」「부족해요」は気持ちが楽になった状態を表しません。",
+   "zh": "考试结束后心情轻松，所以“편해요”（舒服、轻松）合适。“아파요”“무거워요”“부족해요”不表示心情变好。",
+   "vi": "Sau khi thi xong, tâm trạng nhẹ nhõm nên '편해요' (thoải mái) là đúng. Các từ còn lại chỉ đau, nặng hay thiếu, không diễn tả tâm trạng nhẹ nhõm."
+  }
+ },
+ {
+  "id": "b-r-46",
+  "tier": "b",
+  "area": "read",
+  "no": 46,
+  "type": "antonym",
+  "body": "우리 집은 학교에서 [[가까워요]].",
+  "opts": [
+   "짧아요",
+   "넓어요",
+   "높아요",
+   "멀어요"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'가깝다'의 반대말은 '멀다'입니다. 거리를 나타내는 말이므로 '넓어요', '높아요', '짧아요'는 반대말이 아닙니다.",
+   "en": "The opposite of '가깝다' (near) is '멀다' (far). The other words describe width, height or length, not distance.",
+   "ja": "「가깝다」（近い）の反対語は「멀다」（遠い）です。「넓어요」「높아요」「짧아요」は距離を表す反対語ではありません。",
+   "zh": "“가깝다”（近）的反义词是“멀다”（远）。其他词表示宽度、高度或长度，不是距离的反义词。",
+   "vi": "Từ trái nghĩa của '가깝다' (gần) là '멀다' (xa). Các từ còn lại chỉ chiều rộng, chiều cao hay độ dài, không phải khoảng cách."
+  }
+ },
+ {
+  "id": "b-r-47",
+  "tier": "b",
+  "area": "read",
+  "no": 47,
+  "type": "antonym",
+  "body": "이 신발은 너무 [[비싸요]].",
+  "opts": [
+   "가벼워요",
+   "커요",
+   "예뻐요",
+   "싸요"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'비싸다'의 반대말은 '싸다'입니다. 값에 대한 말이므로 '커요', '예뻐요', '가벼워요'는 반대말이 아닙니다.",
+   "en": "The opposite of '비싸다' (expensive) is '싸다' (cheap). The others describe size, appearance or weight.",
+   "ja": "「비싸다」（高い）の反対語は「싸다」（安い）です。「커요」「예뻐요」「가벼워요」は値段の反対語ではありません。",
+   "zh": "“비싸다”（贵）的反义词是“싸다”（便宜）。其他词表示大小、外观或重量。",
+   "vi": "Từ trái nghĩa của '비싸다' (đắt) là '싸다' (rẻ). Các từ còn lại chỉ kích cỡ, vẻ ngoài hay trọng lượng."
+  }
+ },
+ {
+  "id": "b-r-48",
+  "tier": "b",
+  "area": "read",
+  "no": 48,
+  "type": "antonym",
+  "body": "동생은 키가 [[작아요]].",
+  "opts": [
+   "낮아요",
+   "길어요",
+   "많아요",
+   "커요"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "키에 대해서는 '크다'와 '작다'를 씁니다. 그래서 '작아요'의 반대말은 '커요'입니다. '낮아요'는 키가 아니라 건물이나 산의 높이에 씁니다.",
+   "en": "For height of a person we use '크다' and '작다', so the opposite of '작아요' is '커요'. '낮아요' is used for buildings or mountains, not for a person's height.",
+   "ja": "身長には「크다」「작다」を使うので、「작아요」の反対語は「커요」です。「낮아요」は身長ではなく建物や山の高さに使います。",
+   "zh": "身高用“크다”和“작다”，所以“작아요”的反义词是“커요”。“낮아요”用于建筑物或山的高度，不用于身高。",
+   "vi": "Với chiều cao của người ta dùng '크다' và '작다', nên từ trái nghĩa của '작아요' là '커요'. '낮아요' dùng cho tòa nhà hay núi, không dùng cho chiều cao người."
+  }
+ },
+ {
+  "id": "b-r-49",
+  "tier": "b",
+  "area": "read",
+  "no": 49,
+  "type": "antonym",
+  "body": "오늘은 시간이 [[많아요]].",
+  "opts": [
+   "없어요",
+   "길어요",
+   "짧아요",
+   "적어요"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "'많다'의 반대말은 '적다'입니다. '없어요'는 하나도 없는 상태라서 '많다'의 반대말로 쓰지 않습니다.",
+   "en": "The opposite of '많다' (many) is '적다' (few). '없어요' means none at all, so it is not the paired opposite of '많다'.",
+   "ja": "「많다」（多い）の反対語は「적다」（少ない）です。「없어요」は全くない状態なので反対語として使いません。",
+   "zh": "“많다”（多）的反义词是“적다”（少）。“없어요”表示完全没有，不当作“많다”的反义词。",
+   "vi": "Từ trái nghĩa của '많다' (nhiều) là '적다' (ít). '없어요' là hoàn toàn không có nên không dùng làm từ trái nghĩa."
+  }
+ },
+ {
+  "id": "b-r-70",
+  "tier": "b",
+  "area": "read",
+  "no": 70,
+  "type": "main_idea",
+  "body": "저는 매일 저녁 가족과 함께 밥을 먹습니다. 바빠서 못 먹는 날도 있지만 가능하면 꼭 같이 앉으려고 합니다. 같이 먹으면 이야기를 나누면서 서로의 하루를 알 수 있기 때문입니다.",
+  "opts": [
+   "가족과 이야기하지 않는 것이 좋다.",
+   "혼자 밥을 먹는 것이 더 편하다.",
+   "저녁에는 가능하면 바쁘게 지내야 한다.",
+   "가족과 함께 먹는 식사 시간이 중요하다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "글쓴이는 바쁘더라도 가족과 함께 밥을 먹으려고 합니다. 함께 먹으면서 이야기를 나눌 수 있기 때문이라고 했으므로 중심 생각은 가족과의 식사 시간이 중요하다는 것입니다.",
+   "en": "The writer tries to eat with family even when busy, because eating together allows them to talk and learn about each other's day. So the main idea is that family mealtimes matter.",
+   "ja": "書き手は忙しくても家族と一緒に食べようとします。一緒に食べながら話ができるからだと言っているので、中心の考えは家族との食事の時間が大切だということです。",
+   "zh": "作者即使忙也想和家人一起吃饭，因为一起吃饭可以聊天、了解彼此的一天。所以中心思想是家人一起吃饭的时间很重要。",
+   "vi": "Người viết cố gắng ăn cùng gia đình dù bận, vì ăn cùng nhau thì có thể trò chuyện và hiểu ngày của nhau. Vậy ý chính là bữa ăn cùng gia đình rất quan trọng."
+  }
+ }
+]

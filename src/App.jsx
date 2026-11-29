@@ -13,6 +13,7 @@ import { makeI18n } from './i18n.js';
 import * as store from './storage.js';
 import { QUESTION_BY_ID, WORD_BY_ID } from './data.js';
 import { stopSpeech, useKoVoice } from './speech.js';
+import { routeFromHash, routeToHash } from './router.js';
 import Home from './screens/Home.jsx';
 import { CourseList, CourseDetail, Learn, StepQuiz } from './screens/Learn.jsx';
 import { ExamSelect, QuestionScreen, ResultScreen } from './screens/Exam.jsx';
@@ -49,9 +50,11 @@ export default function App() {
   const dbRef = useRef(db);
   const [fallbackLang] = useState(() => detectLang());
   const [ready, setReady] = useState(false);
-  const [route, setRoute] = useState({ name: 'home' });
+  const [route, setRoute] = useState(() => routeFromHash(typeof window !== 'undefined' ? window.location.hash : ''));
   const routeRef = useRef(route);
-  const stack = useRef([]);
+  // How many entries this app pushed on top of the entry it was opened at. At 0 the header
+  // back button falls back to the home screen instead of leaving the app.
+  const depth = useRef(0);
   const [session, setSession] = useState(null);
   const speech = useKoVoice();
 
@@ -75,28 +78,44 @@ export default function App() {
     [commit]
   );
 
-  const go = useCallback((name, params) => {
-    stack.current.push(routeRef.current);
-    const r = { name, ...(params || {}) };
+  // Route changes are mirrored into the URL hash so the phone's back gesture has an entry
+  // to return to (and the screen survives a reload).
+  const apply = useCallback((r, historyMode) => {
     routeRef.current = r;
     setRoute(r);
+    if (typeof window === 'undefined' || !window.history) return;
+    const hash = routeToHash(r);
+    try {
+      if (historyMode === 'push') {
+        if (window.location.hash !== hash) {
+          window.history.pushState({}, '', hash);
+          depth.current += 1;
+        }
+      } else if (window.location.hash !== hash) {
+        window.history.replaceState({}, '', hash);
+      }
+    } catch (e) {
+      /* history is unavailable (file://); in-app navigation still works */
+    }
   }, []);
-  const replace = useCallback((name, params) => {
-    const r = { name, ...(params || {}) };
-    routeRef.current = r;
-    setRoute(r);
-  }, []);
-  const back = useCallback(() => {
-    const prev = stack.current.pop() || { name: 'home' };
-    routeRef.current = prev;
-    setRoute(prev);
-  }, []);
+
+  const go = useCallback((name, params) => apply({ name, ...(params || {}) }, 'push'), [apply]);
   const goHome = useCallback(() => {
-    stack.current = [];
-    const r = { name: 'home' };
-    routeRef.current = r;
-    setRoute(r);
-  }, []);
+    // Home is the root: drop the pushed entries so the next back press leaves the app.
+    stopSpeech();
+    depth.current = 0;
+    apply({ name: 'home' }, 'replace');
+  }, [apply]);
+  const back = useCallback(() => {
+    // Cancel any playing word/question first: the next screen must not keep talking.
+    stopSpeech();
+    if (depth.current > 0 && typeof window !== 'undefined' && window.history) {
+      window.history.back();
+      return;
+    }
+    depth.current = 0;
+    apply({ name: 'home' }, 'replace');
+  }, [apply]);
 
   const onTab = useCallback(
     (key) => {
@@ -104,9 +123,11 @@ export default function App() {
         goHome();
         return;
       }
-      replace(key);
+      // Push, not replace: the phone's back button should return to the screen the tab
+      // was opened from instead of leaving the app.
+      go(key);
     },
-    [goHome, replace]
+    [goHome, go]
   );
 
   useEffect(() => {
@@ -116,6 +137,32 @@ export default function App() {
 
   useEffect(() => {
     setReady(true);
+  }, []);
+
+  // The browser/phone back button (popstate) and manual hash edits both land here.
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined;
+    if (!window.location.hash) {
+      try {
+        window.history.replaceState({}, '', routeToHash(routeRef.current));
+      } catch (e) {
+        /* ignore */
+      }
+    }
+    const sync = () => {
+      const next = routeFromHash(window.location.hash);
+      if (routeToHash(next) === routeToHash(routeRef.current) && next.name === routeRef.current.name) return;
+      stopSpeech();
+      depth.current = Math.max(0, depth.current - 1);
+      routeRef.current = next;
+      setRoute(next);
+    };
+    window.addEventListener('popstate', sync);
+    window.addEventListener('hashchange', sync);
+    return () => {
+      window.removeEventListener('popstate', sync);
+      window.removeEventListener('hashchange', sync);
+    };
   }, []);
 
   useEffect(() => {

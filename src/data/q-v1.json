@@ -2,10 +2,9 @@
  {
   "id": "L1-02",
   "type": "vocab_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 31,
   "setId": "",
   "body": "머리가 아파서 ( )에 갔어요.",
   "prompt": "",
@@ -27,20 +26,19 @@
  {
   "id": "L1-04",
   "type": "vocab_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 32,
   "setId": "",
   "body": "날씨가 추워요. ( )를 입으세요.",
   "prompt": "",
   "opts": [
-   "우산",
    "코트",
+   "우산",
    "가방",
    "지갑"
   ],
-  "ans": 1,
+  "ans": 0,
   "ex": {
    "ko": "추울 때 입는 것은 '코트'예요. 우산·가방·지갑은 입는 물건이 아니에요.",
    "en": "A '코트' (coat) is worn when it is cold. An umbrella, bag, or wallet is not worn.",
@@ -52,20 +50,19 @@
  {
   "id": "L2-01",
   "type": "vocab_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 33,
   "setId": "",
   "body": "시험을 앞두고 ( ) 때문에 잠을 잘 수 없었어요.",
   "prompt": "",
   "opts": [
-   "휴식",
    "긴장",
+   "휴식",
    "졸업",
    "계획"
   ],
-  "ans": 1,
+  "ans": 0,
   "ex": {
    "ko": "시험 전에 잠을 못 자게 하는 마음 상태는 '긴장'이에요. 휴식은 오히려 잠을 돕는 말이에요.",
    "en": "The state of mind that keeps you awake before an exam is '긴장' (nervousness). Rest would help you sleep.",
@@ -77,10 +74,9 @@
  {
   "id": "L2-03",
   "type": "vocab_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 34,
   "setId": "",
   "body": "그는 약속을 어겨서 친구들의 ( )을 잃었어요.",
   "prompt": "",
@@ -102,20 +98,19 @@
  {
   "id": "L2-04",
   "type": "vocab_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 51,
   "setId": "",
   "body": "이 일은 경험이 ( ) 사람이 하는 것이 좋아요.",
   "prompt": "",
   "opts": [
-   "가벼운",
-   "얇은",
    "풍부한",
+   "얇은",
+   "가벼운",
    "느린"
   ],
-  "ans": 2,
+  "ans": 0,
   "ex": {
    "ko": "'경험이 풍부하다'는 경험이 많다는 뜻이에요. 다른 말은 '경험'과 함께 쓰지 않아요.",
    "en": "'경험이 풍부하다' means rich in experience. The others do not go with '경험'.",
@@ -127,19 +122,19 @@
  {
   "id": "L3-01",
   "type": "vocab_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 52,
   "setId": "",
   "body": "정부는 저출산 문제를 해결하기 위한 ( ) 마련에 나섰다.",
   "prompt": "",
   "opts": [
-   "대답",
-   "대접",
    "대책",
+   "대접",
+   "대답",
    "대화"
   ],
-  "ans": 2,
+  "ans": 0,
   "ex": {
    "ko": "문제를 해결할 방법은 '대책'이에요. 대답·대접·대화는 뜻이 달라요.",
    "en": "A way to solve a problem is a '대책' (countermeasure). '대답', '대접', '대화' mean other things.",
@@ -151,9 +146,9 @@
  {
   "id": "L3-02",
   "type": "vocab_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 53,
   "setId": "",
   "body": "두 회사는 서로의 기술을 공유하며 ( ) 관계를 유지하고 있다.",
   "prompt": "",
@@ -175,19 +170,19 @@
  {
   "id": "L3-03",
   "type": "vocab_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 54,
   "setId": "",
   "body": "이번 조사 결과는 그의 주장을 뒷받침하는 ( ) 근거가 되었다.",
   "prompt": "",
   "opts": [
-   "피상적인",
+   "객관적인",
    "감정적인",
    "일방적인",
-   "객관적인"
+   "피상적인"
   ],
-  "ans": 3,
+  "ans": 0,
   "ex": {
    "ko": "주장을 뒷받침하려면 사실에 바탕을 둔 '객관적인' 근거가 필요해요.",
    "en": "To support a claim you need '객관적인' (objective) evidence based on facts.",
@@ -199,19 +194,19 @@
  {
   "id": "L3-04",
   "type": "vocab_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 55,
   "setId": "",
   "body": "수출이 늘면서 경기가 ( ) 조짐을 보이고 있다.",
   "prompt": "",
   "opts": [
-   "회피할",
    "회복될",
+   "회피할",
    "회수할",
    "회상할"
   ],
-  "ans": 1,
+  "ans": 0,
   "ex": {
    "ko": "수출이 늘면 경기가 다시 좋아져요. 그래서 '회복될'이 맞아요.",
    "en": "Rising exports mean the economy improves again, so '회복될' (recover).",
@@ -223,19 +218,19 @@
  {
   "id": "L3-05",
   "type": "vocab_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 56,
   "setId": "",
   "body": "그는 어려운 상황에서도 ( ) 태도로 문제를 해결해 나갔다.",
   "prompt": "",
   "opts": [
-   "모호한",
    "의연한",
+   "모호한",
    "빈번한",
    "사소한"
   ],
-  "ans": 1,
+  "ans": 0,
   "ex": {
    "ko": "어려운 상황에서 흔들리지 않는 태도는 '의연한'이에요.",
    "en": "An attitude that stays steady in hard times is '의연한' (composed).",
@@ -247,20 +242,19 @@
  {
   "id": "L1-06",
   "type": "grammar_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 37,
   "setId": "",
   "body": "저는 학교( ) 가요.",
   "prompt": "",
   "opts": [
-   "를",
+   "에",
    "이",
    "와",
-   "에"
+   "를"
   ],
-  "ans": 3,
+  "ans": 0,
   "ex": {
    "ko": "장소로 이동할 때는 '에'를 써요. '를·이·와'는 목적어·주어·함께 하는 대상에 붙어요.",
    "en": "Use '에' for a destination. '를', '이', '와' mark an object, a subject, and 'together with'.",
@@ -272,20 +266,19 @@
  {
   "id": "L1-08",
   "type": "grammar_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 38,
   "setId": "",
   "body": "한국 음식을 ( ) 싶어요.",
   "prompt": "",
   "opts": [
-   "먹어서",
-   "먹으면",
    "먹고",
+   "먹으면",
+   "먹어서",
    "먹는데"
   ],
-  "ans": 2,
+  "ans": 0,
   "ex": {
    "ko": "'-고 싶다'는 하고 싶은 일을 말해요. 다른 연결 어미는 '싶다' 앞에 쓸 수 없어요.",
    "en": "'-고 싶다' expresses a wish to do something. The other endings cannot come before '싶다'.",
@@ -297,10 +290,9 @@
  {
   "id": "L1-10",
   "type": "grammar_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 39,
   "setId": "",
   "body": "저는 커피( ) 좋아해요.",
   "prompt": "",
@@ -322,10 +314,9 @@
  {
   "id": "L2-06",
   "type": "grammar_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 40,
   "setId": "",
   "body": "하늘이 흐려서 비가 올 ( ) 같아요.",
   "prompt": "",
@@ -347,20 +338,19 @@
  {
   "id": "L2-07",
   "type": "grammar_blank",
-  "levels": [
-   1,
-   2
-  ],
+  "tier": "b",
+  "area": "read",
+  "no": 41,
   "setId": "",
   "body": "열심히 연습( ) 실력이 많이 늘었어요.",
   "prompt": "",
   "opts": [
-   "하느라고",
+   "한 덕분에",
    "하려고",
    "하더라도",
-   "한 덕분에"
+   "하느라고"
   ],
-  "ans": 3,
+  "ans": 0,
   "ex": {
    "ko": "좋은 결과의 원인은 '-ㄴ 덕분에'로 말해요. '-느라고'는 바쁜 이유, '-더라도'는 양보예요.",
    "en": "The cause of a good result is '-ㄴ 덕분에' (thanks to). '-느라고' is for a busy reason, '-더라도' is concessive.",
@@ -372,19 +362,19 @@
  {
   "id": "L3-06",
   "type": "grammar_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 60,
   "setId": "",
   "body": "아무리 바빠( ) 건강은 챙겨야 한다.",
   "prompt": "",
   "opts": [
-   "서",
+   "도",
    "니까",
    "려면",
-   "도"
+   "서"
   ],
-  "ans": 3,
+  "ans": 0,
   "ex": {
    "ko": "'아무리 -아도'는 어떤 상황이어도 결과가 같다는 뜻이에요.",
    "en": "'아무리 -아도' means 'no matter how…' — the result stays the same.",
@@ -396,9 +386,9 @@
  {
   "id": "L3-07",
   "type": "grammar_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 61,
   "setId": "",
   "body": "그의 도움이 없었다( ) 이 일은 불가능했을 것이다.",
   "prompt": "",
@@ -420,19 +410,19 @@
  {
   "id": "L3-08",
   "type": "grammar_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 62,
   "setId": "",
   "body": "그는 사실을 알고( ) 모르는 척했다.",
   "prompt": "",
   "opts": [
-   "서",
-   "며",
    "도",
+   "며",
+   "서",
    "니까"
   ],
-  "ans": 2,
+  "ans": 0,
   "ex": {
    "ko": "'알고도'는 알면서도 반대로 행동했다는 뜻이에요.",
    "en": "'알고도' means 'even knowing', and then acting the opposite way.",
@@ -444,19 +434,19 @@
  {
   "id": "L3-09",
   "type": "grammar_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 63,
   "setId": "",
   "body": "시험에 합격하( ) 위해 밤새워 공부했다.",
   "prompt": "",
   "opts": [
-   "는",
-   "자",
    "기",
+   "자",
+   "는",
    "려고"
   ],
-  "ans": 2,
+  "ans": 0,
   "ex": {
    "ko": "목적은 '-기 위해'로 말해요. '-려고'는 '위해' 없이 써요.",
    "en": "Purpose is '-기 위해'. '-려고' is used without '위해'.",
@@ -468,9 +458,9 @@
  {
   "id": "L3-10",
   "type": "grammar_blank",
-  "levels": [
-   2
-  ],
+  "tier": "i",
+  "area": "read",
+  "no": 64,
   "setId": "",
   "body": "그는 크게 성공했( ) 겸손함을 잃지 않았다.",
   "prompt": "",

@@ -1,0 +1,362 @@
+[
+ {
+  "id": "a-l-21",
+  "tier": "a",
+  "area": "listen",
+  "no": 21,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 계약은 1년이고, 6개월이 지나면 월 요금이 5퍼센트 오릅니다. 대신 첫 달은 무료입니다."
+   },
+   {
+    "who": "여",
+    "text": "중간에 해지하면 위약금이 있나요?"
+   },
+   {
+    "who": "남",
+    "text": "네, 남은 기간 요금의 20퍼센트를 내셔야 합니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "6개월이 지나면 월 요금이 오른다.",
+   "첫 달에도 요금을 낸다.",
+   "중간에 해지해도 위약금이 없다.",
+   "계약 기간은 6개월이다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "6개월이 지나면 요금이 5퍼센트 오른다고 했으므로 그 내용이 맞습니다. 계약 기간은 1년이고 첫 달은 무료이며, 중간에 해지하면 위약금이 있습니다.",
+   "en": "The fee rises 5% after six months, so that is correct. The contract runs one year, the first month is free, and early cancellation incurs a penalty.",
+   "ja": "6か月後に料金が5％上がるのでその内容が合います。契約は1年、初月は無料、途中解約には違約金があります。",
+   "zh": "六个月后月费上涨5%，所以该项正确。合同期一年，首月免费，中途解约有违约金。",
+   "vi": "Sau sáu tháng phí tăng 5% nên ý đó đúng. Hợp đồng một năm, tháng đầu miễn phí, hủy giữa kỳ có phí phạt."
+  }
+ },
+ {
+  "id": "a-l-22",
+  "tier": "a",
+  "area": "listen",
+  "no": 22,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 실험에는 마흔 명이 참가했고, 그중 서른 명이 결과에 만족한다고 답했습니다."
+   },
+   {
+    "who": "남",
+    "text": "그럼 효과가 확실하다고 볼 수 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "대조군을 두지 않아서 단정하기는 이릅니다. 다음 실험에서는 대조군을 함께 살펴볼 겁니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "참가자 마흔 명 중 서른 명이 만족한다고 답했다.",
+   "효과가 확실히 증명되었다.",
+   "대조군도 함께 조사했다.",
+   "참가자는 모두 서른 명이었다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "마흔 명 중 서른 명이 만족한다고 답했으므로 그 내용이 맞습니다. 대조군이 없어서 효과를 단정하기 어렵다고 했으므로 '확실히 증명'이나 '대조군 조사'는 틀립니다.",
+   "en": "Thirty of forty answered they were satisfied, so that is correct. With no control group the effect cannot be confirmed, so 'proven' and 'control group used' are wrong.",
+   "ja": "40人中30人が満足と答えたのでその内容が合います。対照群がないため効果は断定できないので「証明された」「対照群も調査」は誤りです。",
+   "zh": "四十人中有三十人回答满意，所以该项正确。因为没有对照组，难以断定效果，所以“已证明”“调查了对照组”都错。",
+   "vi": "Ba mươi trong bốn mươi người trả lời hài lòng nên ý đó đúng. Không có nhóm đối chứng nên chưa thể khẳng định, vì vậy 'đã chứng minh' và 'có nhóm đối chứng' đều sai."
+  }
+ },
+ {
+  "id": "a-l-23",
+  "tier": "a",
+  "area": "listen",
+  "no": 23,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 채용은 서류와 면접으로 진행합니다. 서류 합격자는 다음 주 수요일에 발표하고, 면접은 그다음 주 월요일부터 사흘간 합니다."
+   },
+   {
+    "who": "여",
+    "text": "경력자는 서류를 따로 내야 하나요?"
+   },
+   {
+    "who": "남",
+    "text": "아니요, 신입과 같은 양식으로 내시면 됩니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "서류 합격자는 다음 주 수요일에 발표한다.",
+   "면접은 서류 발표 전에 한다.",
+   "경력자는 다른 양식의 서류를 낸다.",
+   "면접은 이틀간 한다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "서류 합격자를 다음 주 수요일에 발표한다고 했으므로 그 내용이 맞습니다. 면접은 사흘간 하고, 경력자도 같은 양식을 냅니다.",
+   "en": "Document screening results come next Wednesday, so that is correct. Interviews last three days and experienced applicants use the same form.",
+   "ja": "書類合格者は来週水曜日に発表なのでその内容が合います。面接は3日間、経験者も同じ様式を出します。",
+   "zh": "材料合格者下周周三公布，所以该项正确。面试进行三天，有经验者也用同一格式。",
+   "vi": "Kết quả hồ sơ công bố thứ Tư tuần sau nên ý đó đúng. Phỏng vấn kéo dài ba ngày, người có kinh nghiệm cũng dùng mẫu giống nhau."
+  }
+ },
+ {
+  "id": "a-l-24",
+  "tier": "a",
+  "area": "listen",
+  "no": 24,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "박람회 장소가 3홀에서 5홀로 바뀌었습니다. 시작 시간은 예정대로 오전 열 시입니다."
+   },
+   {
+    "who": "남",
+    "text": "주차는 할 수 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "주차장이 공사 중이라 이용하실 수 없습니다. 대중교통을 이용해 주세요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "장소가 5홀로 바뀌었다.",
+   "시작 시간이 오전 열한 시로 바뀌었다.",
+   "주차장을 이용할 수 있다.",
+   "장소가 3홀로 바뀌었다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "장소가 5홀로 바뀌었다고 했으므로 그 내용이 맞습니다. 시작 시간은 그대로 열 시이고, 주차장은 공사 중이라 쓸 수 없습니다.",
+   "en": "The venue moved to Hall 5, so that is correct. The start time stays ten, and the car park is closed for construction.",
+   "ja": "場所が5ホールに変わったのでその内容が合います。開始時間は10時のままで、駐車場は工事中で使えません。",
+   "zh": "地点改为5号馆，所以该项正确。开始时间仍是十点，停车场施工不能使用。",
+   "vi": "Địa điểm đổi sang hội trường 5 nên ý đó đúng. Giờ bắt đầu vẫn là 10 giờ, bãi đỗ đang thi công nên không dùng được."
+  }
+ },
+ {
+  "id": "a-l-25",
+  "tier": "a",
+  "area": "listen",
+  "no": 25,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "검사 결과는 다음 주 화요일에 나옵니다. 그전에 증상이 심해지면 바로 오세요."
+   },
+   {
+    "who": "여",
+    "text": "결과를 들으러 올 때 금식해야 하나요?"
+   },
+   {
+    "who": "남",
+    "text": "아니요, 이번 검사는 금식과 관계가 없습니다. 약도 계속 드세요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "검사 결과는 다음 주 화요일에 나온다.",
+   "결과를 들으러 갈 때 금식해야 한다.",
+   "약은 먹지 말아야 한다.",
+   "증상이 심해져도 기다려야 한다."
+  ],
+  "ans": 0,
+  "ex": {
+   "ko": "결과가 다음 주 화요일에 나온다고 했으므로 그 내용이 맞습니다. 금식은 필요 없고 약은 계속 먹으며, 증상이 심해지면 바로 와야 합니다.",
+   "en": "Results come next Tuesday, so that is correct. No fasting is needed, medicine continues, and if symptoms worsen he should come at once.",
+   "ja": "結果は来週火曜日に出るのでその内容が合います。絶食は不要、薬は続け、症状が悪化したらすぐ来るようにと言われました。",
+   "zh": "结果下周周二出来，所以该项正确。不需要空腹，药要继续吃，症状加重要马上来。",
+   "vi": "Kết quả ra thứ Ba tuần sau nên ý đó đúng. Không cần nhịn ăn, tiếp tục uống thuốc, nếu nặng hơn thì đến ngay."
+  }
+ },
+ {
+  "id": "a-l-26",
+  "tier": "a",
+  "area": "listen",
+  "no": 26,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 상품은 1년 만기이고, 중간에 돈을 찾으시면 이자를 받지 못합니다."
+   },
+   {
+    "who": "남",
+    "text": "만기까지 두면 얼마나 받을 수 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "연 3.5퍼센트입니다. 이자는 만기일에 한꺼번에 드립니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "중간에 찾아도 이자를 받는다.",
+   "만기는 2년이다.",
+   "만기까지 두면 연 3.5퍼센트를 받는다.",
+   "이자는 매달 받는다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "만기까지 두면 연 3.5퍼센트를 받는다고 했으므로 그 내용이 맞습니다. 만기는 1년이고 이자는 만기일에 한꺼번에 받습니다.",
+   "en": "Holding to maturity pays 3.5% a year, so that is correct. The term is one year and interest is paid in a lump sum at maturity.",
+   "ja": "満期まで預けると年3.5％を受け取るのでその内容が合います。満期は1年で、利息は満期日に一括で受け取ります。",
+   "zh": "存到满期年利率3.5%，所以该项正确。期限一年，利息在满期日一次性支付。",
+   "vi": "Giữ đến đáo hạn được 3,5% một năm nên ý đó đúng. Kỳ hạn một năm, lãi trả một lần khi đáo hạn."
+  }
+ },
+ {
+  "id": "a-l-27",
+  "tier": "a",
+  "area": "listen",
+  "no": 27,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "다음 달부터 대형 마트에서 비닐봉지를 유료로 판매합니다. 값은 개당 100원입니다."
+   },
+   {
+    "who": "여",
+    "text": "장바구니를 가져가면 할인도 있나요?"
+   },
+   {
+    "who": "남",
+    "text": "네, 장바구니를 가져오시면 50원을 할인해 드립니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "비닐봉지는 무료로 준다.",
+   "장바구니를 가져오면 100원을 할인한다.",
+   "비닐봉지는 개당 100원이다.",
+   "이 정책은 이번 달부터 시작한다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "비닐봉지가 개당 100원이라고 했으므로 그 내용이 맞습니다. 장바구니 할인은 50원이고, 정책은 다음 달부터 시작합니다.",
+   "en": "A plastic bag costs 100 won each, so that is correct. The reusable-bag discount is 50 won and the policy starts next month.",
+   "ja": "ビニール袋は1枚100ウォンなのでその内容が合います。買い物袋の割引は50ウォンで、政策は来月からです。",
+   "zh": "塑料袋每个100韩元，所以该项正确。购物袋优惠50韩元，政策下月开始。",
+   "vi": "Túi ni lông giá 100 won mỗi cái nên ý đó đúng. Giảm giá cho túi riêng là 50 won, chính sách bắt đầu từ tháng sau."
+  }
+ },
+ {
+  "id": "a-l-28",
+  "tier": "a",
+  "area": "listen",
+  "no": 28,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 연수는 사흘간 진행되고, 마지막 날에는 조별 발표가 있습니다."
+   },
+   {
+    "who": "남",
+    "text": "수료증은 누구나 받을 수 있나요?"
+   },
+   {
+    "who": "여",
+    "text": "아니요, 출석률이 80퍼센트 이상이어야 받으실 수 있습니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "연수는 이틀간 진행된다.",
+   "조별 발표는 첫날에 있다.",
+   "출석률이 80퍼센트 이상이어야 수료증을 받는다.",
+   "수료증은 신청만 하면 받을 수 있다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "출석률이 80퍼센트 이상이어야 수료증을 받는다고 했으므로 그 내용이 맞습니다. 연수는 사흘이고 조별 발표는 마지막 날입니다.",
+   "en": "A certificate needs 80% attendance or more, so that is correct. The training runs three days and group presentations are on the last day.",
+   "ja": "出席率80％以上で修了証をもらえるのでその内容が合います。研修は3日間で、班別発表は最終日です。",
+   "zh": "出勤率80%以上才能拿到结业证，所以该项正确。培训三天，小组发表是最后一天。",
+   "vi": "Phải có tỉ lệ tham dự từ 80% mới nhận chứng chỉ nên ý đó đúng. Khóa học ba ngày, thuyết trình nhóm vào ngày cuối."
+  }
+ },
+ {
+  "id": "a-l-29",
+  "tier": "a",
+  "area": "listen",
+  "no": 29,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이 항공편은 경유편이라 모두 열네 시간 걸립니다. 직항편보다 세 시간 더 걸리지만 값은 이십만 원쯤 쌉니다."
+   },
+   {
+    "who": "여",
+    "text": "짐은 몇 킬로까지 무료입니까?"
+   },
+   {
+    "who": "남",
+    "text": "23킬로까지 무료이고, 그 이상은 따로 내셔야 합니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "이 항공편은 직항편이다.",
+   "짐은 20킬로까지 무료다.",
+   "직항편보다 세 시간 더 걸린다.",
+   "값이 직항편보다 이십만 원 비싸다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "직항편보다 세 시간 더 걸린다고 했으므로 그 내용이 맞습니다. 짐은 23킬로까지 무료이고, 값은 직항보다 싸며, 경유편입니다.",
+   "en": "It takes three hours longer than a direct flight, so that is correct. Baggage is free to 23 kg, the fare is cheaper, and the flight connects.",
+   "ja": "直行便より3時間長いのでその内容が合います。荷物は23キロまで無料、料金は直行より安く、経由便です。",
+   "zh": "比直航多三个小时，所以该项正确。行李23公斤内免费，票价更便宜，是经停航班。",
+   "vi": "Mất thêm ba giờ so với bay thẳng nên ý đó đúng. Hành lý miễn phí đến 23 kg, giá rẻ hơn và đây là chuyến quá cảnh."
+  }
+ },
+ {
+  "id": "a-l-30",
+  "tier": "a",
+  "area": "listen",
+  "no": 30,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 집은 보증금이 1억 원이고 월세는 50만 원입니다. 관리비는 별도입니다."
+   },
+   {
+    "who": "남",
+    "text": "반려동물을 키워도 되나요? 주차는요?"
+   },
+   {
+    "who": "여",
+    "text": "반려동물은 안 되고, 주차는 한 대까지 가능합니다."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "관리비에 월세가 포함되어 있다.",
+   "반려동물을 키울 수 있다.",
+   "주차는 한 대까지 가능하다.",
+   "보증금은 5천만 원이다."
+  ],
+  "ans": 2,
+  "ex": {
+   "ko": "주차는 한 대까지 가능하다고 했으므로 그 내용이 맞습니다. 관리비는 별도이고 반려동물은 안 되며 보증금은 1억 원입니다.",
+   "en": "Parking is allowed for one car, so that is correct. Maintenance is separate, pets are not allowed, and the deposit is 100 million won.",
+   "ja": "駐車は1台まで可能なのでその内容が合います。管理費は別、ペット不可、保証金は1億ウォンです。",
+   "zh": "可停一辆车，所以该项正确。管理费另付，不能养宠物，保证金一亿韩元。",
+   "vi": "Đỗ được một xe nên ý đó đúng. Phí quản lý riêng, không được nuôi thú cưng, tiền cọc 100 triệu won."
+  }
+ }
+]

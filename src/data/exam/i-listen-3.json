@@ -1,0 +1,334 @@
+[
+ {
+  "id": "i-l-21",
+  "tier": "i",
+  "area": "listen",
+  "no": 21,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "여",
+    "text": "주말에 쓸 물건을 인터넷으로 주문했는데 일주일이 지나도 안 왔어요."
+   },
+   {
+    "who": "남",
+    "text": "그럼 주문 번호로 배송 조회를 먼저 해 보세요. 어디에 있는지 나올 거예요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "물건을 다시 산다.",
+   "배송 조회를 해 본다.",
+   "판매자에게 전화한다.",
+   "주말 계획을 바꾼다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "남자가 '배송 조회를 먼저 해 보세요'라고 했으므로 여자는 배송 조회를 할 것입니다. 물건을 다시 사거나 전화하라는 말은 없습니다.",
+   "en": "The man said to check the delivery tracking first, so she will do that. Nothing is said about buying again or calling the seller.",
+   "ja": "「まず配送照会をしてみてください」と言われたので、女性は配送照会をします。買い直す・電話する話はありません。",
+   "zh": "男人说“先查一下配送”，所以女人会去查配送。没有说重新买或打电话。",
+   "vi": "Người đàn ông nói 'hãy tra cứu giao hàng trước', nên cô ấy sẽ tra cứu. Không có chuyện mua lại hay gọi điện."
+  }
+ },
+ {
+  "id": "i-l-22",
+  "tier": "i",
+  "area": "listen",
+  "no": 22,
+  "type": "next_action",
+  "lines": [
+   {
+    "who": "남",
+    "text": "신청서에 도장이 안 찍혀 있네요. 이게 없으면 접수가 안 됩니다."
+   },
+   {
+    "who": "여",
+    "text": "아, 죄송합니다. 지금 바로 찍어서 드릴게요."
+   }
+  ],
+  "stem": "여자는 이제 무엇을 하겠습니까?",
+  "opts": [
+   "신청서를 다시 쓴다.",
+   "신청서에 도장을 찍는다.",
+   "접수를 취소한다.",
+   "도장을 사러 간다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 '지금 바로 찍어서 드릴게요'라고 했으므로 신청서에 도장을 찍을 것입니다. 신청서를 다시 쓰거나 접수를 취소한다는 말은 없습니다.",
+   "en": "She said she would stamp it right away, so she will stamp the application. Nothing is said about rewriting it or cancelling.",
+   "ja": "「今すぐ押して差し上げます」と言ったので、申請書に印鑑を押します。書き直す・取り消す話はありません。",
+   "zh": "女人说“我现在马上盖章给您”，所以会在申请书上盖章。没有说重写或取消申请。",
+   "vi": "Cô ấy nói 'tôi sẽ đóng dấu ngay', nên sẽ đóng dấu vào đơn. Không có chuyện viết lại hay hủy."
+  }
+ },
+ {
+  "id": "i-l-23",
+  "tier": "i",
+  "area": "listen",
+  "no": 23,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "여",
+    "text": "어서 오세요. 예약하셨습니까?"
+   },
+   {
+    "who": "남",
+    "text": "네, 일곱 시에 두 명으로 예약했어요. 가능하면 창가 자리로 부탁드려요."
+   },
+   {
+    "who": "여",
+    "text": "네, 창가 자리가 하나 남아 있습니다. 이쪽으로 오세요."
+   }
+  ],
+  "stem": "여자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "음식을 만들려고",
+   "손님을 자리로 안내하려고",
+   "가게를 청소하려고",
+   "값을 올리려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "예약을 확인하고 '이쪽으로 오세요'라고 자리를 안내하고 있으므로 손님을 안내하려는 것입니다. 음식 만들기, 청소, 값 인상에 대한 말은 없습니다.",
+   "en": "She checks the reservation and says 'this way, please', so she is guiding a guest to a table. There is no talk of cooking, cleaning or raising prices.",
+   "ja": "予約を確認し「こちらへどうぞ」と案内しているので、お客様を席へ案内するためです。料理・掃除・値上げの話はありません。",
+   "zh": "她确认预订后说“请这边来”，是在给客人引座。没有提到做菜、打扫或涨价。",
+   "vi": "Cô ấy kiểm tra đặt bàn và nói 'mời đi lối này', tức là đang dẫn khách vào chỗ. Không nói đến nấu ăn, dọn dẹp hay tăng giá."
+  }
+ },
+ {
+  "id": "i-l-24",
+  "tier": "i",
+  "area": "listen",
+  "no": 24,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 주 수요일부터 사흘 동안 도서관 일부 공사를 합니다."
+   },
+   {
+    "who": "남",
+    "text": "그동안 2층 열람실은 쓸 수 없고, 옆 건물 임시 열람실을 이용하시면 됩니다. 책은 그대로 빌릴 수 있습니다."
+   }
+  ],
+  "stem": "남자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "책을 팔려고",
+   "공사 기간의 이용 방법을 알려 주려고",
+   "행사를 취소하려고",
+   "회원을 모집하려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "공사 기간과 그동안 이용할 수 있는 임시 열람실을 안내하고 있으므로 이용 방법을 알려 주려는 것입니다. 책 판매나 회원 모집, 행사 취소에 대한 말은 없습니다.",
+   "en": "He explains the construction period and the temporary reading room available then, so he is telling users how to use the library during the work. There is no selling, recruiting or cancellation.",
+   "ja": "工事期間とその間使える仮の閲覧室を案内しているので、利用方法を知らせるためです。本の販売・会員募集・行事中止の話はありません。",
+   "zh": "他说明施工期间和可用的临时阅览室，是在告知施工期间的利用方法。没有卖书、招会员或取消活动。",
+   "vi": "Anh ấy thông báo thời gian thi công và phòng đọc tạm, tức là hướng dẫn cách sử dụng trong thời gian đó. Không nói bán sách, tuyển hội viên hay hủy sự kiện."
+  }
+ },
+ {
+  "id": "i-l-25",
+  "tier": "i",
+  "area": "listen",
+  "no": 25,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이 제품은 구입한 지 한 달 안에 고장이 나면 새것으로 바꿔 드립니다."
+   },
+   {
+    "who": "여",
+    "text": "교환하실 때는 영수증을 꼭 가지고 오세요. 영수증이 없으면 교환이 어렵습니다."
+   }
+  ],
+  "stem": "여자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "새 제품을 소개하려고",
+   "교환 방법을 알려 주려고",
+   "환불을 거절하려고",
+   "영수증을 만들어 주려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "한 달 안에 고장이 나면 교환해 주고 영수증이 필요하다고 안내하고 있으므로 교환 방법을 알려 주려는 것입니다. 제품 소개나 환불 거절, 영수증 발급에 대한 말은 없습니다.",
+   "en": "She explains the one-month exchange and the need for a receipt, so she is telling the customer how exchange works. She is not introducing a new product, refusing a refund or issuing a receipt.",
+   "ja": "1か月以内の故障なら交換し、領収書が必要だと案内しているので、交換方法を知らせるためです。製品紹介・返金拒否・領収書発行の話はありません。",
+   "zh": "她说明一个月内故障可换货、需要收据，是在告知换货方法。不是介绍产品、拒绝退款或开收据。",
+   "vi": "Cô ấy nói trong một tháng nếu hỏng thì đổi và cần hóa đơn, tức là hướng dẫn cách đổi hàng. Không phải giới thiệu sản phẩm, từ chối hoàn tiền hay cấp hóa đơn."
+  }
+ },
+ {
+  "id": "i-l-26",
+  "tier": "i",
+  "area": "listen",
+  "no": 26,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 주말에 시간 괜찮으면 제 이삿짐 옮기는 것 좀 도와줄 수 있어요?"
+   },
+   {
+    "who": "여",
+    "text": "토요일 오후라면 괜찮아요. 몇 시에 가면 될까요?"
+   }
+  ],
+  "stem": "남자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "이사를 자랑하려고",
+   "도움을 부탁하려고",
+   "약속을 취소하려고",
+   "짐을 팔려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "이삿짐 옮기는 것을 도와줄 수 있느냐고 묻고 있으므로 도움을 부탁하려는 것입니다. 이사 자랑, 약속 취소, 짐 판매에 대한 말은 없습니다.",
+   "en": "He asks whether she can help move his things, so he is requesting help. He is not boasting, cancelling or selling anything.",
+   "ja": "引っ越しの荷物運びを手伝えるか尋ねているので、助けを頼むためです。自慢・約束の取り消し・荷物の販売の話はありません。",
+   "zh": "他问能不能帮忙搬行李，是在请求帮助。不是炫耀搬家、取消约定或卖东西。",
+   "vi": "Anh ấy hỏi có thể giúp chuyển đồ không, tức là đang nhờ giúp. Không phải khoe, hủy hẹn hay bán đồ."
+  }
+ },
+ {
+  "id": "i-l-27",
+  "tier": "i",
+  "area": "listen",
+  "no": 27,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "여",
+    "text": "회원 여러분께 알려 드립니다. 다음 주부터 헬스장 문을 여는 시간이 아침 여섯 시로 앞당겨집니다."
+   },
+   {
+    "who": "여",
+    "text": "출근 전에 운동하시려는 분들이 많아서 바꾸게 되었습니다. 저녁 이용 시간은 그대로입니다."
+   }
+  ],
+  "stem": "여자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "운동을 권하려고",
+   "이용 시간 변경을 알리려고",
+   "회원을 모집하려고",
+   "회비를 깎아 주려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "헬스장 문 여는 시간이 앞당겨진다는 사실을 회원에게 알리고 있으므로 이용 시간 변경을 알리려는 것입니다. 운동 권유, 회원 모집, 회비 할인에 대한 말은 없습니다.",
+   "en": "She is announcing to members that the gym will open earlier, so she is informing them of a time change. There is no invitation to exercise, recruitment or discount.",
+   "ja": "ジムの開館時間が早まることを会員に知らせているので、利用時間の変更を伝えるためです。運動の勧め・会員募集・会費割引の話はありません。",
+   "zh": "她向会员通知健身房开门时间提前，是在告知使用时间变更。没有劝运动、招会员或减会费。",
+   "vi": "Cô ấy thông báo cho hội viên việc phòng gym mở cửa sớm hơn, tức là báo thay đổi giờ sử dụng. Không có chuyện khuyên tập, tuyển hội viên hay giảm phí."
+  }
+ },
+ {
+  "id": "i-l-28",
+  "tier": "i",
+  "area": "listen",
+  "no": 28,
+  "type": "situation",
+  "lines": [
+   {
+    "who": "남",
+    "text": "지난번에 빌린 우산을 아직 못 가져왔네요. 혹시 다음 주에 가져와도 될까요?"
+   },
+   {
+    "who": "여",
+    "text": "네, 괜찮아요. 잊지 말고 가져와 주세요."
+   }
+  ],
+  "stem": "남자는 왜 이 이야기를 하고 있습니까?",
+  "opts": [
+   "우산을 빌리려고",
+   "우산을 늦게 돌려주겠다고 말하려고",
+   "우산을 사려고",
+   "날씨를 물어보려고"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "빌린 우산을 다음 주에 가져와도 되는지 묻고 있으므로 늦게 돌려주겠다고 말하려는 것입니다. 우산을 새로 빌리거나 사려는 말, 날씨를 묻는 말은 없습니다.",
+   "en": "He asks whether he may bring the borrowed umbrella next week, so he is saying he will return it late. He is not borrowing a new one, buying one or asking about the weather.",
+   "ja": "借りた傘を来週持ってきてもよいか尋ねているので、返すのが遅くなると伝えるためです。新しく借りる・買う・天気を聞く話はありません。",
+   "zh": "他问借的伞下周还回去可不可以，是在说会晚点还。不是新借伞、买伞或问天气。",
+   "vi": "Anh ấy hỏi có thể mang ô đã mượn đến vào tuần sau không, tức là nói sẽ trả muộn. Không phải mượn ô mới, mua ô hay hỏi thời tiết."
+  }
+ },
+ {
+  "id": "i-l-29",
+  "tier": "i",
+  "area": "listen",
+  "no": 29,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "여",
+    "text": "이번 주 토요일에 회사 동료들과 등산을 가는데 같이 갈래요?"
+   },
+   {
+    "who": "남",
+    "text": "토요일에는 아이들 학교 행사가 있어서 어려울 것 같아요. 일요일이면 괜찮아요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 다음 달에 다시 이야기해요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "남자는 일요일에도 시간이 없다.",
+   "여자는 이번 주 토요일에 등산을 간다.",
+   "남자는 아이가 없다.",
+   "두 사람은 다음 달에 만나기로 했다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "여자가 이번 주 토요일에 등산을 간다고 했으므로 그 내용이 맞습니다. 남자는 일요일이면 괜찮다고 했고, 아이들 학교 행사가 있다고 했으므로 나머지는 내용과 다릅니다.",
+   "en": "The woman says she is hiking this Saturday, so that is correct. The man says Sunday is fine and mentions his children's school event, so the others are wrong.",
+   "ja": "女性が今週土曜日に登山に行くと言ったのでその内容が合います。男性は日曜日なら大丈夫と言い、子どもの学校行事があると言ったので他は違います。",
+   "zh": "女人说这周六去爬山，所以该项正确。男人说周日可以，又提到孩子有学校活动，所以其他选项不符。",
+   "vi": "Người phụ nữ nói thứ Bảy này đi leo núi nên ý đó đúng. Người đàn ông nói Chủ nhật thì được và có hoạt động ở trường của con nên các ý khác sai."
+  }
+ },
+ {
+  "id": "i-l-30",
+  "tier": "i",
+  "area": "listen",
+  "no": 30,
+  "type": "detail_match",
+  "lines": [
+   {
+    "who": "남",
+    "text": "이번 학기부터 수영 수업이 화요일에서 목요일로 바뀌었어요."
+   },
+   {
+    "who": "여",
+    "text": "그럼 저는 목요일에 다른 수업이 있어서 들을 수 없겠네요."
+   },
+   {
+    "who": "남",
+    "text": "온라인 수업도 있으니까 그걸 들어 보세요. 신청은 금요일까지예요."
+   }
+  ],
+  "stem": "대화의 내용과 같은 것을 고르십시오.",
+  "opts": [
+   "여자는 목요일에 시간이 많다.",
+   "수영 수업 요일이 바뀌었다.",
+   "여자는 수영을 배우지 않는다.",
+   "온라인 수업은 없다."
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "수영 수업이 화요일에서 목요일로 바뀌었다고 했으므로 그 내용이 맞습니다. 여자는 목요일에 다른 수업이 있어서 들을 수 없다고 했고, 온라인 수업도 있다고 했으므로 나머지는 틀립니다.",
+   "en": "The swimming class moved from Tuesday to Thursday, so that is correct. She cannot attend on Thursday because of another class, and an online class does exist.",
+   "ja": "水泳の授業が火曜日から木曜日に変わったのでその内容が合います。女性は木曜日に他の授業があって受けられないと言い、オンライン授業もあると言いました。",
+   "zh": "游泳课从周二改到周四，所以该项正确。女人说周四有其他课不能上，而且也有线上课。",
+   "vi": "Lớp bơi đổi từ thứ Ba sang thứ Năm nên ý đó đúng. Cô ấy nói thứ Năm có lớp khác nên không học được, và cũng có lớp online."
+  }
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "a-r-71",
+  "tier": "a",
+  "area": "read",
+  "no": 71,
+  "type": "topic",
+  "body": "최근 일부 기업이 재택근무를 줄이고 출근을 늘리고 있다. 협업과 소통이 어렵다는 것이 그 이유다. 그러나 재택근무로 업무 효율이 높아졌다고 느끼는 직원도 적지 않다. 결국 기업과 직원 사이의 갈등이 커지고 있다.",
+  "opts": [
+   "재택근무의 생산성 저하 원인",
+   "재택근무 축소를 둘러싼 기업과 직원의 갈등",
+   "사무실 공간을 줄이는 방법",
+   "신입 사원 교육의 문제"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "기업은 협업을 이유로 출근을 늘리지만 직원은 재택근무의 효율을 인정해 갈등이 커진다는 내용이므로 화제는 재택근무 축소를 둘러싼 갈등입니다. 생산성 저하나 공간, 교육 이야기가 아닙니다.",
+   "en": "Firms are calling workers back for collaboration while employees value remote efficiency, so conflict grows. The topic is the conflict over cutting remote work.",
+   "ja": "企業は協業のため出社を増やすが、従業員は在宅の効率を評価して対立が大きくなる内容です。主題は在宅勤務縮小をめぐる対立です。",
+   "zh": "企业以协作为由增加出勤，员工却认可在家办公的效率，矛盾加大。主题是围绕缩减在家办公的冲突。",
+   "vi": "Công ty gọi nhân viên trở lại vì hợp tác, còn nhân viên thấy làm tại nhà hiệu quả nên mâu thuẫn tăng. Chủ đề là xung đột quanh việc cắt giảm làm tại nhà."
+  }
+ },
+ {
+  "id": "a-r-72",
+  "tier": "a",
+  "area": "read",
+  "no": 72,
+  "type": "topic",
+  "body": "플라스틱은 잘 분해되지 않아 환경 문제를 일으킨다. 최근에는 플라스틱을 먹이로 삼아 분해하는 미생물이 발견되어 관심을 모으고 있다. 다만 실제 처리 속도가 느려 상용화까지는 시간이 걸릴 전망이다.",
+  "opts": [
+   "플라스틱 생산량이 줄어든 이유",
+   "미생물을 이용한 플라스틱 분해 연구",
+   "미생물을 이용한 식품 개발",
+   "해양 쓰레기 수거 방법"
+  ],
+  "ans": 1,
+  "ex": {
+   "ko": "플라스틱을 분해하는 미생물의 발견과 상용화 전망을 다루고 있으므로 화제는 미생물을 이용한 플라스틱 분해 연구입니다. 생산량이나 식품, 수거 방법에 대한 내용이 아닙니다.",
+   "en": "It covers microbes that break down plastic and the outlook for commercial use, so the topic is plastic-degrading microbe research.",
+   "ja": "プラスチックを分解する微生物の発見と実用化の見通しを扱っているので、主題は微生物によるプラスチック分解研究です。",
+   "zh": "内容讲分解塑料的微生物的发现和商用前景，主题是利用微生物分解塑料的研究。",
+   "vi": "Nội dung nói về vi sinh vật phân hủy nhựa và triển vọng thương mại, nên chủ đề là nghiên cứu dùng vi sinh vật phân hủy nhựa."
+  }
+ },
+ {
+  "id": "a-r-73",
+  "tier": "a",
+  "area": "read",
+  "no": 73,
+  "type": "topic",
+  "body": "박물관들이 소장품을 디지털로 재현해 전시하는 경우가 늘고 있다. 직접 보기 어려운 유물을 누구나 볼 수 있고, 훼손 위험도 줄일 수 있다. 다만 화면으로 보는 것과 실제로 보는 것의 차이를 우려하는 목소리도 있다.",
+  "opts": [
+   "유물을 오래 보존하는 방법",
+   "박물관 입장객 수의 변화",
+   "디지털 기기의 가격",
+   "박물관의 디지털 전시 확대와 그 한계"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "디지털 전시가 늘어난 배경과 장점, 그리고 우려까지 다루고 있으므로 화제는 디지털 전시 확대와 그 한계입니다. 보존 방법이나 입장객 수, 기기 가격이 아닙니다.",
+   "en": "It covers why digital exhibitions are growing, their benefits and concerns, so the topic is their expansion and limits.",
+   "ja": "デジタル展示が増える背景と長所、懸念まで扱っているので、主題はデジタル展示の拡大と限界です。",
+   "zh": "内容讲数字展览增加的原因、优点和担忧，主题是数字展览的扩大及其局限。",
+   "vi": "Nội dung nói lý do triển lãm số tăng, ưu điểm và lo ngại, nên chủ đề là việc mở rộng triển lãm số và giới hạn của nó."
+  }
+ },
+ {
+  "id": "a-r-74",
+  "tier": "a",
+  "area": "read",
+  "no": 74,
+  "type": "topic",
+  "body": "세계에는 수천 개의 언어가 있지만 그중 상당수가 사라질 위기에 놓여 있다. 언어가 사라지면 그 언어로 전해지던 지식과 문화도 함께 사라진다. 언어를 기록하고 보존하려는 노력이 필요한 이유다.",
+  "opts": [
+   "번역 기술의 발달",
+   "외국어 학습 방법의 변화",
+   "언어와 경제 발전의 관계",
+   "사라질 위기에 놓인 언어의 보존"
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "많은 언어가 사라질 위기에 있고 지식과 문화도 함께 사라지므로 보존이 필요하다는 내용입니다. 학습 방법이나 경제, 번역 기술에 대한 글이 아닙니다.",
+   "en": "Many languages face extinction, taking knowledge and culture with them, so preservation is needed. It is not about learning methods, the economy or translation.",
+   "ja": "多くの言語が消滅の危機にあり、知識と文化も失われるため保存が必要だという内容です。学習法・経済・翻訳技術の話ではありません。",
+   "zh": "许多语言面临消失，知识和文化也会一起消失，所以需要保存。不是学习方法、经济或翻译技术。",
+   "vi": "Nhiều ngôn ngữ đứng trước nguy cơ biến mất, kéo theo tri thức và văn hóa, nên cần bảo tồn. Không phải phương pháp học, kinh tế hay công nghệ dịch."
+  }
+ },
+ {
+  "id": "a-r-75",
+  "tier": "a",
+  "area": "read",
+  "no": 75,
+  "type": "main_idea",
+  "body": "우리는 더 빨리 가는 것만을 성과로 여기는 경우가 많다. 그러나 방향이 틀리면 빠를수록 목적지에서 멀어진다. 잠시 멈추어 지금 가는 길이 맞는지 확인하는 시간이 필요하다.",
+  "opts": [
+   "멈추지 않고 계속 가는 것이 가장 좋다.",
+   "일을 빨리 끝내는 습관을 길러야 한다.",
+   "목적지에 도착하면 쉬어야 한다.",
+   "빠르게 가는 것보다 방향을 확인하는 것이 중요하다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "방향이 틀리면 빠를수록 멀어지므로 멈추어 길을 확인해야 한다고 했습니다. 빨리 끝내는 습관이나 계속 가는 것이 좋다는 말은 없습니다.",
+   "en": "If the direction is wrong, speed takes you further away, so pause and check the path. He does not praise speed or constant motion.",
+   "ja": "方向が間違っていれば速いほど遠ざかるので、止まって道を確認すべきだと言っています。速く終える習慣・止まらず進むとは言っていません。",
+   "zh": "方向错了的话越快离得越远，所以要停下来确认路线。没有说养成快速完成的习惯或不停前进。",
+   "vi": "Nếu sai hướng thì càng nhanh càng xa, nên dừng lại kiểm tra đường. Không nói phải có thói quen xong nhanh hay cứ đi mãi."
+  }
+ },
+ {
+  "id": "a-r-76",
+  "tier": "a",
+  "area": "read",
+  "no": 76,
+  "type": "main_idea",
+  "body": "실패를 하면 곧바로 능력을 의심하는 사회에서는 새로운 시도가 줄어든다. 실패에서 배운 것을 인정하고 다음 시도를 격려할 때 혁신이 생긴다. 실패를 허용하는 분위기가 필요한 이유다.",
+  "opts": [
+   "실패는 피해야 할 대상이다.",
+   "실패한 사람은 책임을 져야 한다.",
+   "혁신은 개인의 능력에만 달려 있다.",
+   "새로운 시도를 위해 실패를 허용하는 분위기가 필요하다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "실패를 바로 문제 삼으면 시도가 줄어드니 실패를 허용하는 분위기가 필요하다고 했습니다. 실패를 피하거나 책임만 물어야 한다는 말은 없습니다.",
+   "en": "Punishing failure at once reduces attempts, so a culture that allows failure is needed. He does not say failure must be avoided or only blamed.",
+   "ja": "失敗をすぐ問題にすると挑戦が減るので、失敗を許容する雰囲気が必要だと言っています。失敗を避ける・責任だけ問うとは言っていません。",
+   "zh": "一出错就追究会减少尝试，所以需要容许失败的氛围。没有说必须避免失败或只追究责任。",
+   "vi": "Cứ quy trách nhiệm ngay khi thất bại sẽ giảm thử nghiệm, nên cần bầu không khí chấp nhận thất bại. Không nói phải tránh thất bại hay chỉ truy trách nhiệm."
+  }
+ },
+ {
+  "id": "a-r-77",
+  "tier": "a",
+  "area": "read",
+  "no": 77,
+  "type": "main_idea",
+  "body": "데이터를 활용하면 더 나은 서비스를 만들 수 있다. 그러나 사용자는 얼마나 많은 개인 정보가 모이고 있는지 알기 어렵다. 수집 범위와 목적을 명확히 알려야 신뢰가 생긴다.",
+  "opts": [
+   "데이터 수집은 모두 금지해야 한다.",
+   "개인 정보는 가치가 없다.",
+   "서비스 개선보다 개인 정보가 더 중요하다.",
+   "데이터 수집의 범위와 목적을 투명하게 알려야 한다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "데이터 활용의 장점은 인정하되 수집 범위와 목적을 명확히 알려 신뢰를 얻어야 한다고 했습니다. 수집 금지나 개인 정보의 무가치함을 말하지 않았습니다.",
+   "en": "He accepts the benefits of data but says the scope and purpose of collection must be disclosed clearly for trust. He does not ban collection or dismiss privacy.",
+   "ja": "データ活用の長所は認めつつ、収集範囲と目的を明確に示して信頼を得るべきだと言っています。収集禁止や個人情報の無価値は述べていません。",
+   "zh": "承认数据利用的优点，但主张要明确告知收集范围和目的以建立信任。没有说禁止收集或个人信息无价值。",
+   "vi": "Anh ấy thừa nhận lợi ích của dữ liệu nhưng nói phải công bố rõ phạm vi và mục đích thu thập để tạo niềm tin. Không nói cấm thu thập hay dữ liệu cá nhân vô giá trị."
+  }
+ },
+ {
+  "id": "a-r-78",
+  "tier": "a",
+  "area": "read",
+  "no": 78,
+  "type": "main_idea",
+  "body": "우리는 말로 생각하므로 사용하는 언어가 사고에 영향을 준다. 어떤 언어에는 색을 구분하는 단어가 여러 개 있어, 그 언어를 쓰는 사람이 색의 차이를 더 쉽게 알아본다는 연구도 있다.",
+  "opts": [
+   "생각은 언어와 관계없이 이루어진다.",
+   "색을 구분하는 능력은 타고난다.",
+   "모든 언어에는 색 이름이 두 개뿐이다.",
+   "언어는 사고 방식에 영향을 준다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "언어가 사고에 영향을 주며 색 구분 단어가 많은 언어를 쓰는 사람이 색 차이를 더 쉽게 알아본다는 연구를 들었습니다. 색 구분 능력이 타고난다거나 생각이 언어와 무관하다는 말은 없습니다.",
+   "en": "Language shapes thought, and speakers of languages with more colour terms distinguish shades more easily. He does not say colour sense is innate or thought is independent of language.",
+   "ja": "言語が思考に影響し、色の語が多い言語の話者は色の違いを見分けやすいという研究を挙げています。色の識別が生まれつき・思考が言語と無関係とは言っていません。",
+   "zh": "语言影响思维，使用颜色词更多的语言的人更容易分辨颜色差异。没有说辨色能力天生或思维与语言无关。",
+   "vi": "Ngôn ngữ ảnh hưởng đến tư duy, người dùng ngôn ngữ có nhiều từ chỉ màu dễ phân biệt sắc độ hơn. Không nói khả năng phân biệt màu là bẩm sinh hay tư duy độc lập với ngôn ngữ."
+  }
+ },
+ {
+  "id": "a-r-79",
+  "tier": "a",
+  "area": "read",
+  "no": 79,
+  "type": "main_idea",
+  "body": "여가는 일을 하지 않는 남는 시간이 아니라 스스로 즐기기 위해 만드는 시간이라는 인식이 늘고 있다. 일을 하지 않으면서도 무엇을 해야 할지 몰라 불안해하는 사람이 많은 것도 여가를 남는 시간으로만 여겼기 때문이다.",
+  "opts": [
+   "여가는 일을 하지 않는 시간이다.",
+   "일을 많이 해야 여가를 즐길 수 있다.",
+   "여가에는 돈이 많이 필요하다.",
+   "여가는 스스로 의미를 만들어 가는 시간이다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "여가를 남는 시간이 아니라 스스로 즐기기 위해 만드는 시간으로 보아야 한다고 했습니다. 여가를 단순히 일을 하지 않는 시간으로 보는 것은 글에서 지적하는 인식입니다.",
+   "en": "Leisure should be seen as time one actively creates for enjoyment, not leftover time. Treating it as mere non-work time is the view the passage criticises.",
+   "ja": "余暇は余った時間ではなく自ら楽しむために作る時間だと述べています。余暇を単なる仕事をしない時間と見るのは批判される認識です。",
+   "zh": "休闲不是剩余时间，而是自己为享受而创造的时间。把休闲仅看作不工作的时间正是文章批评的看法。",
+   "vi": "Thời gian rảnh nên được xem là thời gian tự tạo ra để tận hưởng, không phải thời gian thừa. Coi đó chỉ là lúc không làm việc là quan niệm bị bài viết phê phán."
+  }
+ },
+ {
+  "id": "a-r-80",
+  "tier": "a",
+  "area": "read",
+  "no": 80,
+  "type": "detail_match",
+  "body": "한 연구 기관이 성인 1,000명을 대상으로 조사한 결과, 하루 한 시간 이상 걷는 사람은 그렇지 않은 사람보다 스트레스 지수가 낮았다. 다만 걷는 장소와 관계없이 시간이 많을수록 결과가 좋았고, 계단 오르기 같은 다른 활동은 조사에 포함되지 않았다.",
+  "opts": [
+   "조사에는 계단 오르기도 포함되었다.",
+   "걷는 시간이 적을수록 결과가 좋았다.",
+   "걷는 장소가 결과에 큰 영향을 주었다.",
+   "하루 한 시간 이상 걷는 사람은 스트레스 지수가 낮았다."
+  ],
+  "ans": 3,
+  "ex": {
+   "ko": "하루 한 시간 이상 걷는 사람의 스트레스 지수가 낮았다고 했으므로 그 내용이 맞습니다. 장소와 관계없이 시간이 많을수록 좋았고, 계단 오르기는 조사에 포함되지 않았습니다.",
+   "en": "Those walking an hour or more had lower stress, so that is correct. Place did not matter, more time was better, and stair climbing was not included.",
+   "ja": "1日1時間以上歩く人はストレス指数が低かったのでその内容が合います。場所に関係なく時間が多いほど良く、階段のぼりは含まれていません。",
+   "zh": "每天走一小时以上的人压力指数更低，所以该项正确。与地点无关、时间越多越好，爬楼梯不在调查内。",
+   "vi": "Người đi bộ từ một giờ trở lên có chỉ số căng thẳng thấp hơn nên ý đó đúng. Không phụ thuộc địa điểm, càng nhiều thời gian càng tốt, leo cầu thang không được khảo sát."
+  }
+ }
+]
