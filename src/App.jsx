@@ -154,6 +154,7 @@ export default function App() {
   ];
   const activeTab = TAB_OF[route.name] || null;
   const showTabs = !NO_TABS.has(route.name);
+  const hasBar = NO_TABS.has(route.name);
 
   let title = t('appName');
   let body = null;
@@ -210,7 +211,7 @@ export default function App() {
 
   return (
     <AppContext.Provider value={ctx}>
-      <div className={`app${route.name === 'home' ? ' wide' : ''}${showTabs ? ' has-tabs' : ''}`}>
+      <div className={`app${route.name === 'home' ? ' wide' : ''}${showTabs ? ' has-tabs' : ''}${hasBar ? ' has-bar' : ''}`}>
         <Header
           title={title}
           onBack={onBack}
