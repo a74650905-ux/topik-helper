@@ -43,7 +43,6 @@ npm run build    # dist/ 생성
 - `main`에 push 하면 `.github/workflows/deploy.yml`이 빌드해 GitHub Pages로 배포합니다. (Settings → Pages → Source: GitHub Actions)
 - 디자인 토큰과 규칙은 [`DESIGN.md`](./DESIGN.md), 데이터는 `src/data/`(어휘 `vocab-*.txt`, 문항 `q-*.json`).
 - 저장 키는 `topik.v2.*`. v1(`topik.v1.*`) 기록은 최초 1회 복사하며 v1 키는 지우지 않습니다.
-- 경쟁 앱 조사는 [`research/topik-competitor-benchmark.md`](../research/topik-competitor-benchmark.md) 참고.
 
 ## 확인된 한계
 
