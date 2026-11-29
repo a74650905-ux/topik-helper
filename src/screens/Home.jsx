@@ -37,7 +37,7 @@ export default function Home() {
         <div className="home-left">
           <section className="surface today" aria-label={t('todayTitle')}>
             <div className="ring-wrap">
-              <Ring value={stats.solved} max={goal} size={96} stroke={8} label={t('todayCount', { n: stats.solved, goal })} />
+              <Ring value={stats.solved} max={goal} size={80} stroke={8} label={t('todayCount', { n: stats.solved, goal })} />
               <span className="ring-num">{stats.solved}</span>
             </div>
             <div className="today-text">
