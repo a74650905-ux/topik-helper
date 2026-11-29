@@ -256,8 +256,10 @@ export function Learn({ course, step, onlyIds }) {
               <button
                 type="button"
                 className={`card-speak${speaking ? ' is-on' : ''}`}
+                style={flipped ? { visibility: 'hidden' } : undefined}
                 onClick={speak}
                 aria-label={speaking ? t('speakStop') : t('speakWord', { word: w.ko })}
+                tabIndex={flipped ? -1 : 0}
               >
                 {speaking ? <PlayingBars /> : <IconSpeaker size={18} />}
               </button>
