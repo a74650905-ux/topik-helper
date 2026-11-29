@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp, Ring, Bar, IconArrow, IconCheck, IconSpeaker, PlayingBars } from '../ui.jsx';
 import { COURSES, STEPS_PER_COURSE, stepWords } from '../data.js';
 import { LANG_NAMES } from '../langs.js';
-import { PASS_SCORE, buildStepQuiz, courseDoneCount, meaningOf, nextStep, stepKey, stepState } from '../logic.js';
+import { PASS_SCORE, buildStepQuiz, courseDoneCount, meaningOf, nextStep, resumeIndex, stepKey, stepState } from '../logic.js';
 import { speakOnce } from '../speech.js';
 import { recordAnswer } from '../storage.js';
 import { newSeed } from '../util.js';
@@ -136,9 +136,19 @@ export function Learn({ course, step, onlyIds }) {
     const all = stepWords(course, step);
     return onlyIds ? all.filter((w) => onlyIds.includes(w.id)) : all;
   }, [course, step, onlyIds]);
-  const [idx, setIdx] = useState(0);
+  // A step left half-done reopens on the card after the last one judged (e.g. 5 judged -> 6/10).
+  const startAt = useMemo(() => (onlyIds ? 0 : resumeIndex(db, course, step)), [onlyIds, db, course, step]);
+  const [idx, setIdx] = useState(() => Math.min(startAt, Math.max(0, words.length - 1)));
   const [flipped, setFlipped] = useState(false);
-  const [marks, setMarks] = useState({}); // wordId -> true (known) / false (again)
+  // Cards judged before this session still count towards the finish summary.
+  const [marks, setMarks] = useState(() => {
+    const m = {};
+    words.slice(0, startAt).forEach((x) => {
+      const v = db.vocab[x.id];
+      if (v) m[x.id] = v.known;
+    });
+    return m;
+  }); // wordId -> true (known) / false (again)
   const [finished, setFinished] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const speakRef = useRef(null);
@@ -177,7 +187,10 @@ export function Learn({ course, step, onlyIds }) {
     const key = stepKey(course, step);
     const prevStep = db.steps[key] || { seen: 0, quizBest: 0, done: false, at: 0 };
     const steps = { ...db.steps, [key]: { ...prevStep, seen: Math.min(10, seenNow), at: Date.now() } };
-    commit({ vocab, steps });
+    const patch = { vocab, steps };
+    // Remember where this pass stopped so the step reopens here (review runs keep the stored point).
+    if (!onlyIds) patch.learn = { ...(db.learn || {}), [key]: Math.min(words.length, idx + 1) };
+    commit(patch);
     setMarks((m) => ({ ...m, [w.id]: known }));
     setFlipped(false);
     if (idx + 1 >= words.length) setFinished(true);

@@ -8,6 +8,7 @@ export const KEYS = {
   stats: `${P}stats`,
   wrong: `${P}wrong`,
   steps: `${P}steps`,
+  learn: `${P}learn`,
   vocab: `${P}vocab`,
   settings: `${P}settings`,
   meta: `${P}meta`,
@@ -101,6 +102,11 @@ function validSteps(s) {
     const e = s[k];
     return /^[a-z]+:\d{1,2}$/.test(k) && isObj(e) && isInt(e.seen, 0, 10) && isInt(e.quizBest, 0, 10) && typeof e.done === 'boolean' && typeof e.at === 'number';
   });
+}
+// How many cards of a step's 10-card pass were already judged (0-10), so a half-done step reopens where it stopped.
+function validLearn(l) {
+  if (!isObj(l)) return false;
+  return Object.keys(l).every((k) => /^[a-z]+:\d{1,2}$/.test(k) && isInt(l[k], 0, 10));
 }
 function validVocab(v, isKnownWord) {
   if (!isObj(v)) return false;
@@ -210,6 +216,7 @@ export function loadAll(known) {
     wrong: wrongRaw || {},
     hasWrong: wrongRaw !== null,
     steps: readJson('steps', {}, validSteps),
+    learn: readJson('learn', {}, validLearn),
     vocab: readJson('vocab', {}, (v) => validVocab(v, known.word)),
     settings: readJson('settings', defaultSettings(), validSettings),
     meta: readJson('meta', null, validMeta),

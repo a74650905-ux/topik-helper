@@ -1029,6 +1029,11 @@ main:focus {
   max-height: 70svh;
 }
 
+/* The speaker lives in the bottom-right thumb corner, so keep the centred copy clear of it. */
+.flip-face.front {
+  padding-bottom: calc(var(--s-5) + 44px + var(--s-2));
+}
+
 /* A child of a back-facing face keeps its own front side visible unless it opts out. */
 .flip-face * {
   backface-visibility: hidden;
@@ -1042,8 +1047,8 @@ main:focus {
 
 .card-speak {
   position: absolute;
-  top: var(--s-3);
   right: var(--s-3);
+  bottom: var(--s-3);
   display: inline-flex;
   align-items: center;
   justify-content: center;

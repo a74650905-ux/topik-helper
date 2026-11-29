@@ -27,6 +27,22 @@ export function stepState(db, course, step) {
   return { kind: 'new', seen: 0, best: rec ? rec.quizBest : 0 };
 }
 
+// Cards already judged in this step's pass (0-10). Stored per step so a half-done step reopens where it stopped.
+export function learnPos(db, course, step) {
+  const n = db.learn ? db.learn[stepKey(course, step)] : 0;
+  return Number.isInteger(n) && n > 0 ? Math.min(n, 10) : 0;
+}
+
+// Card index (0-based) a learn session should open on.
+// A step still in progress resumes after the last judged card; a finished step (stamp earned)
+// is reviewed from card 1 again.
+export function resumeIndex(db, course, step) {
+  const pos = learnPos(db, course, step);
+  if (pos <= 0 || pos >= 10) return 0;
+  if (stepState(db, course, step).kind === 'done') return 0;
+  return pos;
+}
+
 export function courseDoneCount(db, course) {
   let n = 0;
   for (let s = 1; s <= STEPS_PER_COURSE; s += 1) if (stepState(db, course, s).kind === 'done') n += 1;

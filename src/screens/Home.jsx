@@ -1,6 +1,6 @@
 import { useApp, Ring, Bar, IconArrow } from '../ui.jsx';
 import { COURSES, STEPS_PER_COURSE } from '../data.js';
-import { stepState, nextStep, courseDoneCount, totalDone } from '../logic.js';
+import { stepState, nextStep, learnPos, courseDoneCount, totalDone } from '../logic.js';
 import { visibleStreak } from '../storage.js';
 
 // One small numbered square in the 60-cell map. The whole course row is the button,
@@ -38,7 +38,9 @@ export default function Home() {
   let nextInfo = null;
   if (next) {
     const st = stepState(db, next.course, next.step);
-    nextInfo = { ...next, remain: Math.max(0, 10 - st.seen), kind: st.kind, seen: st.seen };
+    // Show the same point the card session will resume on, not just the count of words ever seen.
+    const pos = Math.max(st.seen, learnPos(db, next.course, next.step));
+    nextInfo = { ...next, pos, remain: Math.max(0, 10 - pos), kind: st.kind, seen: st.seen };
   }
 
   return (
@@ -91,7 +93,7 @@ export default function Home() {
                     ? `${t(`course_${nextInfo.course}`)} · ${t('stepLabel', { n: nextInfo.step })}`
                     : tp('remainWords', nextInfo.remain)}
                 </p>
-                <Bar value={nextInfo.seen} max={10} label={t('progress')} />
+                <Bar value={nextInfo.pos} max={10} label={t('progress')} />
                 <button
                   type="button"
                   className="btn primary block"
