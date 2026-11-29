@@ -169,6 +169,12 @@ function Player({ q, session }) {
   const unavailable = !speech.supported || speech.hasKo === false;
   const canPlay = state !== 'playing' && (free || left > 0) && !unavailable;
 
+  const fail = () => {
+    clearInterval(timer.current);
+    setState('error');
+    if (!free) setSession((s) => ({ ...s, plays: { ...s.plays, [q.id]: Math.max(0, (s.plays[q.id] || 1) - 1) } }));
+  };
+
   const play = () => {
     if (!canPlay) return;
     setElapsed(0);
@@ -181,15 +187,16 @@ function Player({ q, session }) {
       onEnd: () => {
         clearInterval(timer.current);
         const real = (Date.now() - t0.current) / 1000;
+        if (real < 1.2) {
+          // Finished instantly: the device did not really speak. Treat it as a failure and give the play back.
+          fail();
+          return;
+        }
         setTotal(real);
         setElapsed(real);
         setState('done');
       },
-      onError: () => {
-        clearInterval(timer.current);
-        setState('error');
-        if (!free) setSession((s) => ({ ...s, plays: { ...s.plays, [q.id]: Math.max(0, (s.plays[q.id] || 1) - 1) } }));
-      },
+      onError: fail,
     });
   };
 

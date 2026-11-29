@@ -106,7 +106,7 @@ export function CourseDetail({ course }) {
             className="btn primary block"
             onClick={() => go(stepState(db, course, target).kind === 'ready' ? 'stepquiz' : 'learn', { course, step: target })}
           >
-            {t('continueStep', { n: target })}
+            {stepState(db, course, target).kind === 'ready' ? t('startStepQuiz') : t('continueStep', { n: target })}
             <IconArrow size={18} />
           </button>
         </div>

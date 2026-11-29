@@ -41,7 +41,7 @@ export default function Home() {
               <span className="ring-num">{stats.solved}</span>
             </div>
             <div className="today-text">
-              <p className="hero">{t('todayCount', { n: stats.solved, goal })}</p>
+              <p className="hero today-hero">{t('todayCount', { n: stats.solved, goal })}</p>
               <p className="sm muted">{acc === null ? t('accNone') : t('accToday', { n: acc })}</p>
               <p className="chips">
                 <span className="chip">{streak > 0 ? t('streak', { n: streak }) : t('streakNone')}</span>
