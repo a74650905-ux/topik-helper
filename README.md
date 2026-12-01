@@ -60,6 +60,7 @@ npm run build    # dist/ 생성
 ```bash
 node tools/verify-bank.mjs    # 270문항 구성·번호·정답 분포·중복·5개 언어 해설
 node tools/verify-i18n.mjs    # 5개 언어 UI 키 누락 0건
+node tools/verify-copy.mjs    # 화면·메타 설명에 적힌 문항 수·단어 수가 데이터와 일치
 node tools/run-tests.mjs      # 세션 구성·보기 순서·복습 큐 로직
 ```
 

@@ -90,6 +90,11 @@ export function ExamSelect() {
   };
   const listenBlocked = !speech.supported || speech.hasKo === false;
   const counts = tierCounts(tier);
+  // The bank total is summed from the same data the sessions are built from, so the
+  // headline number can never drift from the items actually shipped.
+  const bank = TIER_IDS.map((id) => ({ id, total: tierCounts(id).total }));
+  const bankTotal = bank.reduce((sum, x) => sum + x.total, 0);
+  const bankList = bank.map((x) => `${t(`tier_${x.id}`)} ${x.total}`).join(' · ');
   const tierMeta = TIERS.find((x) => x.id === tier) || TIERS[0];
 
   const start = (cfg) => {
@@ -117,6 +122,8 @@ export function ExamSelect() {
           </button>
         ))}
       </div>
+
+      <p className="sm muted tabular exam-range">{t('examTotal', { n: bankTotal, list: bankList })}</p>
 
       <p className="sm muted exam-range">
         {t('examRange', { l: counts.listen, r: counts.read, n: counts.total })}

@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "verify": "node tools/verify-bank.mjs && node tools/verify-i18n.mjs && node tools/run-tests.mjs"
+    "verify": "node tools/verify-bank.mjs && node tools/verify-i18n.mjs && node tools/verify-copy.mjs && node tools/run-tests.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

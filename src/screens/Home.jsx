@@ -1,5 +1,5 @@
 import { useApp, Ring, Bar, IconArrow } from '../ui.jsx';
-import { COURSES, STEPS_PER_COURSE } from '../data.js';
+import { COURSES, STEPS_PER_COURSE, QUESTIONS } from '../data.js';
 import { stepState, nextStep, learnPos, courseDoneCount, totalDone } from '../logic.js';
 import { visibleStreak } from '../storage.js';
 
@@ -113,7 +113,7 @@ export default function Home() {
           <button type="button" className="exam-cta" onClick={() => go('exam')}>
             <span className="exam-cta-body">
               <span className="row-title">{t('startExam')}</span>
-              <span className="row-sub">{t('examCtaSub')}</span>
+              <span className="row-sub">{t('examCtaSub', { n: QUESTIONS.length })}</span>
             </span>
             <IconArrow size={18} />
           </button>
