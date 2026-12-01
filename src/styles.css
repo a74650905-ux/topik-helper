@@ -764,6 +764,57 @@ main:focus {
   min-width: 0;
 }
 
+/* ---------- companion book ---------- */
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  margin-top: var(--s-5);
+  padding: var(--s-5);
+  color: var(--on-ink);
+  text-decoration: none;
+  background: var(--ink-panel);
+  border-radius: var(--r-surface);
+  transition: transform var(--t-press) var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.book-card:active {
+  transform: scale(0.99);
+}
+
+.book-card-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--mint);
+}
+
+.book-card-title {
+  margin-top: var(--s-2);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.book-card-sub {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--on-ink-2);
+}
+
+.book-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  align-self: flex-start;
+  margin-top: var(--s-3);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--mint);
+}
+
 .map-head {
   display: flex;
   align-items: baseline;
@@ -1735,6 +1786,20 @@ main:focus {
   .app.wide .map {
     position: sticky;
     top: 80px;
+  }
+
+  .book-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--s-5);
+    padding: var(--s-5) var(--s-6);
+  }
+
+  .book-card-cta {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    margin-top: 0;
   }
 
   .page {

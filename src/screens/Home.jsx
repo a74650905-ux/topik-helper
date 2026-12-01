@@ -168,6 +168,23 @@ export default function Home() {
           </button>
         </section>
       </div>
+
+      {/* Companion paperback (Amazon) — the one paid item on the page, kept below the free practice tools. */}
+      <a
+        className="book-card"
+        href="https://www.amazon.com/dp/B0HTCM6XDZ"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span className="book-card-kicker">{t('bookKicker')}</span>
+        <span className="book-card-title">K-Drama Korean: 100 Essential Everyday Expressions</span>
+        <span className="book-card-sub">Paperback Workbook · Free Audio QR Inside (Amazon)</span>
+        <span className="book-card-cta">
+          {t('bookCta')}
+          <IconArrow size={16} />
+          <span className="sr-only">({t('bookNewWindow')})</span>
+        </span>
+      </a>
     </main>
   );
 }
