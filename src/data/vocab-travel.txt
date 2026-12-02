@@ -4,39 +4,39 @@
 정류장|jeongnyujang|n|버스가 서는 곳|bus stop|停留所|车站|trạm xe buýt|정류장에서 친구를 기다려요.
 교통카드|gyotongkadeu|n|차비를 내는 카드|transit card|交通カード|交通卡|thẻ giao thông|교통카드를 충전했어요.
 막히다|makhida|v|차가 많아 못 가다|to be jammed|渋滞する|堵塞|bị tắc|길이 막히는 시간이에요.
-타다|tada|v|타다|to ride, take|乗る|乘坐|đi (xe)|지하철을 타고 회사에 가요.
-기사|gisa|n|기사|driver|運転手|司机|tài xế|버스 기사님께 정류장을 물었어요.
-노선|noseon|n|노선|route, line|路線|线路|tuyến|2호선 노선을 확인하세요.
+타다|tada|v|차나 배에 몸을 싣다|to ride, take|乗る|乘坐|đi (xe)|지하철을 타고 회사에 가요.
+기사|gisa|n|차를 운전하는 사람|driver|運転手|司机|tài xế|버스 기사님께 정류장을 물었어요.
+노선|noseon|n|버스나 지하철이 다니는 길|route, line|路線|线路|tuyến|2호선 노선을 확인하세요.
 바로|baro|d|곧장, 곧|right away|すぐ|马上|ngay|내려서 바로 갈아타세요.
 탑승하다|tapseunghada|v|비행기나 배에 타다|to board|搭乗する|登机|lên máy bay|열 시까지 비행기에 탑승하세요.
-입국하다|ipgukada|v|다른 나라로 들어가다|to enter a country|入国する|入境|nhập cảnh|어제 한국에 입국했어요.
+입국하다|ipgukhada|v|다른 나라로 들어가다|to enter a country|入国する|入境|nhập cảnh|어제 한국에 입국했어요.
 출국|chulguk|n|나라 밖으로 나가는 일|departure from a country|出国|出境|xuất cảnh|출국 전에 환전을 했어요.
 수하물|suhamul|n|비행기에 싣는 짐|checked baggage|受託手荷物|托运行李|hành lý ký gửi|수하물은 이쪽에서 찾아요.
 세관|segwan|n|물건을 검사하는 곳|customs|税関|海关|hải quan|세관에서 가방을 검사했어요.
 지연되다|jiyeondoeda|v|예정보다 늦어지다|to be delayed|遅れる|延误|bị hoãn|비행기가 한 시간 지연되었습니다.
 면세점|myeonsejeom|n|세금 없이 파는 가게|duty-free shop|免税店|免税店|cửa hàng miễn thuế|면세점에서 선물을 샀어요.
 안전하다|anjeonhada|a|위험이 없다|safe|安全だ|安全|an toàn|이 공항은 아주 안전해요.
-탑승구|tapseunggu|n|탑승구|boarding gate|搭乗口|登机口|cổng lên máy bay|탑승구가 12번으로 바뀌었어요.
-주차장|juchajang|n|주차장|parking lot|駐車場|停车场|bãi đỗ xe|공항 주차장이 넓어요.
+탑승구|tapseunggu|n|비행기를 타는 문|boarding gate|搭乗口|登机口|cổng lên máy bay|탑승구가 12번으로 바뀌었어요.
+주차장|juchajang|n|차를 세워 두는 곳|parking lot|駐車場|停车场|bãi đỗ xe|공항 주차장이 넓어요.
 체크인|chekeuin|n|숙소에 들어가는 수속|check-in|チェックイン|办理入住|nhận phòng|오후 세 시에 체크인해요.
 객실|gaeksil|n|손님이 쓰는 방|guest room|客室|客房|phòng khách sạn|객실이 바다 쪽이에요.
 열쇠|yeolsoe|n|문을 여는 도구|key|鍵|钥匙|chìa khóa|열쇠를 프런트에 맡겼어요.
-수건|sugeon|n|수건|towel|タオル|毛巾|khăn tắm|수건을 하나 더 주세요.
+수건|sugeon|n|몸이나 물건의 물기를 닦는 천|towel|タオル|毛巾|khăn tắm|수건을 하나 더 주세요.
 묵다|mukda|v|손님으로 하룻밤 이상 자다|to stay overnight|泊まる|住宿|trọ|부산에서 이틀 묵어요.
 머무르다|meomureuda|v|한곳에 잠시 있다|to stay|滞在する|逗留|lưu lại|서울에 머무르는 동안 날씨가 좋았어요.
-와이파이|waipai|n|와이파이|Wi-Fi|Wi-Fi|无线网络|Wi-Fi|객실 와이파이가 빨라요.
-청결하다|cheonggyeolhada|a|청결하다|clean, hygienic|清潔だ|清洁|sạch sẽ|방이 청결해서 좋았어요.
+와이파이|waipai|n|전선 없이 인터넷을 쓰는 방식|Wi-Fi|Wi-Fi|无线网络|Wi-Fi|객실 와이파이가 빨라요.
+청결하다|cheonggyeolhada|a|깨끗하고 위생적이다|clean, hygienic|清潔だ|清洁|sạch sẽ|방이 청결해서 좋았어요.
 불편하다|bulpyeonhada|a|쓰기에 편하지 않다|inconvenient|不便だ|不方便|bất tiện|방이 좁아서 불편해요.
-체크아웃|chekeuaut|n|체크아웃|checkout|チェックアウト|退房|trả phòng|체크아웃은 11시까지예요.
+체크아웃|chekeuaut|n|호텔에서 방을 내놓는 일|checkout|チェックアウト|退房|trả phòng|체크아웃은 11시까지예요.
 명소|myeongso|n|이름난 장소|famous spot|名所|名胜|danh lam thắng cảnh|이곳은 서울의 명소예요.
 박물관|bakmulgwan|n|유물을 모아 보여 주는 곳|museum|博物館|博物馆|bảo tàng|박물관에서 옛 그림을 봤어요.
 전망대|jeonmangdae|n|멀리 보려고 높이 만든 곳|observatory|展望台|观景台|đài quan sát|전망대에서 시내가 보여요.
 입장료|ipjangnyo|n|들어갈 때 내는 돈|admission fee|入場料|门票|phí vào cửa|입장료는 만 원이에요.
 구경하다|gugyeonghada|v|흥미롭게 둘러보다|to look around|見物する|参观|ngắm, tham quan|시장을 천천히 구경해요.
 둘러보다|dulleoboda|v|여기저기 살펴보다|to look around|見て回る|逛|đi dạo xem|궁을 둘러보는 데 두 시간 걸려요.
-가이드|gaideu|n|가이드|guide|ガイド|导游|hướng dẫn viên|가이드와 함께 박물관을 봤어요.
+가이드|gaideu|n|여행을 안내하는 사람|guide|ガイド|导游|hướng dẫn viên|가이드와 함께 박물관을 봤어요.
 아름답다|areumdapda|a|보기에 매우 좋다|beautiful|美しい|美丽|đẹp|이곳의 야경은 정말 아름답습니다.
-관광객|gwangwanggaek|n|관광객|tourist|観光客|游客|du khách|박물관에 관광객이 많아요.
+관광객|gwangwanggaek|n|구경하러 다니는 여행자|tourist|観光客|游客|du khách|박물관에 관광객이 많아요.
 멀리|meolli|d|거리가 떨어져서|far away|遠くに|远远地|ở xa|멀리 산이 보여요.
 방향|banghyang|n|향하는 쪽|direction|方向|方向|hướng|방향이 반대예요.
 근처|geuncheo|n|가까운 곳|vicinity|近く|附近|gần đây|근처에 편의점이 있어요.
@@ -45,35 +45,35 @@
 찾다|chatda|v|없는 것을 구하다|to find|探す|找|tìm|지도를 보고 역을 찾아요.
 건너다|geonneoda|v|맞은편으로 가다|to cross|渡る|过|băng qua|횡단보도를 건너요.
 돌다|dolda|v|방향을 바꾸어 가다|to turn|曲がる|拐弯|rẽ|다음 골목에서 왼쪽으로 돌아요.
-왼쪽|oenjjok|n|왼쪽|left side|左|左边|bên trái|은행은 왼쪽에 있어요.
-오른쪽|oreunjjok|n|오른쪽|right side|右|右边|bên phải|화장실은 오른쪽에 있어요.
+왼쪽|oenjjok|n|몸의 왼쪽이 있는 쪽|left side|左|左边|bên trái|은행은 왼쪽에 있어요.
+오른쪽|oreunjjok|n|몸의 오른쪽이 있는 쪽|right side|右|右边|bên phải|화장실은 오른쪽에 있어요.
 똑바로|ttokbaro|d|굽지 않고 곧게|straight|まっすぐ|笔直地|thẳng|이 길을 똑바로 가세요.
-한식|hansik|n|한식|Korean food|韓国料理|韩餐|món Hàn|여기는 한식이 맛있어요.
+한식|hansik|n|한국 음식|Korean food|韓国料理|韩餐|món Hàn|여기는 한식이 맛있어요.
 반찬|banchan|n|밥과 함께 먹는 음식|side dish|おかず|小菜|món ăn kèm|반찬을 더 주세요.
 포장|pojang|n|음식을 싸서 담는 일|takeout, packing|持ち帰り|打包|mang đi|포장으로 해 주세요.
-젓가락|jeotgarak|n|젓가락|chopsticks|箸|筷子|đũa|젓가락을 하나 더 주세요.
+젓가락|jeotgarak|n|음식을 집어 먹는 막대기|chopsticks|箸|筷子|đũa|젓가락을 하나 더 주세요.
 추천하다|chucheonhada|v|좋다고 소개하다|to recommend|おすすめする|推荐|giới thiệu|맛집을 추천해 주세요.
-영수증|yeongsujeung|n|영수증|receipt|レシート|收据|hóa đơn|영수증을 주세요.
-달다|dalda|a|달다|sweet|甘い|甜|ngọt|이 디저트는 너무 달아요.
+영수증|yeongsujeung|n|돈을 낸 것을 보여 주는 종이|receipt|レシート|收据|hóa đơn|영수증을 주세요.
+달다|dalda|a|설탕처럼 단맛이 나다|sweet|甘い|甜|ngọt|이 디저트는 너무 달아요.
 싱겁다|singgeopda|a|짠맛이 약하다|bland|味が薄い|淡|nhạt|국이 좀 싱겁습니다.
-시원하다|siwonhada|a|시원하다|cool, refreshing|涼しい|凉爽|mát|냉면은 시원하고 맛있어요.
+시원하다|siwonhada|a|덥지 않고 서늘하다|cool, refreshing|涼しい|凉爽|mát|냉면은 시원하고 맛있어요.
 정말|jeongmal|d|거짓 없이 매우|really|本当に|真的|thật sự|이 집 국수가 정말 맛있어요.
 환불|hwanbul|n|낸 돈을 돌려받는 일|refund|払い戻し|退款|hoàn tiền|환불은 일주일 안에 돼요.
 수수료|susuryo|n|일을 처리하고 내는 돈|fee, commission|手数料|手续费|phí dịch vụ|취소 수수료가 있어요.
-규정|gyujeong|n|규정|rule, regulation|規定|规定|quy định|환불 규정을 먼저 확인하세요.
+규정|gyujeong|n|지켜야 하는 정해진 내용|rule, regulation|規定|规定|quy định|환불 규정을 먼저 확인하세요.
 취소하다|chwisohada|v|약속한 것을 없애다|to cancel|キャンセルする|取消|hủy|비행기 표를 취소했어요.
 변경하다|byeongyeonghada|v|다르게 바꾸다|to change|変更する|更改|thay đổi|예약 날짜를 변경해 주세요.
 확인하다|hwaginhada|v|틀림없는지 알아보다|to confirm|確認する|确认|xác nhận|예약 내용을 확인해요.
 가능하다|ganeunghada|a|할 수 있다|possible|可能だ|可能|có thể|내일 예약이 가능해요.
 불가능하다|bulganeunghada|a|할 수 없다|impossible|不可能だ|不可能|không thể|당일 취소는 불가능해요.
 이미|imi|d|벌써, 앞서서|already|すでに|已经|đã|예약은 이미 끝났어요.
-연기하다|yeongihada|v|연기하다|to postpone|延期する|延期|hoãn lại|비행기 출발이 연기되었어요.
-행사|haengsa|n|행사|event|行事|活动|sự kiện|주말에 거리 행사가 열려요.
+연기하다|yeongihada|v|하려던 일을 뒤로 미루다|to postpone|延期する|延期|hoãn lại|비행기 출발이 연기되었어요.
+행사|haengsa|n|여럿이 함께 하는 일이나 모임|event|行事|活动|sự kiện|주말에 거리 행사가 열려요.
 체험|cheheom|n|직접 해 보는 일|experience|体験|体验|trải nghiệm|한복 체험을 해 봤어요.
 전통|jeontong|n|예부터 이어 온 문화|tradition|伝統|传统|truyền thống|전통 음식을 먹어 봤어요.
 일기예보|ilgiyebo|n|날씨를 미리 알리는 것|weather forecast|天気予報|天气预报|dự báo thời tiết|일기예보에서 내일 비가 온대요.
 챙기다|chaenggida|v|빠뜨리지 않고 갖추다|to pack, to bring|用意する|带上|chuẩn bị mang|우산을 챙기세요.
-입장하다|ipjanghada|v|입장하다|to enter|入場する|入场|vào cửa|표를 보여 주고 입장했어요.
+입장하다|ipjanghada|v|안으로 들어가다|to enter|入場する|入场|vào cửa|표를 보여 주고 입장했어요.
 흐리다|heurida|a|구름이 많아 어둡다|cloudy|曇っている|阴|âm u|하늘이 흐리고 바람이 불어요.
 쌀쌀하다|ssalssalhada|a|날씨가 약간 춥다|chilly|肌寒い|凉飕飕|se lạnh|저녁에는 쌀쌀해요.
 꼭|kkok|d|틀림없이 반드시|without fail|必ず|一定|nhất định|따뜻한 옷을 꼭 챙기세요.

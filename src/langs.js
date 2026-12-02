@@ -14,5 +14,6 @@ export function detectLang() {
   if (n.startsWith('zh')) return 'zh';
   if (n.startsWith('vi')) return 'vi';
   if (n.startsWith('en')) return 'en';
-  return 'ko';
+  // Anything else (German, French, Spanish…) gets the English UI rather than Korean.
+  return 'en';
 }

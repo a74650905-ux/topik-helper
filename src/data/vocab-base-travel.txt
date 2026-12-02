@@ -2,7 +2,7 @@
 공항|gonghang|n|비행기가 뜨고 내리는 곳|airport|空港|机场|sân bay|공항까지 한 시간 걸려요.
 비행기|bihaenggi|n|하늘을 나는 탈것|airplane|飛行機|飞机|máy bay|비행기가 열 시에 떠요.
 표|pyo|n|탈 수 있다는 증서|ticket|切符|票|vé|기차표를 샀어요.
-예약하다|yeyakada|v|미리 약속해 두다|to reserve|予約する|预订|đặt trước|호텔을 예약했어요.
+예약하다|yeyakhada|v|미리 약속해 두다|to reserve|予約する|预订|đặt trước|호텔을 예약했어요.
 호텔|hotel|n|돈을 내고 자는 곳|hotel|ホテル|酒店|khách sạn|호텔이 바다 근처에 있어요.
 지도|jido|n|땅의 모습을 그린 그림|map|地図|地图|bản đồ|지도를 보고 찾아가요.
 길|gil|n|사람이 다니는 곳|road, way|道|路|đường|길을 잃었어요.
@@ -15,6 +15,6 @@
 관광|gwangwang|n|다른 곳의 풍경을 구경하는 일|sightseeing|観光|观光|tham quan|서울에서 관광을 했어요.
 사진|sajin|n|카메라로 찍은 모습|photo|写真|照片|ảnh|여기서 사진을 찍어요.
 출발하다|chulbalhada|v|길을 떠나다|to depart|出発する|出发|xuất phát|아침 일곱 시에 출발해요.
-도착하다|dochakada|v|목적지에 이르다|to arrive|到着する|到达|đến nơi|열두 시에 도착했어요.
+도착하다|dochakhada|v|목적지에 이르다|to arrive|到着する|到达|đến nơi|열두 시에 도착했어요.
 숙소|sukso|n|여행 중에 머무는 곳|lodging|宿|住处|chỗ ở|숙소가 깨끗해요.
 기념품|ginyeompum|n|여행을 기억하려고 사는 물건|souvenir|お土産|纪念品|quà lưu niệm|가족에게 줄 기념품을 샀어요.

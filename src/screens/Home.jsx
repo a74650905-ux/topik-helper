@@ -177,7 +177,7 @@ export default function Home() {
         rel="noopener noreferrer"
       >
         <span className="book-card-kicker">{t('bookKicker')}</span>
-        <span className="book-card-title">K-Drama Korean: 100 Essential Everyday Expressions</span>
+        <span className="book-card-title">K-Drama Korean: 100 Essential Everyday Expressions &amp; Hangul Writing Workbook</span>
         <span className="book-card-sub">Paperback Workbook · Free Audio QR Inside (Amazon)</span>
         <span className="book-card-cta">
           {t('bookCta')}

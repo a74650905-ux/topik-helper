@@ -374,6 +374,59 @@ main:focus {
   box-shadow: var(--ring);
 }
 
+/* Mock-exam countdown: same chip shape, but it carries the running number. */
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  padding: 0 var(--s-3);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--surface-2);
+  border-radius: var(--r-chip);
+  box-shadow: var(--ring);
+}
+
+.timer.is-low {
+  color: var(--bad);
+  box-shadow: 0 0 0 1px var(--bad);
+}
+
+.timer.is-paused {
+  color: var(--ink-2);
+}
+
+.timer-toggle {
+  min-height: 28px;
+  padding: 0 var(--s-2);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.timer-note {
+  margin: var(--s-1) 0 0;
+}
+
+.lang-toggle {
+  align-self: flex-start;
+  margin-top: var(--s-2);
+  padding: 2px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+
 /* ---------- controls ---------- */
 .btn,
 .row,

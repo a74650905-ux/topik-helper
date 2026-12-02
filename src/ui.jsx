@@ -41,6 +41,22 @@ export function IconStop({ size = 20 }) {
     </svg>
   );
 }
+export function IconClock({ size = 20 }) {
+  return (
+    <svg {...svgProps} width={size} height={size}>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 7.5V12l3 2" />
+    </svg>
+  );
+}
+export function IconPause({ size = 20 }) {
+  return (
+    <svg {...svgProps} width={size} height={size} fill="currentColor" stroke="none">
+      <rect x="7" y="5.5" width="3.5" height="13" rx="1" />
+      <rect x="13.5" y="5.5" width="3.5" height="13" rx="1" />
+    </svg>
+  );
+}
 export function IconSpeaker({ size = 20 }) {
   return (
     <svg {...svgProps} width={size} height={size}>

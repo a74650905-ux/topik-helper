@@ -154,6 +154,7 @@ export function Learn({ course, step, onlyIds }) {
     return m;
   }); // wordId -> true (known) / false (again)
   const [finished, setFinished] = useState(false);
+  const [showOthers, setShowOthers] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const speakRef = useRef(null);
   const current = queue[pos] || null;
@@ -165,6 +166,12 @@ export function Learn({ course, step, onlyIds }) {
   useEffect(() => () => {
     if (speakRef.current) speakRef.current.cancel();
   }, []);
+
+  // The back of a card opens with the language you chose; the other four stay folded.
+  const wordId = w ? w.id : null;
+  useEffect(() => {
+    setShowOthers(false);
+  }, [wordId]);
 
   const speak = (e) => {
     if (e) {
@@ -307,13 +314,29 @@ export function Learn({ course, step, onlyIds }) {
                   <dt>{LANG_NAMES[lang]}</dt>
                   <dd>{w.mean[lang]}</dd>
                 </div>
-                {others.map((c) => (
-                  <div className="mean" key={c}>
-                    <dt>{LANG_NAMES[c]}</dt>
-                    <dd>{w.mean[c]}</dd>
-                  </div>
-                ))}
               </dl>
+              <button
+                type="button"
+                className="lang-toggle"
+                aria-expanded={showOthers}
+                tabIndex={flipped ? 0 : -1}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowOthers((v) => !v);
+                }}
+              >
+                {showOthers ? t('hideOtherLangs') : t('showOtherLangs')}
+              </button>
+              {showOthers ? (
+                <dl className="means">
+                  {others.map((c) => (
+                    <div className="mean" key={c}>
+                      <dt>{LANG_NAMES[c]}</dt>
+                      <dd>{w.mean[c]}</dd>
+                    </div>
+                  ))}
+                </dl>
+              ) : null}
               <div className="example">
                 <span className="cap muted">{t('example')}</span>
                 <span className="lg">{w.ex}</span>

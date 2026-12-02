@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useApp, Bar, IconArrow, IconCheck, IconPlay, Marked, PlayingBars } from '../ui.jsx';
+import { useApp, Bar, IconArrow, IconCheck, IconClock, IconPause, IconPlay, Marked, PlayingBars } from '../ui.jsx';
 import { QUESTION_BY_ID, READ_INSTR, READ_TYPES, LISTEN_TYPES, TIER_IDS, TIERS, tierCounts, typePool } from '../data.js';
 import { MODES, buildSession, displayAnswer, displayOptions, modeCount, modeMinutes, typeStats, areaStats } from '../logic.js';
 import { estimateSeconds, speakLines, stopSpeech } from '../speech.js';
@@ -302,6 +302,31 @@ export function QuestionScreen() {
   const item = session.items[session.idx];
   const q = item ? QUESTION_BY_ID[item.qid] : null;
 
+  /* Countdown for the mock exam. The budget is the real section time of the track
+     (e.g. 100 min for a full 초급 paper); quick practice has no clock. Pausing stores
+     the moment it stopped, so the remaining time survives moving between questions. */
+  const examMin = session.kind === 'exam' ? modeMinutes(session.tier, session.mode) : 0;
+  const timed = examMin > 0;
+  const totalMs = examMin * 60000;
+  const pausedAt = session.pausedAt || null;
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    if (!timed || session.timeUp) return undefined;
+    setNow(Date.now());
+    const id = setInterval(() => setNow(Date.now()), 500);
+    return () => clearInterval(id);
+  }, [timed, session.timeUp, pausedAt]);
+  const spentMs = Math.max(0, (pausedAt || now) - (session.startedAt || now) - (session.pauseMs || 0));
+  const leftMs = timed ? Math.max(0, totalMs - spentMs) : 0;
+  const lowTime = timed && leftMs <= 60000 && leftMs > 0;
+
+  // Out of time: stop the clock once and show the result for what was answered.
+  useEffect(() => {
+    if (!timed || session.timeUp || leftMs > 0) return;
+    setSession((s) => ({ ...s, timeUp: true, pausedAt: null }));
+    go('result');
+  }, [timed, session.timeUp, leftMs, setSession, go]);
+
   useEffect(() => {
     if (session.done && feedbackRef.current && feedbackRef.current.scrollIntoView) {
       feedbackRef.current.scrollIntoView({ block: 'nearest', behavior: 'auto' });
@@ -318,6 +343,15 @@ export function QuestionScreen() {
       </main>
     );
   }
+
+  const togglePause = () => {
+    if (!timed || session.timeUp) return;
+    if (pausedAt) {
+      setSession({ ...session, pausedAt: null, pauseMs: (session.pauseMs || 0) + (Date.now() - pausedAt) });
+    } else {
+      setSession({ ...session, pausedAt: Date.now() });
+    }
+  };
 
   const opts = displayOptions(q, item);
   const ansD = displayAnswer(q, item);
@@ -361,8 +395,24 @@ export function QuestionScreen() {
           <span className="chip tabular">{t('itemNo', { n: q.no })}</span>
           <span className="chip">{t(`area_${q.area}`)}</span>
           <span className="chip">{t(`type_${q.type}`)}</span>
+          {timed ? (
+            <span
+              className={`timer${lowTime ? ' is-low' : ''}${pausedAt ? ' is-paused' : ''}`}
+              role="timer"
+              aria-label={t('timerAria', { time: mmss(Math.ceil(leftMs / 1000)) })}
+            >
+              {pausedAt ? <IconPause size={14} /> : <IconClock size={14} />}
+              <span className="tabular">{mmss(Math.ceil(leftMs / 1000))}</span>
+            </span>
+          ) : null}
+          {timed && !session.timeUp ? (
+            <button type="button" className="timer-toggle" aria-pressed={Boolean(pausedAt)} onClick={togglePause}>
+              {pausedAt ? t('timerResume') : t('timerPause')}
+            </button>
+          ) : null}
         </div>
         <Bar value={session.idx + (submitted ? 1 : 0)} max={total} label={t('progress')} />
+        {pausedAt && !session.timeUp ? <p className="sm muted timer-note">{t('timerPausedNote')}</p> : null}
 
         {q.area === 'read' ? (
           <>
@@ -386,7 +436,10 @@ export function QuestionScreen() {
             return (
               <li key={i} role="presentation">
                 <button type="button" role="radio" aria-checked={chosen} className={cls} disabled={submitted} onClick={() => pick(i)}>
-                  <span className="mark">{MARKS[i]}</span>
+                  {/* Insert-type options are the marks themselves (①~④), so do not print a second one. */}
+                  <span className="mark" aria-hidden="true">
+                    {/^[①②③④]/.test(String(o)) ? '' : MARKS[i]}
+                  </span>
                   <span className="opt-text">{o}</span>
                   {submitted && i === ansD ? (
                     <span className="opt-tag good">
@@ -465,6 +518,7 @@ export function ResultScreen() {
         <p className="sm muted">{t('resultFor', { name })}</p>
         <p className="hero tabular result-score">{t('scoreLine', { c: correct, n: total })}</p>
         <p className="lg">{t('rateLine', { r: rate })}</p>
+        {session.timeUp ? <p className="notice">{t('timeUpNote')}</p> : null}
       </div>
 
       {showAreas ? (

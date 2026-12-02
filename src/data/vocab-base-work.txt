@@ -2,19 +2,19 @@
 회의|hoeui|n|여럿이 모여 의논하는 일|meeting|会議|会议|cuộc họp|오후에 회의가 있어요.
 일|il|n|직업, 해야 하는 것|work, job|仕事|工作|công việc|오늘은 일이 많아요.
 월급|wolgeup|n|한 달마다 받는 돈|monthly salary|月給|月薪|lương tháng|월급날이 기다려져요.
-야근|yageun|n|야근|overtime work|残業|加班|tăng ca|오늘은 야근을 했어요.
-지각하다|jigakhada|v|지각하다|to be late|遅刻する|迟到|đi muộn|버스가 늦어서 지각했어요.
+야근|yageun|n|퇴근 시간이 지나서까지 일하는 것|overtime work|残業|加班|tăng ca|오늘은 야근을 했어요.
+지각하다|jigakhada|v|정해진 시간에 늦게 도착하다|to be late|遅刻する|迟到|đi muộn|버스가 늦어서 지각했어요.
 퇴근하다|toegeunhada|v|일을 마치고 돌아가다|to leave work|退勤する|下班|tan làm|여섯 시에 퇴근해요.
-거래처|georaecheo|n|거래처|client company|取引先|客户公司|đối tác|거래처에서 전화가 왔어요.
+거래처|georaecheo|n|물건이나 일을 주고받는 회사|client company|取引先|客户公司|đối tác|거래처에서 전화가 왔어요.
 계획|gyehoek|n|앞으로 할 일을 정한 것|plan|計画|计划|kế hoạch|여행 계획을 세웠어요.
 보고서|bogoseo|n|조사한 내용을 적은 글|report|報告書|报告书|báo cáo|보고서를 오늘까지 내야 해요.
 면접|myeonjeop|n|사람을 직접 만나 평가하는 일|job interview|面接|面试|phỏng vấn|다음 주에 면접을 봐요.
 이력서|iryeokseo|n|학력과 경력을 적은 서류|résumé|履歴書|简历|sơ yếu lý lịch|이력서를 보냈어요.
-지원서|jiwonseo|n|지원서|application form|応募書類|申请书|đơn ứng tuyển|지원서를 이메일로 보냈어요.
-마감일|magamil|n|마감일|deadline|締め切り日|截止日期|hạn chót|마감일이 다음 주 금요일이에요.
-기다리다|gidarida|v|기다리다|to wait|待つ|等待|chờ đợi|면접실에서 이십 분을 기다렸어요.
+지원서|jiwonseo|n|회사나 학교에 들어가려고 쓰는 서류|application form|応募書類|申请书|đơn ứng tuyển|지원서를 이메일로 보냈어요.
+마감일|magamil|n|일을 끝내야 하는 마지막 날|deadline|締め切り日|截止日期|hạn chót|마감일이 다음 주 금요일이에요.
+기다리다|gidarida|v|오는 사람이나 일이 있을 때까지 시간을 보내다|to wait|待つ|等待|chờ đợi|면접실에서 이십 분을 기다렸어요.
 준비하다|junbihada|v|미리 갖추다|to prepare|準備する|准备|chuẩn bị|발표를 준비해요.
-연락하다|yeollakada|v|소식을 전하다|to contact|連絡する|联系|liên lạc|도착하면 연락할게요.
+연락하다|yeollakhada|v|소식을 전하다|to contact|連絡する|联系|liên lạc|도착하면 연락할게요.
 휴가|hyuga|n|일을 쉬는 기간|vacation (leave)|休暇|休假|kỳ nghỉ phép|다음 달에 휴가를 가요.
 출장|chuljang|n|일 때문에 다른 곳에 가는 일|business trip|出張|出差|chuyến công tác|부산으로 출장을 가요.
 사무실|samusil|n|일을 보는 방|office|事務所|办公室|văn phòng|사무실이 3층에 있어요.
